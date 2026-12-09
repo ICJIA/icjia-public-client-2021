@@ -84,6 +84,24 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.153] - 2026-12-09
+
+### deps: security refresh of the lockfile (build tools only; nothing a visitor downloads changes)
+
+`npm audit fix` without `--force`: newer patch and minor releases of the packages that other packages pull in,
+inside the version ranges already allowed. `package.json` is untouched, and every package the site is built
+from stays at the same version (vue 2.7.16, vuetify 2.5.12, webpack 5.110.3, @vue/cli-service 5.0.9, axios
+0.21.4, dompurify 2.5.9, markdown-it 12.3.2). `npm audit`: 132 findings (13 critical) before, 116 (9 critical)
+after. Supersedes the lockfile-only Dependabot PRs.
+
+Left for their own decisions: dompurify 2 → 3, markdown-it 12 → 15 and axios 0.21 → 0.33 (shipped to visitors);
+vuetify 2.5.12 → 2.7.2 (needs a visual check); and build tools whose fixes need a major upgrade of the tool that
+pulls them in (release-it, puppeteer via accessibility-checker, eslint-plugin-graphql, mocha via
+@vue/cli-plugin-unit-mocha, exceljs). `webpack-dev-server`, `sockjs`, `string` (via markdown-it-named-headers)
+and `websocket-driver` have no fix on these lines.
+
+Checked: `npm run build` exit 0; `npm run tests` 829 passing, 6 pending, 0 failing.
+
 ## [1.5.152] - 2026-11-18
 
 ### search: the downloads' "Publication date" column; search addresses encoded once (old links still work)
