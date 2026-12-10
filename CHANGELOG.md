@@ -84,6 +84,20 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.159] - 2026-12-10
+
+### chore: release-it removed (Dependabot #25; tooling only, the site is byte-identical)
+
+`release-it` and `@release-it/bumper` were never used for a release here: every 1.5.x release is made by hand
+(`npm version`, a hand-written entry in this file, an annotated tag). Their config (`.release-it.json`) ran
+`npx auto-changelog -p` after a version bump, which would have overwritten this hand-written CHANGELOG. Rather than
+upgrade an unused tool two majors (release-it 14 → 20, bumper 3 → 7, as #25 asked), they are removed, with
+`.release-it.json` and the `npm run release` script. The lockfile loses about 3,400 lines.
+
+`auto-changelog` stays in `dependencies` (only `.release-it.json` used it); it can go in a later clean-up.
+
+Checked: production build byte-identical to v1.5.158's; `npm run tests` 897 passing, 0 failing.
+
 ## [1.5.158] - 2026-12-10
 
 ### deps: vue-cli-plugin-compression 2.0.0 (Dependabot #30; build only, the site is byte-identical)
