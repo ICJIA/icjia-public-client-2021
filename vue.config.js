@@ -6,6 +6,15 @@ module.exports = {
   productionSourceMap: false,
   chainWebpack(config) {
     config.plugin("CompressionPlugin").use(CompressionPlugin);
+    // Unit tests (mocha): vuetify-loader puts ES imports of the Vuetify
+    // components at the top of each template, after Babel has made the
+    // template CommonJS for the tests; webpack then reads the file as an ES
+    // module, finds no "render" export, and every component with a Vuetify
+    // tag rendered nothing. The tests register Vuetify whole instead
+    // (tests/unit/setup.js). The site's build is unchanged.
+    if (process.env.NODE_ENV === "test") {
+      config.plugins.delete("VuetifyLoaderPlugin");
+    }
   },
 
   pluginOptions: {

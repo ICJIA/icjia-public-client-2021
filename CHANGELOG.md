@@ -84,6 +84,32 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.155] - 2026-12-10
+
+### tests: the unit tests render components again (tests only; the site's build is unchanged)
+
+Every component test that mounted a component with a Vuetify tag in it (v-alert, v-btn, v-card…) rendered
+nothing: the unit tests' build logged "export 'render' was not found" for each one, and the tests passed or failed
+for the wrong reason. The cause: for the tests, Babel turns each template into CommonJS (`exports.render = …`), and
+vuetify-loader then puts ES `import { VBtn } …` lines above it, so webpack reads the file as an ES module and finds
+no `render` export.
+
+- `vue.config.js`: the tests' build leaves out vuetify-loader (only when `NODE_ENV` is `test`).
+- `tests/unit/vuetify.js` (new, included in the test bundle with mochapack `--include`, in `npm run tests` and the
+  CI job): registers Vuetify whole.
+- `tests/unit/sfcCompile.spec.js` (new): a template compiles and renders, and a component with Vuetify tags has its
+  render function; it fails if this breaks again.
+- The six component tests that were skipped for this reason are written: Banner (renders its alert; the close
+  button only when dismissable, and it closes it), Disclaimer (heading, body through markdown, `id="disclaimer"`,
+  scripts and event handlers stripped).
+- `tests/unit/publicationList.spec.js`: the list gets a Vuetify of its own; Vuetify sets `$vuetify` on every
+  component and replaced the mocked one, so `this.$vuetify.goTo()` called the list's own `goTo()` until the stack
+  ran out.
+
+Checked: `npm run tests` 841 passing, 0 pending, 0 failing, three runs in a row, and no "render was not found",
+"Unknown custom element" or "Failed to mount" in the output; with the old `vue.config.js` the new tests fail (7).
+`npm run build`: the same files as v1.5.154 (app.32a29f6b.js, chunk-vendors.14138fc1.js).
+
 ## [1.5.154] - 2026-12-10
 
 ### deps: dompurify 3, markdown-it 14 and axios 0.36 (the libraries the site ships to visitors)
