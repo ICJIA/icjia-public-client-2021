@@ -84,6 +84,22 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.157] - 2026-12-10
+
+### deps: nanoid 5.1.16 (Dependabot #59)
+
+`nanoid` 3.3.18 → 5.1.16, the only direct dependency behind Dependabot #59. It makes the keys of the event lists on
+the events calendar (`EventsAll.vue`) and in event cards (`EventCard.vue`); the import (`import { nanoid } from
+"nanoid"`) is unchanged. Version 5 ships only as an ES module: the site's webpack build bundles it as before, now with
+the browser's `crypto.getRandomValues`. The copy other build tools use moved 3.3.18 → 3.3.20.
+
+- `vue.config.js`: in the tests' build only, nanoid's files are read as ordinary modules, like the generators' `.mjs`
+  files in v1.5.156 (Babel makes them CommonJS for the tests, and webpack, reading the package as strict ES modules,
+  left its inner imports as runtime requires: "Cannot find module './url-alphabet/index.js'").
+
+Checked: `npm run tests` 897 passing, 0 failing; production build; the built site served locally: `/events/` shows the
+calendar (9 events in December) and an event opens its card, no console errors.
+
 ## [1.5.156] - 2026-12-10
 
 ### tests: golden copies of real CMS content through both markdown renderers (tests only; the site's build is unchanged)

@@ -21,6 +21,13 @@ module.exports = {
         .rule("generators-mjs")
         .test(/generators[\\/].*\.mjs$/)
         .type("javascript/auto");
+      // And for nanoid 5: an ES-module-only package ("type": "module") that
+      // transpileDependencies sends through Babel, so its inner imports were
+      // left as runtime requires ("Cannot find module './url-alphabet'").
+      config.module
+        .rule("nanoid-esm")
+        .test(/node_modules[\\/]nanoid[\\/].*\.js$/)
+        .type("javascript/auto");
     }
   },
 
