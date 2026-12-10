@@ -148,7 +148,8 @@ const initMarkdownIt = () =>
     .use(require("markdown-it-footnote"))
     .use(require("markdown-it-link-attributes"), mdLinkAttrOpts)
     .use(require("markdown-it-multimd-table"), mdMultimdTableOpts)
-    .use(require("@/utils/footnoteBackref").nameFootnoteBackrefs);
+    .use(require("@/utils/footnoteBackref").nameFootnoteBackrefs)
+    .use(require("@/utils/linkifyFullStop").linkifyFullStop);
 
 const mdOpts = {
   html: true,

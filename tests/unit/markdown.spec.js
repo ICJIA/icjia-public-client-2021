@@ -247,3 +247,27 @@ describe("Markdown rendering — empty/edge cases", () => {
     expect(html).to.include("Ñoño");
   });
 });
+
+// markdown-it 14's link finder takes the full stop before a tag into a web
+// address ("…/portal/.</u>" linked to "…/portal/."), which broke links in
+// funding notices (v1.5.154). The full stop stays outside the link, as it did
+// with markdown-it 12.
+describe("Markdown rendering — a full stop after a web address", () => {
+  it("stays outside the link when a tag follows it", () => {
+    const html = renderToHtml(
+      "<u>Apply at https://grants.illinois.gov/portal/.</u>"
+    );
+    expect(html).to.include('href="https://grants.illinois.gov/portal/"');
+    expect(html).to.include("https://grants.illinois.gov/portal/</a>.</u>");
+  });
+
+  it("stays outside the link at the end of a paragraph", () => {
+    const html = renderToHtml("See https://ojp.gov/guide.pdf.");
+    expect(html).to.include('href="https://ojp.gov/guide.pdf"');
+  });
+
+  it("leaves a full stop inside an address alone", () => {
+    const html = renderToHtml("<u>https://a.gov/x.pdf?y=1</u>");
+    expect(html).to.include('href="https://a.gov/x.pdf?y=1"');
+  });
+});

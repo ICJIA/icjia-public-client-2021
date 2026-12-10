@@ -84,6 +84,39 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.154] - 2026-12-10
+
+### deps: dompurify 3, markdown-it 14 and axios 0.36 (the libraries the site ships to visitors)
+
+- **dompurify 2.5.9 → 3.5.1** (cleans every piece of CMS HTML before it is shown).
+- **markdown-it 12.3.2 → 14.3.3** (turns CMS markdown into HTML in the browser, the feeds and the search
+  index). 14.3.3 carries the same security fixes as 15.0.3, released the same day; 15 also stops linking
+  addresses typed without `https://` by default, which would have changed CMS text.
+- **axios 0.21.4 → 0.36.0** (every request to the CMS, the forms' mail server and the status server). Still 0.x;
+  1.x would be a rewrite of the error handling.
+
+**One regression found and fixed:** markdown-it 14's link finder put the full stop before a tag into the web
+address, so "Apply at https://grants.illinois.gov/portal/.</u>" linked to "…/portal/." (three links in two
+funding notices). `src/utils/linkifyFullStop.js` keeps that punctuation outside the link; it is used by the
+site's two markdown-it setups and the feeds' one. Three tests in `tests/unit/markdown.spec.js`.
+
+**Checked against the live site (old libraries), page by page:** two random samples from the sitemap, 51 pages
+before the fix and 58 after it, some in both, plus four searches and the two funding notices (Research Hub articles, apps and datasets, publications, funding notices, programs, biographies,
+news, meetings, about pages, search results with highlighting, the publications and news lists) give the same
+HTML. The only differences: DOMPurify 3 keeps attributes in their written order (2 reversed them), and an
+"Attachments" or "For more information" entry in the table of contents, missing on either side from one load to
+the next (a timing race already on the live site, not a library change). Feeds, search index and sitemap: the
+same, except that markdown-it 14 keeps a space and a zero-width no-break space typed at the end of two
+paragraphs (invisible). The forms' and admin pages' requests, sent through axios 0.21 and 0.36 in a browser
+(nothing sent anywhere), are identical: method, address, content type, authorization, body, and the error
+the code reads.
+
+`npm run build` exit 0; `npm run tests` 832 passing, 6 pending, 0 failing. `npm audit` (same day): 125 → 121;
+no audit finding left for dompurify, markdown-it, linkify-it or axios.
+
+**Not changed, already wrong in the CMS:** the funding notice "NCHIP Live Scan Equipment" links its questions
+address to `mailto:CJA.LiveScan@illinois.gov.` (a full stop in the address) on the live site too.
+
 ## [1.5.153] - 2026-12-09
 
 ### deps: security refresh of the lockfile (build tools only; nothing a visitor downloads changes)
