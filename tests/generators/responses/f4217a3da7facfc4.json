@@ -1,0 +1,1636 @@
+{
+ "request": "post https://agency.icjia-api.cloud/graphql",
+ "data": {
+  "data": {
+   "posts": [
+    {
+     "id": "15",
+     "title": "Pritzker Administration Awards $3.5 Million in Restore, Reinvest, and Renew Program Grants in Response to Summer Violence",
+     "created_at": "2021-07-29T12:47:02.545Z",
+     "updated_at": "2021-10-13T13:33:31.785Z",
+     "slug": "pritzker-administration-awards-3-5-million-in-restore-reinvest-and-renew-program-grants-in-response-to-summer-violence",
+     "summary": "\nCHICAGO— Using revenue generated from adult-use cannabis sales, the Illinois\nCriminal Justice Information Authority (ICJIA) today announced 21 grants totaling $3.5\nmillion to organizations offering young people and emerging adults (ages 10 to 25) prosocial activities that may reduce violence and victimization or provide increased street\nintervention this summer. Grant awards will support three months of programming, from\nJuly 1 to September 30.",
+     "category": "pressRelease",
+     "searchMeta": "R3 r3 restore reinvest renew ",
+     "published_at": "2021-07-29T12:47:05.620Z",
+     "dateOverride": "2021-07-16",
+     "tags": [
+      {
+       "title": "Cannabis",
+       "slug": "cannabis"
+      },
+      {
+       "title": "Press Release",
+       "slug": "press-release"
+      },
+      {
+       "title": "Restore, Reinvest, Renew (R3)",
+       "slug": "restore-reinvest-renew-r3"
+      }
+     ],
+     "splash": {
+      "name": "r3.jpg",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/r3_a7cad5e152.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_r3.jpg",
+        "hash": "thumbnail_r3_a7cad5e152",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 245,
+        "height": 138,
+        "size": 7.2,
+        "path": null,
+        "url": "/uploads/thumbnail_r3_a7cad5e152.jpg"
+       },
+       "small": {
+        "name": "small_r3.jpg",
+        "hash": "small_r3_a7cad5e152",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 282,
+        "size": 19.27,
+        "path": null,
+        "url": "/uploads/small_r3_a7cad5e152.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "16",
+     "title": "Webinar: The Pandemic's Impact on Illinois Criminal Justice and Victim Services",
+     "created_at": "2021-08-02T21:46:09.463Z",
+     "updated_at": "2021-10-06T16:25:19.109Z",
+     "slug": "webinar-the-pandemic-s-impact-on-illinois-criminal-justice-and-victim-services",
+     "summary": "Webinar: The Pandemic's Impact on Illinois Criminal Justice and Victim Services: Assessing Outcomes and Moving Forward",
+     "category": "news",
+     "searchMeta": "webinar pandemic covid-19",
+     "published_at": "2021-08-02T21:46:14.348Z",
+     "dateOverride": "2021-07-26",
+     "tags": [
+      {
+       "title": "Webinar",
+       "slug": "webinar"
+      },
+      {
+       "title": "Coronavirus",
+       "slug": "coronavirus"
+      },
+      {
+       "title": "Covid-19",
+       "slug": "covid-19"
+      }
+     ],
+     "splash": {
+      "name": "fusion-medical-animation-rnr8D3FNUNY-unsplash.jpg",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/fusion_medical_animation_rnr8_D3_FNUNY_unsplash_ff7673f8ad.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_fusion-medical-animation-rnr8D3FNUNY-unsplash.jpg",
+        "hash": "thumbnail_fusion_medical_animation_rnr8_D3_FNUNY_unsplash_ff7673f8ad",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 245,
+        "height": 138,
+        "size": 7.86,
+        "path": null,
+        "url": "/uploads/thumbnail_fusion_medical_animation_rnr8_D3_FNUNY_unsplash_ff7673f8ad.jpg"
+       },
+       "large": {
+        "name": "large_fusion-medical-animation-rnr8D3FNUNY-unsplash.jpg",
+        "hash": "large_fusion_medical_animation_rnr8_D3_FNUNY_unsplash_ff7673f8ad",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 1000,
+        "height": 563,
+        "size": 88.75,
+        "path": null,
+        "url": "/uploads/large_fusion_medical_animation_rnr8_D3_FNUNY_unsplash_ff7673f8ad.jpg"
+       },
+       "medium": {
+        "name": "medium_fusion-medical-animation-rnr8D3FNUNY-unsplash.jpg",
+        "hash": "medium_fusion_medical_animation_rnr8_D3_FNUNY_unsplash_ff7673f8ad",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 422,
+        "size": 53.49,
+        "path": null,
+        "url": "/uploads/medium_fusion_medical_animation_rnr8_D3_FNUNY_unsplash_ff7673f8ad.jpg"
+       },
+       "small": {
+        "name": "small_fusion-medical-animation-rnr8D3FNUNY-unsplash.jpg",
+        "hash": "small_fusion_medical_animation_rnr8_D3_FNUNY_unsplash_ff7673f8ad",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 281,
+        "size": 26.94,
+        "path": null,
+        "url": "/uploads/small_fusion_medical_animation_rnr8_D3_FNUNY_unsplash_ff7673f8ad.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "17",
+     "title": "Volunteer Opportunities",
+     "created_at": "2021-08-04T13:28:09.800Z",
+     "updated_at": "2022-02-16T02:32:44.864Z",
+     "slug": "join-our-volunteer-reviewer-pool",
+     "summary": "The Illinois Criminal Justice Information Authority seeks individuals to participate in Restore, Reinvest, and Renew (R3) grant program application review.",
+     "category": "news",
+     "searchMeta": "",
+     "published_at": "2021-08-04T13:28:11.208Z",
+     "dateOverride": "2022-02-14",
+     "tags": [
+      {
+       "title": "Funding",
+       "slug": "funding"
+      },
+      {
+       "title": "Volunteer",
+       "slug": "volunteer"
+      }
+     ],
+     "splash": {
+      "name": "E74iqlqWQAE5pqM.jpg",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/E74iqlq_WQAE_5pq_M_7a2ccba5a4.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_E74iqlqWQAE5pqM.jpg",
+        "hash": "thumbnail_E74iqlq_WQAE_5pq_M_7a2ccba5a4",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 245,
+        "height": 91,
+        "size": 3.12,
+        "path": null,
+        "url": "/uploads/thumbnail_E74iqlq_WQAE_5pq_M_7a2ccba5a4.jpg"
+       },
+       "medium": {
+        "name": "medium_E74iqlqWQAE5pqM.jpg",
+        "hash": "medium_E74iqlq_WQAE_5pq_M_7a2ccba5a4",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 278,
+        "size": 10.35,
+        "path": null,
+        "url": "/uploads/medium_E74iqlq_WQAE_5pq_M_7a2ccba5a4.jpg"
+       },
+       "small": {
+        "name": "small_E74iqlqWQAE5pqM.jpg",
+        "hash": "small_E74iqlq_WQAE_5pq_M_7a2ccba5a4",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 185,
+        "size": 6.71,
+        "path": null,
+        "url": "/uploads/small_E74iqlq_WQAE_5pq_M_7a2ccba5a4.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "18",
+     "title": "ICJIA Celebrates Juneteenth: A Message from the Acting Executive Director",
+     "created_at": "2021-08-04T13:33:07.831Z",
+     "updated_at": "2021-10-06T16:25:14.020Z",
+     "slug": "icjia-celebrates-juneteenth",
+     "summary": "Today ICJIA celebrates Juneteenth in commemoration of the Emancipation Proclamation signed in 1863 and for the freedom that finally came for those still enslaved by the confederates on June 19, 1865. On that day, some 2,000 Union troops arrived in Galveston Bay, Texas. The army announced that the more than 250,000 enslaved Black people in the state were free by executive decree. Upon their freedom, newly freed Black people in Texas organized a Jubilee Day for the next year and in decades to come, this day came to be known as “Juneteenth.” Juneteenth marks our country’s second Independence Day.",
+     "category": "news",
+     "searchMeta": "delrice adams executive director dei diversity",
+     "published_at": "2021-08-04T13:33:10.194Z",
+     "dateOverride": "2021-06-18",
+     "tags": [
+      {
+       "title": "Diversity, Equity, and Inclusion (DEI)",
+       "slug": "diversity-equity-and-inclusion"
+      }
+     ],
+     "splash": {
+      "name": "Juneteenth 2021.jpg",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/Juneteenth_2021_c8dafaf133.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Juneteenth 2021.jpg",
+        "hash": "thumbnail_Juneteenth_2021_c8dafaf133",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 245,
+        "height": 111,
+        "size": 9.23,
+        "path": null,
+        "url": "/uploads/thumbnail_Juneteenth_2021_c8dafaf133.jpg"
+       },
+       "large": {
+        "name": "large_Juneteenth 2021.jpg",
+        "hash": "large_Juneteenth_2021_c8dafaf133",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 1000,
+        "height": 455,
+        "size": 68.2,
+        "path": null,
+        "url": "/uploads/large_Juneteenth_2021_c8dafaf133.jpg"
+       },
+       "medium": {
+        "name": "medium_Juneteenth 2021.jpg",
+        "hash": "medium_Juneteenth_2021_c8dafaf133",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 341,
+        "size": 47.02,
+        "path": null,
+        "url": "/uploads/medium_Juneteenth_2021_c8dafaf133.jpg"
+       },
+       "small": {
+        "name": "small_Juneteenth 2021.jpg",
+        "hash": "small_Juneteenth_2021_c8dafaf133",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 228,
+        "size": 26.98,
+        "path": null,
+        "url": "/uploads/small_Juneteenth_2021_c8dafaf133.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "19",
+     "title": "Deputy Director Charise Williams joined Lt. Governor Juliana Stratton and Director Yaacov Delaney of Justice, Equity, and Opportunity Initiative for a fireside chat with Young Leaders in Action",
+     "created_at": "2021-08-04T17:32:57.770Z",
+     "updated_at": "2026-11-16T13:48:12.330Z",
+     "slug": "deputy-director-charise-williams-joined-lt-governor-juliana-stratton-and-director-yaacov-delaney-of-justice-equity-and-opportunity-initiative-for-a-fireside-chat-with-young-leaders-in-action",
+     "summary": "Deputy Director Charise Williams joined Lt. Governor Juliana Stratton and Director Yaacov Delaney of Justice, Equity, and Opportunity Initiative for a fireside chat with Young Leaders in Action.",
+     "category": "news",
+     "searchMeta": "charise williams r3 Restore, Reinvest, and Renew (R3) Program",
+     "published_at": "2021-08-04T17:34:31.791Z",
+     "dateOverride": "2021-06-18",
+     "tags": [
+      {
+       "title": "Community",
+       "slug": "community"
+      },
+      {
+       "title": "Restore, Reinvest, Renew (R3)",
+       "slug": "restore-reinvest-renew-r3"
+      }
+     ],
+     "splash": {
+      "name": "203434178_4441211992569692_1157273930478927743_n.jpg",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/203434178_4441211992569692_1157273930478927743_n_10b0f357bf.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_203434178_4441211992569692_1157273930478927743_n.jpg",
+        "hash": "thumbnail_203434178_4441211992569692_1157273930478927743_n_10b0f357bf",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 242,
+        "height": 156,
+        "size": 12.47,
+        "path": null,
+        "url": "/uploads/thumbnail_203434178_4441211992569692_1157273930478927743_n_10b0f357bf.jpg"
+       },
+       "medium": {
+        "name": "medium_203434178_4441211992569692_1157273930478927743_n.jpg",
+        "hash": "medium_203434178_4441211992569692_1157273930478927743_n_10b0f357bf",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 483,
+        "size": 83.16,
+        "path": null,
+        "url": "/uploads/medium_203434178_4441211992569692_1157273930478927743_n_10b0f357bf.jpg"
+       },
+       "small": {
+        "name": "small_203434178_4441211992569692_1157273930478927743_n.jpg",
+        "hash": "small_203434178_4441211992569692_1157273930478927743_n_10b0f357bf",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 322,
+        "size": 43.55,
+        "path": null,
+        "url": "/uploads/small_203434178_4441211992569692_1157273930478927743_n_10b0f357bf.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "21",
+     "title": "ICJIA Request Public Input For Promoting Successful and Effective Justice  Assistance Grant Programming",
+     "created_at": "2021-08-30T16:48:11.958Z",
+     "updated_at": "2021-10-13T13:23:32.311Z",
+     "slug": "icjia-request-public-input-for-promoting-successful-and-effective-justice-assistance-grant-programming",
+     "summary": "The Illinois Criminal Justice Information Authority (ICJIA), the state administering agency for the federal\nEdward Byrne Memorial Justice Assistance Grant Program (JAG), is seeking public input on its federal fiscal\nyear 2021 JAG application.",
+     "category": "news",
+     "searchMeta": "JAG ",
+     "published_at": "2021-08-30T16:48:14.164Z",
+     "dateOverride": "2021-06-28",
+     "tags": [
+      {
+       "title": "Funding",
+       "slug": "funding"
+      },
+      {
+       "title": "Request for Input",
+       "slug": "request-for-input"
+      }
+     ],
+     "splash": {
+      "name": "generic-computer-01.jpg",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/generic_computer_01_1034c2789d.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_generic-computer-01.jpg",
+        "hash": "thumbnail_generic_computer_01_1034c2789d",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 234,
+        "height": 156,
+        "size": 7.5,
+        "path": null,
+        "url": "/uploads/thumbnail_generic_computer_01_1034c2789d.jpg"
+       },
+       "large": {
+        "name": "large_generic-computer-01.jpg",
+        "hash": "large_generic_computer_01_1034c2789d",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 1000,
+        "height": 667,
+        "size": 65.33,
+        "path": null,
+        "url": "/uploads/large_generic_computer_01_1034c2789d.jpg"
+       },
+       "medium": {
+        "name": "medium_generic-computer-01.jpg",
+        "hash": "medium_generic_computer_01_1034c2789d",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 500,
+        "size": 42.85,
+        "path": null,
+        "url": "/uploads/medium_generic_computer_01_1034c2789d.jpg"
+       },
+       "small": {
+        "name": "small_generic-computer-01.jpg",
+        "hash": "small_generic_computer_01_1034c2789d",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 333,
+        "size": 23.1,
+        "path": null,
+        "url": "/uploads/small_generic_computer_01_1034c2789d.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "24",
+     "title": "Statewide Violence Prevention Plan: 2020-2024 Released",
+     "created_at": "2021-09-30T10:54:31.680Z",
+     "updated_at": "2021-12-22T00:14:02.380Z",
+     "slug": "statewide-violence-prevention-plan-2020-2024",
+     "summary": "Statewide Violence Prevention Plan: 2020-2024:  Review of Programs and Strategies, Needs Assessment of Violence in Illinois, and Recommendations for Funding. This innovative statewide violence prevention plan develops a framework that acknowledges youth development, family services, and investments in trauma-informed and restorative practices as prevention strategies.",
+     "category": "news",
+     "searchMeta": "vpp website ",
+     "published_at": "2021-09-30T10:54:47.732Z",
+     "dateOverride": null,
+     "tags": [
+      {
+       "title": "Community",
+       "slug": "community"
+      },
+      {
+       "title": "Violence Prevention",
+       "slug": "violence-prevention"
+      }
+     ],
+     "splash": {
+      "name": "Dad Boy Hand.png",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/Dad_Boy_Hand_f05fc3c877.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Dad Boy Hand.png",
+        "hash": "thumbnail_Dad_Boy_Hand_f05fc3c877",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 176,
+        "height": 156,
+        "size": 72.76,
+        "path": null,
+        "url": "/uploads/thumbnail_Dad_Boy_Hand_f05fc3c877.png"
+       },
+       "medium": {
+        "name": "medium_Dad Boy Hand.png",
+        "hash": "medium_Dad_Boy_Hand_f05fc3c877",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 665,
+        "size": 1088.91,
+        "path": null,
+        "url": "/uploads/medium_Dad_Boy_Hand_f05fc3c877.png"
+       },
+       "small": {
+        "name": "small_Dad Boy Hand.png",
+        "hash": "small_Dad_Boy_Hand_f05fc3c877",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 444,
+        "size": 506.4,
+        "path": null,
+        "url": "/uploads/small_Dad_Boy_Hand_f05fc3c877.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "25",
+     "title": "ICJIA ANNOUNCES $3.8 MILLION GRANT OPPORTUNITY TO SUPPORT VIOLENCE PREVENTION",
+     "created_at": "2021-10-04T16:27:26.620Z",
+     "updated_at": "2021-12-22T00:14:02.352Z",
+     "slug": "icjia-announces-3-8-million-grant-opportunity-to-support-violence-prevention-in-communities-across-illinois",
+     "summary": "CHICAGO—The Illinois Criminal Justice Information Authority (ICJIA) today announced a $3.8 million funding opportunity to support community violence prevention initiatives, prevention services for children and families at risk for harm, and long-term, trauma-informed services. ",
+     "category": "pressRelease",
+     "searchMeta": "vpp violence prevention ",
+     "published_at": "2021-10-04T16:27:29.096Z",
+     "dateOverride": null,
+     "tags": [
+      {
+       "title": "Funding",
+       "slug": "funding"
+      },
+      {
+       "title": "Community",
+       "slug": "community"
+      },
+      {
+       "title": "Training",
+       "slug": "training"
+      },
+      {
+       "title": "Press Release",
+       "slug": "press-release"
+      },
+      {
+       "title": "Violence Prevention",
+       "slug": "violence-prevention"
+      }
+     ],
+     "splash": null
+    },
+    {
+     "id": "26",
+     "title": "Webinar: Policing in an Era of Reform: Nov 3, 2021",
+     "created_at": "2021-10-12T17:28:08.896Z",
+     "updated_at": "2021-11-02T17:34:04.579Z",
+     "slug": "policing-in-an-era-of-reform-nov-3-2021",
+     "summary": "The Illinois Safety, Accountability, Fairness, and Equity-Today (SAFE-T) requires sweeping reform impacting many aspects of the criminal justice system. This event will feature a panel discussion and research presentations on police use of force and police reforms in the Illinois SAFE-T act.\n",
+     "category": "news",
+     "searchMeta": "webinar ",
+     "published_at": "2021-10-12T17:28:11.917Z",
+     "dateOverride": null,
+     "tags": [
+      {
+       "title": "Community",
+       "slug": "community"
+      },
+      {
+       "title": "Webinar",
+       "slug": "webinar"
+      },
+      {
+       "title": "SAFE-T Act",
+       "slug": "safe-t-act"
+      },
+      {
+       "title": "Reform",
+       "slug": "reform"
+      }
+     ],
+     "splash": {
+      "name": "police-reform.jpg",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/police_reform_5aa0ceded7.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_police-reform.jpg",
+        "hash": "thumbnail_police_reform_5aa0ceded7",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 234,
+        "height": 156,
+        "size": 6.68,
+        "path": null,
+        "url": "/uploads/thumbnail_police_reform_5aa0ceded7.jpg"
+       },
+       "large": {
+        "name": "large_police-reform.jpg",
+        "hash": "large_police_reform_5aa0ceded7",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 1000,
+        "height": 667,
+        "size": 64.88,
+        "path": null,
+        "url": "/uploads/large_police_reform_5aa0ceded7.jpg"
+       },
+       "medium": {
+        "name": "medium_police-reform.jpg",
+        "hash": "medium_police_reform_5aa0ceded7",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 500,
+        "size": 40.48,
+        "path": null,
+        "url": "/uploads/medium_police_reform_5aa0ceded7.jpg"
+       },
+       "small": {
+        "name": "small_police-reform.jpg",
+        "hash": "small_police_reform_5aa0ceded7",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 333,
+        "size": 20.83,
+        "path": null,
+        "url": "/uploads/small_police_reform_5aa0ceded7.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "28",
+     "title": "The Illinois Restore, Reinvest, and Renew (R3) Grant Program: Examining Grant Applicant Feedback",
+     "created_at": "2021-11-10T22:29:03.853Z",
+     "updated_at": "2021-12-16T18:36:58.836Z",
+     "slug": "the-illinois-restore-reinvest-and-renew-r3-grant-program-examining-grant-applicant-feedback",
+     "summary": "Read our latest R3 brief describing results of an applicant survey. Overall, survey respondents appeared satisfied with the application process and offered recommendations for improving future grant application cycles.",
+     "category": "news",
+     "searchMeta": "R3 evaluation public safety survey grantees ",
+     "published_at": "2021-11-10T22:29:25.875Z",
+     "dateOverride": null,
+     "tags": [
+      {
+       "title": "Community",
+       "slug": "community"
+      },
+      {
+       "title": "Cannabis",
+       "slug": "cannabis"
+      },
+      {
+       "title": "Restore, Reinvest, Renew (R3)",
+       "slug": "restore-reinvest-renew-r3"
+      },
+      {
+       "title": "Request for Input",
+       "slug": "request-for-input"
+      },
+      {
+       "title": "Diversity, Equity, and Inclusion (DEI)",
+       "slug": "diversity-equity-and-inclusion"
+      },
+      {
+       "title": "Reform",
+       "slug": "reform"
+      }
+     ],
+     "splash": {
+      "name": "R3 survey.jpg",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/R3_survey_d500f8a7af.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_R3 survey.jpg",
+        "hash": "thumbnail_R3_survey_d500f8a7af",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 245,
+        "height": 138,
+        "size": 5.99,
+        "path": null,
+        "url": "/uploads/thumbnail_R3_survey_d500f8a7af.jpg"
+       },
+       "large": {
+        "name": "large_R3 survey.jpg",
+        "hash": "large_R3_survey_d500f8a7af",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 1000,
+        "height": 562,
+        "size": 42.7,
+        "path": null,
+        "url": "/uploads/large_R3_survey_d500f8a7af.jpg"
+       },
+       "medium": {
+        "name": "medium_R3 survey.jpg",
+        "hash": "medium_R3_survey_d500f8a7af",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 422,
+        "size": 28.14,
+        "path": null,
+        "url": "/uploads/medium_R3_survey_d500f8a7af.jpg"
+       },
+       "small": {
+        "name": "small_R3 survey.jpg",
+        "hash": "small_R3_survey_d500f8a7af",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 281,
+        "size": 15.74,
+        "path": null,
+        "url": "/uploads/small_R3_survey_d500f8a7af.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "29",
+     "title": "PRITZKER ADMINISTRATION ANNOUNCES $45 MILLION IN GRANTS AVAILABLE THROUGH RESTORE, REINVEST, RENEW (R3) FUNDING OPPORTUNITY",
+     "created_at": "2021-12-16T18:36:07.575Z",
+     "updated_at": "2022-01-20T22:15:42.948Z",
+     "slug": "pritzker-administration-announces-45-million-in-grants-available-through-restore-reinvest-renew-r3-funding-opportunity",
+     "summary": "Governor JB Pritzker and Lt. Governor Julianna Stratton today announced $45 million in Restore, Reinvest, and Renew (R3) program funding to support community organizations that serve neighborhoods most impacted by economic disinvestment, violence, and the war on drugs. ",
+     "category": "pressRelease",
+     "searchMeta": null,
+     "published_at": "2021-12-16T18:36:10.115Z",
+     "dateOverride": null,
+     "tags": [
+      {
+       "title": "Funding",
+       "slug": "funding"
+      },
+      {
+       "title": "Cannabis",
+       "slug": "cannabis"
+      },
+      {
+       "title": "Restore, Reinvest, Renew (R3)",
+       "slug": "restore-reinvest-renew-r3"
+      },
+      {
+       "title": "Amplifund",
+       "slug": "amplifund"
+      }
+     ],
+     "splash": null
+    },
+    {
+     "id": "30",
+     "title": "ICJIA ANNOUNCES $4.5 MILLION IN GRANTS TO SUPPORT VIOLENCE PREVENTION IN COMMUNITIES ACROSS ILLINOIS",
+     "created_at": "2021-12-21T22:34:09.255Z",
+     "updated_at": "2022-01-20T22:14:55.768Z",
+     "slug": "icjia-announces-4-5-million-in-grants-to-support-violence-prevention-in-communities-across-illinois",
+     "summary": "CHICAGO—The Illinois Criminal Justice Information Authority (ICJIA) today\nannounced grant awards totaling $4.5 million in state fiscal year 2022\nCommunity-Based Violence Prevention and Intervention Program (CBVIP)\nfunds.",
+     "category": "pressRelease",
+     "searchMeta": "CBVIP",
+     "published_at": "2021-12-21T23:27:13.674Z",
+     "dateOverride": null,
+     "tags": [
+      {
+       "title": "Funding",
+       "slug": "funding"
+      },
+      {
+       "title": "Violence Prevention",
+       "slug": "violence-prevention"
+      }
+     ],
+     "splash": null
+    },
+    {
+     "id": "33",
+     "title": "R3 Grant Deadline Extended",
+     "created_at": "2022-03-01T17:54:41.059Z",
+     "updated_at": "2022-03-02T18:34:30.178Z",
+     "slug": "r3-nofo-deadline-extended",
+     "summary": "Due to an unprecedented response to the R3 Notices of Funding Opportunity, ICJIA has extended the application deadlines to 2:00 p.m., on Tuesday, March 8, 2022. This extension will allow agencies more time to complete and submit their applications and address any technical issues that may arise.\n ",
+     "category": "news",
+     "searchMeta": "",
+     "published_at": "2022-03-01T17:54:43.785Z",
+     "dateOverride": null,
+     "tags": [
+      {
+       "title": "Restore, Reinvest, Renew (R3)",
+       "slug": "restore-reinvest-renew-r3"
+      }
+     ],
+     "splash": {
+      "name": "E74iqlqWQAE5pqM.jpg",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/E74iqlq_WQAE_5pq_M_7a2ccba5a4.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_E74iqlqWQAE5pqM.jpg",
+        "hash": "thumbnail_E74iqlq_WQAE_5pq_M_7a2ccba5a4",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 245,
+        "height": 91,
+        "size": 3.12,
+        "path": null,
+        "url": "/uploads/thumbnail_E74iqlq_WQAE_5pq_M_7a2ccba5a4.jpg"
+       },
+       "medium": {
+        "name": "medium_E74iqlqWQAE5pqM.jpg",
+        "hash": "medium_E74iqlq_WQAE_5pq_M_7a2ccba5a4",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 278,
+        "size": 10.35,
+        "path": null,
+        "url": "/uploads/medium_E74iqlq_WQAE_5pq_M_7a2ccba5a4.jpg"
+       },
+       "small": {
+        "name": "small_E74iqlqWQAE5pqM.jpg",
+        "hash": "small_E74iqlq_WQAE_5pq_M_7a2ccba5a4",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 185,
+        "size": 6.71,
+        "path": null,
+        "url": "/uploads/small_E74iqlq_WQAE_5pq_M_7a2ccba5a4.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "34",
+     "title": "ICJIA Releases FY21 Annual Report",
+     "created_at": "2022-04-01T18:43:30.950Z",
+     "updated_at": "2022-07-18T17:05:23.936Z",
+     "slug": "icjia-releases-fy-21-annual-report",
+     "summary": "This report features ICJIA’s work in Illinois criminal justice policy and planning, grants administration, research, and technology during state fiscal year 2021. ",
+     "category": "news",
+     "searchMeta": "Annual Report",
+     "published_at": "2022-04-04T19:26:51.534Z",
+     "dateOverride": "2022-04-01",
+     "tags": [],
+     "splash": {
+      "name": "lady justice 2022.jpg",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/lady_justice_2022_251303520a.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_lady justice 2022.jpg",
+        "hash": "thumbnail_lady_justice_2022_251303520a",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 234,
+        "height": 156,
+        "size": 8.22,
+        "path": null,
+        "url": "/uploads/thumbnail_lady_justice_2022_251303520a.jpg"
+       },
+       "large": {
+        "name": "large_lady justice 2022.jpg",
+        "hash": "large_lady_justice_2022_251303520a",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 1000,
+        "height": 667,
+        "size": 65.48,
+        "path": null,
+        "url": "/uploads/large_lady_justice_2022_251303520a.jpg"
+       },
+       "medium": {
+        "name": "medium_lady justice 2022.jpg",
+        "hash": "medium_lady_justice_2022_251303520a",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 500,
+        "size": 43.71,
+        "path": null,
+        "url": "/uploads/medium_lady_justice_2022_251303520a.jpg"
+       },
+       "small": {
+        "name": "small_lady justice 2022.jpg",
+        "hash": "small_lady_justice_2022_251303520a",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 333,
+        "size": 24.07,
+        "path": null,
+        "url": "/uploads/small_lady_justice_2022_251303520a.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "35",
+     "title": "ICJIA Awards $45 Million in Restore, Reinvest, and Renew (R3) Program Grants ",
+     "created_at": "2022-06-23T17:19:16.707Z",
+     "updated_at": "2022-07-19T16:21:37.186Z",
+     "slug": "icjia-awards-45-million-in-restore-reinvest-and-renew-r3-program-grants",
+     "summary": "CHICAGO— Using revenue from adult-use cannabis sales, the Illinois Criminal Justice Information Authority (ICJIA) today announced $45 million in grant funding will support 148 programs run by small organizations in communities hardest hit by the failed war on drugs.\n",
+     "category": "news",
+     "searchMeta": "",
+     "published_at": "2022-06-23T19:45:29.328Z",
+     "dateOverride": null,
+     "tags": [],
+     "splash": {
+      "name": "Letterhead.jpg",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/Letterhead_b25167c13f.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Letterhead.jpg",
+        "hash": "thumbnail_Letterhead_b25167c13f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 245,
+        "height": 91,
+        "size": 3.12,
+        "path": null,
+        "url": "/uploads/thumbnail_Letterhead_b25167c13f.jpg"
+       },
+       "medium": {
+        "name": "medium_Letterhead.jpg",
+        "hash": "medium_Letterhead_b25167c13f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 278,
+        "size": 10.35,
+        "path": null,
+        "url": "/uploads/medium_Letterhead_b25167c13f.jpg"
+       },
+       "small": {
+        "name": "small_Letterhead.jpg",
+        "hash": "small_Letterhead_b25167c13f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 185,
+        "size": 6.71,
+        "path": null,
+        "url": "/uploads/small_Letterhead_b25167c13f.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "36",
+     "title": "DEADLINE EXTENDED: ICJIA Requests Public Input for Promoting Successful and Effective Justice Assistance Grant Programming",
+     "created_at": "2022-07-12T15:09:35.004Z",
+     "updated_at": "2024-06-27T18:38:57.362Z",
+     "slug": "justice-assistance-grants-request-for-input",
+     "summary": "ICJIA, the state administering agency for the federal Edward Byrne Memorial Justice Assistance Grant Program (JAG), is seeking public input on its federal fiscal year 2022 JAG application. JAG funds can be used for state and local initiatives, technical assistance, training, personnel, equipment, supplies, contractual support, and information systems for criminal justice in any of the purpose areas. In its application for these funds, ICJIA will submit a program narrative that includes a five-year strategic plan to be approved by the ICJIA Board. You are invited to comment on these priorities. ",
+     "category": "news",
+     "searchMeta": null,
+     "published_at": "2022-07-12T15:10:08.224Z",
+     "dateOverride": null,
+     "tags": [],
+     "splash": {
+      "name": "StateSeal_FullColor_Blue.jpg",
+      "caption": "",
+      "alternativeText": "logo",
+      "url": "/uploads/State_Seal_Full_Color_Blue_33b14d8ea6.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_StateSeal_FullColor_Blue.jpg",
+        "hash": "thumbnail_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 156,
+        "height": 156,
+        "size": 10.82,
+        "path": null,
+        "url": "/uploads/thumbnail_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       },
+       "medium": {
+        "name": "medium_StateSeal_FullColor_Blue.jpg",
+        "hash": "medium_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 750,
+        "size": 148.6,
+        "path": null,
+        "url": "/uploads/medium_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       },
+       "small": {
+        "name": "small_StateSeal_FullColor_Blue.jpg",
+        "hash": "small_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 500,
+        "size": 78.49,
+        "path": null,
+        "url": "/uploads/small_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "37",
+     "title": "Language Services Announcement",
+     "created_at": "2022-10-14T15:00:05.988Z",
+     "updated_at": "2022-10-17T13:55:43.105Z",
+     "slug": "language-services-announcement",
+     "summary": "To support its goals of being inclusive and accessible to all, ICJIA provides free language assistance services to individuals whose primary language is not English. Language assistance services include providing qualified interpreters and translating documents to ease access to important information about ICJIA programs, benefits, and activities. These services are available in various languages.",
+     "category": "news",
+     "searchMeta": "r3 lap ",
+     "published_at": "2022-10-14T15:00:10.888Z",
+     "dateOverride": null,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "38",
+     "title": "ICJIA Announces $255,000 Grant Opportunity to Ease Transportation Barriers for Justice-Impacted Individuals ",
+     "created_at": "2022-10-20T13:36:47.560Z",
+     "updated_at": "2026-11-16T15:09:17.329Z",
+     "slug": "icjia-announces-255-000-grant-opportunity-to-ease-transportation-barriers-for-justice-impacted-individuals",
+     "summary": "ICJIA today announced a $255,000 funding opportunity to support justice-impacted individuals in need of transportation to meet their pre-trial court, probation, or parole conditions.\n",
+     "category": "news",
+     "searchMeta": null,
+     "published_at": "2022-10-20T13:43:14.143Z",
+     "dateOverride": null,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "39",
+     "title": "ICJIA Budget Committee Funding Actions",
+     "created_at": "2022-10-24T17:17:44.866Z",
+     "updated_at": "2023-01-29T15:40:20.013Z",
+     "slug": "icjia-budget-committee-funding-actions",
+     "summary": "Read a summary of Budget Committee Meeting actions taken Thursday, October 20, 2022.",
+     "category": "news",
+     "searchMeta": null,
+     "published_at": "2022-10-24T17:17:50.130Z",
+     "dateOverride": null,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "40",
+     "title": "ICJIA Budget Committee Funding Actions 12/15/22",
+     "created_at": "2022-12-16T18:07:38.850Z",
+     "updated_at": "2023-01-30T14:22:13.227Z",
+     "slug": "icjia-budget-committee-funding-actions-12-15-22",
+     "summary": "Read a summary of Budget Committee Meeting actions taken Thursday, December 15.",
+     "category": "news",
+     "searchMeta": null,
+     "published_at": "2022-12-16T18:07:42.257Z",
+     "dateOverride": null,
+     "tags": [],
+     "splash": {
+      "name": "StateSeal_FullColor_Blue.jpg",
+      "caption": "",
+      "alternativeText": "logo",
+      "url": "/uploads/State_Seal_Full_Color_Blue_33b14d8ea6.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_StateSeal_FullColor_Blue.jpg",
+        "hash": "thumbnail_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 156,
+        "height": 156,
+        "size": 10.82,
+        "path": null,
+        "url": "/uploads/thumbnail_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       },
+       "medium": {
+        "name": "medium_StateSeal_FullColor_Blue.jpg",
+        "hash": "medium_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 750,
+        "size": 148.6,
+        "path": null,
+        "url": "/uploads/medium_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       },
+       "small": {
+        "name": "small_StateSeal_FullColor_Blue.jpg",
+        "hash": "small_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 500,
+        "size": 78.49,
+        "path": null,
+        "url": "/uploads/small_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "41",
+     "title": "Top 10 Most Popular Publications of 2022",
+     "created_at": "2023-01-09T17:37:57.888Z",
+     "updated_at": "2023-01-09T17:40:47.942Z",
+     "slug": "top-10-most-popular-publications-of-2",
+     "summary": "Check out ICJIA's Top 10 most downloaded products of 2022!",
+     "category": "news",
+     "searchMeta": null,
+     "published_at": "2023-01-09T17:38:04.591Z",
+     "dateOverride": null,
+     "tags": [],
+     "splash": {
+      "name": "CC ICJIA 2022 Top 10 .png",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/CC_ICJIA_2022_Top_10_b4cdf72889.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_CC ICJIA 2022 Top 10 .png",
+        "hash": "thumbnail_CC_ICJIA_2022_Top_10_b4cdf72889",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 121,
+        "height": 156,
+        "size": 19.39,
+        "path": null,
+        "url": "/uploads/thumbnail_CC_ICJIA_2022_Top_10_b4cdf72889.png"
+       },
+       "large": {
+        "name": "large_CC ICJIA 2022 Top 10 .png",
+        "hash": "large_CC_ICJIA_2022_Top_10_b4cdf72889",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 773,
+        "height": 1000,
+        "size": 304.51,
+        "path": null,
+        "url": "/uploads/large_CC_ICJIA_2022_Top_10_b4cdf72889.png"
+       },
+       "medium": {
+        "name": "medium_CC ICJIA 2022 Top 10 .png",
+        "hash": "medium_CC_ICJIA_2022_Top_10_b4cdf72889",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 579,
+        "height": 750,
+        "size": 187.97,
+        "path": null,
+        "url": "/uploads/medium_CC_ICJIA_2022_Top_10_b4cdf72889.png"
+       },
+       "small": {
+        "name": "small_CC ICJIA 2022 Top 10 .png",
+        "hash": "small_CC_ICJIA_2022_Top_10_b4cdf72889",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 386,
+        "height": 500,
+        "size": 97.94,
+        "path": null,
+        "url": "/uploads/small_CC_ICJIA_2022_Top_10_b4cdf72889.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "42",
+     "title": "ICJIA Quarterly Research Newsletter",
+     "created_at": "2023-01-18T15:52:03.288Z",
+     "updated_at": "2023-01-18T16:22:09.445Z",
+     "slug": "icjia-quarterly-research-newsletter",
+     "summary": "Check out the latest Research & Analysis Update newsletter, spotlighting new research, grant projects, and more! ",
+     "category": "news",
+     "searchMeta": null,
+     "published_at": "2023-01-18T16:19:29.934Z",
+     "dateOverride": null,
+     "tags": [],
+     "splash": {
+      "name": "RA Newsletter cover.png",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/RA_Newsletter_cover_f079b55a19.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_RA Newsletter cover.png",
+        "hash": "thumbnail_RA_Newsletter_cover_f079b55a19",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 121,
+        "height": 156,
+        "size": 27.26,
+        "path": null,
+        "url": "/uploads/thumbnail_RA_Newsletter_cover_f079b55a19.png"
+       },
+       "large": {
+        "name": "large_RA Newsletter cover.png",
+        "hash": "large_RA_Newsletter_cover_f079b55a19",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 773,
+        "height": 1000,
+        "size": 540.32,
+        "path": null,
+        "url": "/uploads/large_RA_Newsletter_cover_f079b55a19.png"
+       },
+       "medium": {
+        "name": "medium_RA Newsletter cover.png",
+        "hash": "medium_RA_Newsletter_cover_f079b55a19",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 579,
+        "height": 750,
+        "size": 340.1,
+        "path": null,
+        "url": "/uploads/medium_RA_Newsletter_cover_f079b55a19.png"
+       },
+       "small": {
+        "name": "small_RA Newsletter cover.png",
+        "hash": "small_RA_Newsletter_cover_f079b55a19",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 386,
+        "height": 500,
+        "size": 174.04,
+        "path": null,
+        "url": "/uploads/small_RA_Newsletter_cover_f079b55a19.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "43",
+     "title": "ICJIA Affirmative Action Plan FY2023",
+     "created_at": "2023-01-30T13:52:18.529Z",
+     "updated_at": "2023-02-04T23:06:24.963Z",
+     "slug": "affirmative-action-plan-fy-2023",
+     "summary": "Under Title VII of the 1964 Civil Rights Act, and the 1980 Illinois Human Rights Act, all employees and applicants are entitled to equal opportunity for all staff positions within the Illinois Criminal Justice Information Authority (Authority).",
+     "category": "news",
+     "searchMeta": "policy plan discrimination ",
+     "published_at": "2023-01-30T13:52:20.079Z",
+     "dateOverride": null,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "44",
+     "title": "Criminal History Record Checks For Federally Assisted Housing Applications: A Progress Report",
+     "created_at": "2023-02-03T23:36:25.341Z",
+     "updated_at": "2023-02-07T16:54:20.657Z",
+     "slug": "criminal-history-record-checks-for-federally-assisted-housing-applications-progress-report",
+     "summary": "Section 8.10a of the Housing Authorities Act requires all Illinois public housing programs to collect\nand report to the Illinois Criminal Justice Information Authority (ICJIA) the following on an annual\nbasis.",
+     "category": "news",
+     "searchMeta": "chri records housing article ",
+     "published_at": "2023-02-03T23:36:26.734Z",
+     "dateOverride": "2023-02-07",
+     "tags": [],
+     "splash": {
+      "name": "StateSeal_FullColor_Blue.jpg",
+      "caption": "",
+      "alternativeText": "logo",
+      "url": "/uploads/State_Seal_Full_Color_Blue_33b14d8ea6.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_StateSeal_FullColor_Blue.jpg",
+        "hash": "thumbnail_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 156,
+        "height": 156,
+        "size": 10.82,
+        "path": null,
+        "url": "/uploads/thumbnail_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       },
+       "medium": {
+        "name": "medium_StateSeal_FullColor_Blue.jpg",
+        "hash": "medium_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 750,
+        "size": 148.6,
+        "path": null,
+        "url": "/uploads/medium_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       },
+       "small": {
+        "name": "small_StateSeal_FullColor_Blue.jpg",
+        "hash": "small_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 500,
+        "size": 78.49,
+        "path": null,
+        "url": "/uploads/small_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "45",
+     "title": "ICJIA Budget Committee Funding Actions 2/16/23",
+     "created_at": "2023-02-21T17:01:01.271Z",
+     "updated_at": "2023-02-21T17:55:48.855Z",
+     "slug": "icjia-budget-committee-funding-actions-2-16-23",
+     "summary": "Read a summary of Budget Committee Meeting actions taken on February 15, 2023.",
+     "category": "news",
+     "searchMeta": null,
+     "published_at": "2023-02-21T17:01:04.222Z",
+     "dateOverride": null,
+     "tags": [],
+     "splash": {
+      "name": "StateSeal_FullColor_Blue.jpg",
+      "caption": "",
+      "alternativeText": "logo",
+      "url": "/uploads/State_Seal_Full_Color_Blue_33b14d8ea6.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_StateSeal_FullColor_Blue.jpg",
+        "hash": "thumbnail_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 156,
+        "height": 156,
+        "size": 10.82,
+        "path": null,
+        "url": "/uploads/thumbnail_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       },
+       "medium": {
+        "name": "medium_StateSeal_FullColor_Blue.jpg",
+        "hash": "medium_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 750,
+        "size": 148.6,
+        "path": null,
+        "url": "/uploads/medium_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       },
+       "small": {
+        "name": "small_StateSeal_FullColor_Blue.jpg",
+        "hash": "small_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 500,
+        "size": 78.49,
+        "path": null,
+        "url": "/uploads/small_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "46",
+     "title": "Restore, Reinvest, Renew (R3) 2022 Annual Report",
+     "created_at": "2023-04-07T20:49:47.035Z",
+     "updated_at": "2023-04-07T21:37:21.684Z",
+     "slug": "restore-reinvest-renew-r3-2022-annual-report",
+     "summary": "A Letter from Lieutenant Governor Stratton: The creation of the Restore, Reinvest and Renew (R3) program marked an unprecedented milestone in the State of Illinois: a commitment to addressing decades of underinvestment and harm caused by the war on drugs. ",
+     "category": "news",
+     "searchMeta": null,
+     "published_at": "2023-04-07T20:58:57.347Z",
+     "dateOverride": null,
+     "tags": [
+      {
+       "title": "Restore, Reinvest, Renew (R3)",
+       "slug": "restore-reinvest-renew-r3"
+      }
+     ],
+     "splash": {
+      "name": "Twitter_Logo.png",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/Twitter_Logo_25f9507390.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Twitter_Logo.png",
+        "hash": "thumbnail_Twitter_Logo_25f9507390",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 128,
+        "size": 12.17,
+        "path": null,
+        "url": "/uploads/thumbnail_Twitter_Logo_25f9507390.png"
+       },
+       "large": {
+        "name": "large_Twitter_Logo.png",
+        "hash": "large_Twitter_Logo_25f9507390",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 523,
+        "size": 64.75,
+        "path": null,
+        "url": "/uploads/large_Twitter_Logo_25f9507390.png"
+       },
+       "medium": {
+        "name": "medium_Twitter_Logo.png",
+        "hash": "medium_Twitter_Logo_25f9507390",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 393,
+        "size": 45.4,
+        "path": null,
+        "url": "/uploads/medium_Twitter_Logo_25f9507390.png"
+       },
+       "small": {
+        "name": "small_Twitter_Logo.png",
+        "hash": "small_Twitter_Logo_25f9507390",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 262,
+        "size": 28.29,
+        "path": null,
+        "url": "/uploads/small_Twitter_Logo_25f9507390.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "47",
+     "title": "ICJIA Budget Committee Funding Actions 4/13/23",
+     "created_at": "2023-04-17T18:07:45.526Z",
+     "updated_at": "2023-04-26T20:01:01.984Z",
+     "slug": "icjia-budget-committee-funding-actions-4-13-23",
+     "summary": "View a summary of ICJIA Budget Committee Meeting actions taken on April 13, 2023.",
+     "category": "news",
+     "searchMeta": null,
+     "published_at": "2023-04-26T18:34:21.700Z",
+     "dateOverride": null,
+     "tags": [],
+     "splash": {
+      "name": "StateSeal_FullColor_Blue.jpg",
+      "caption": "",
+      "alternativeText": "logo",
+      "url": "/uploads/State_Seal_Full_Color_Blue_33b14d8ea6.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_StateSeal_FullColor_Blue.jpg",
+        "hash": "thumbnail_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 156,
+        "height": 156,
+        "size": 10.82,
+        "path": null,
+        "url": "/uploads/thumbnail_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       },
+       "medium": {
+        "name": "medium_StateSeal_FullColor_Blue.jpg",
+        "hash": "medium_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 750,
+        "size": 148.6,
+        "path": null,
+        "url": "/uploads/medium_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       },
+       "small": {
+        "name": "small_StateSeal_FullColor_Blue.jpg",
+        "hash": "small_State_Seal_Full_Color_Blue_33b14d8ea6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 500,
+        "size": 78.49,
+        "path": null,
+        "url": "/uploads/small_State_Seal_Full_Color_Blue_33b14d8ea6.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "48",
+     "title": "Spring 2023 Research & Analysis Update",
+     "created_at": "2023-04-27T16:11:05.649Z",
+     "updated_at": "2023-04-27T17:13:54.107Z",
+     "slug": "spring-2023-research-and-analysis-update",
+     "summary": "Check out the latest Research & Analysis Update newsletter, spotlighting new research, grant projects, and more! ",
+     "category": "news",
+     "searchMeta": null,
+     "published_at": "2023-04-27T16:11:23.009Z",
+     "dateOverride": null,
+     "tags": [],
+     "splash": {
+      "name": "SPring 2023 newsletter cover.png",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/S_Pring_2023_newsletter_cover_697fc448f4.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_SPring 2023 newsletter cover.png",
+        "hash": "thumbnail_S_Pring_2023_newsletter_cover_697fc448f4",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 121,
+        "height": 156,
+        "size": 27.56,
+        "path": null,
+        "url": "/uploads/thumbnail_S_Pring_2023_newsletter_cover_697fc448f4.png"
+       },
+       "large": {
+        "name": "large_SPring 2023 newsletter cover.png",
+        "hash": "large_S_Pring_2023_newsletter_cover_697fc448f4",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 773,
+        "height": 1000,
+        "size": 632.13,
+        "path": null,
+        "url": "/uploads/large_S_Pring_2023_newsletter_cover_697fc448f4.png"
+       },
+       "medium": {
+        "name": "medium_SPring 2023 newsletter cover.png",
+        "hash": "medium_S_Pring_2023_newsletter_cover_697fc448f4",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 579,
+        "height": 750,
+        "size": 389.6,
+        "path": null,
+        "url": "/uploads/medium_S_Pring_2023_newsletter_cover_697fc448f4.png"
+       },
+       "small": {
+        "name": "small_SPring 2023 newsletter cover.png",
+        "hash": "small_S_Pring_2023_newsletter_cover_697fc448f4",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 386,
+        "height": 500,
+        "size": 194.71,
+        "path": null,
+        "url": "/uploads/small_S_Pring_2023_newsletter_cover_697fc448f4.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "49",
+     "title": "Spring 2023 Illinois HEALS CONNECT Newsletter",
+     "created_at": "2023-04-27T16:41:10.396Z",
+     "updated_at": "2023-04-27T16:41:30.435Z",
+     "slug": "spring-2023-illinois-heals-newsletter",
+     "summary": "Check out the latest Illinois HEALS CONNECT newsletter. This final issue features Illinois program updates and new resources applicable to serving victims of crime. ",
+     "category": "news",
+     "searchMeta": null,
+     "published_at": "2023-04-27T16:41:13.697Z",
+     "dateOverride": null,
+     "tags": [],
+     "splash": {
+      "name": "IL HEALS cover.png",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/IL_HEALS_cover_b0a2aa91df.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_IL HEALS cover.png",
+        "hash": "thumbnail_IL_HEALS_cover_b0a2aa91df",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 110,
+        "height": 156,
+        "size": 26.08,
+        "path": null,
+        "url": "/uploads/thumbnail_IL_HEALS_cover_b0a2aa91df.png"
+       },
+       "large": {
+        "name": "large_IL HEALS cover.png",
+        "hash": "large_IL_HEALS_cover_b0a2aa91df",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 707,
+        "height": 1000,
+        "size": 661.64,
+        "path": null,
+        "url": "/uploads/large_IL_HEALS_cover_b0a2aa91df.png"
+       },
+       "medium": {
+        "name": "medium_IL HEALS cover.png",
+        "hash": "medium_IL_HEALS_cover_b0a2aa91df",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 530,
+        "height": 750,
+        "size": 400.51,
+        "path": null,
+        "url": "/uploads/medium_IL_HEALS_cover_b0a2aa91df.png"
+       },
+       "small": {
+        "name": "small_IL HEALS cover.png",
+        "hash": "small_IL_HEALS_cover_b0a2aa91df",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 354,
+        "height": 500,
+        "size": 195.89,
+        "path": null,
+        "url": "/uploads/small_IL_HEALS_cover_b0a2aa91df.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "50",
+     "title": "ICJIA Fiscal Year 2022 Annual Report",
+     "created_at": "2023-05-01T18:32:39.223Z",
+     "updated_at": "2023-05-01T18:51:48.293Z",
+     "slug": "icjia-fiscal-year-2022-annual-report",
+     "summary": "View the ICJIA Fiscal Year 2022 Annual Report",
+     "category": "news",
+     "searchMeta": "",
+     "published_at": "2023-05-01T18:41:34.909Z",
+     "dateOverride": null,
+     "tags": [],
+     "splash": {
+      "name": "ICJIA Annual Report cover (2).png",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/ICJIA_Annual_Report_cover_2_f2f82bbde2.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_ICJIA Annual Report cover (2).png",
+        "hash": "thumbnail_ICJIA_Annual_Report_cover_2_f2f82bbde2",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 85,
+        "size": 15.66,
+        "path": null,
+        "url": "/uploads/thumbnail_ICJIA_Annual_Report_cover_2_f2f82bbde2.png"
+       },
+       "large": {
+        "name": "large_ICJIA Annual Report cover (2).png",
+        "hash": "large_ICJIA_Annual_Report_cover_2_f2f82bbde2",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 349,
+        "size": 110.02,
+        "path": null,
+        "url": "/uploads/large_ICJIA_Annual_Report_cover_2_f2f82bbde2.png"
+       },
+       "medium": {
+        "name": "medium_ICJIA Annual Report cover (2).png",
+        "hash": "medium_ICJIA_Annual_Report_cover_2_f2f82bbde2",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 262,
+        "size": 74.17,
+        "path": null,
+        "url": "/uploads/medium_ICJIA_Annual_Report_cover_2_f2f82bbde2.png"
+       },
+       "small": {
+        "name": "small_ICJIA Annual Report cover (2).png",
+        "hash": "small_ICJIA_Annual_Report_cover_2_f2f82bbde2",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 174,
+        "size": 43.25,
+        "path": null,
+        "url": "/uploads/small_ICJIA_Annual_Report_cover_2_f2f82bbde2.png"
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

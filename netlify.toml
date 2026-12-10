@@ -1,9 +1,9 @@
 [build]
   # The unit tests run first: a failing test stops the build, and the live site
   # stays on the last good deploy (this covers merges, direct pushes and the
-  # nightly rebuild). tests:ci leaves out config.spec.js, which needs the
-  # public/api/*.json files the build itself generates. The tests read only
-  # saved fixtures, never the CMS.
+  # nightly rebuild). tests:ci is the whole unit suite. The tests read only
+  # saved CMS answers and fixtures, never the CMS (tests/generators/offline.cjs
+  # refuses network use), so editing the CMS cannot fail a build.
   command = "npm run tests:ci && npm run build"
   publish = "dist"
 

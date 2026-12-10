@@ -84,6 +84,40 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.162] - 2026-12-10
+
+### tests: the content generators run on saved CMS answers; no test can be failed by a CMS change
+
+Test plan phase 2. The 16 generators the build runs (`generate:search` and `generate:feeds`: the `public/api` lists,
+the search index, the sitemap and the news/funding/meetings/employment feeds) now run in the tests, unchanged, as
+separate Node processes, on saved CMS answers, and all 25 files they write must match golden copies.
+
+- `tests/generators/offline.cjs` (new): loaded before a generator, it replaces axios's network layer. In replay (the
+  tests) every CMS answer comes from `tests/generators/responses/`; a request with no saved answer throws, and
+  `http`, `https` and `fetch` are refused, so nothing reaches the network. The clock is frozen
+  (2026-12-10 12:00 Chicago), so date-based output is the same on every run.
+- `tests/generators/record.mjs` (new): the only part of the tests that talks to the CMS, run by hand to refresh the
+  saved answers: 30 records per list, counts capped to match, meeting passwords saved as `REDACTED`. About 1 MB.
+- `tests/generators/run.cjs` (new): reads the generator list from `package.json`, so the tests run what the build
+  runs. Each run uses a scratch folder with its own copy of `generators/`: `searchIndexAndSitemap.js` loads its input
+  with `require("../public/api/…")`, relative to its own file, and with a linked folder that read the repo's own
+  `public/api`, filled from the live CMS by a dev build (found while building this; 2,484 live records instead of
+  318 saved ones).
+- `tests/unit/generators.spec.js` (new, 34 tests): golden output (the same files, each identical); the list checks
+  moved from `config.spec.js`; the search index holds every saved record and stays far below live size; feeds have
+  items in all three formats and no meeting passwords; a trap that proves replay refuses the network.
+- `tests/unit/config.spec.js`: the checks on `public/api/*.json`, which read files downloaded from the live CMS
+  (such as "publications.json has more than 500 entries"), moved to `generators.spec.js`, on saved data. The file now
+  reads only committed files, so it runs everywhere again: `npm run tests:ci` (Netlify's build) and the CI job are now
+  the whole suite.
+
+After an intended change: `UPDATE_GOLDEN=1 npm run tests`; to refresh the saved CMS answers:
+`node tests/generators/record.mjs`. Read both diffs before committing.
+
+Checked: the whole suite (862 passing, 0 failing) with Node's network use refused in the test process and the repo's
+`public/api` moved away (a fresh checkout with no CMS); two replays write byte-identical files; with the feed size
+changed from 50 to 20 the golden test fails and names the files.
+
 ## [1.5.161] - 2026-12-10
 
 ### chore: loose ends: banner text sanitized, unused code and packages removed, Astro lint and type check green

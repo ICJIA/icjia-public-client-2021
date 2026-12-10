@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>ICJIA Meeting Feed</title>
+        <link>https://icjia.illinois.gov/</link>
+        <description>This is ICJIA's RSS meeting feed.</description>
+        <lastBuildDate>Thu, 10 Dec 2026 18:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>Feed for Node.js</generator>
+        <language>en</language>
+        <image>
+            <title>ICJIA Meeting Feed</title>
+            <url>https://icjia.illinois.gov/icjia-logo.png</url>
+            <link>https://icjia.illinois.gov/</link>
+        </image>
+        <copyright>All rights reserved 2026, Illinois Criminal Justice Information Authority</copyright>
+        <atom:link href="https://icjia.illinois.gov/meetings-rss2.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[SPECIAL] Illinois Domestic Violence Fatality Review Committee Meeting: January 13, 2022]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/illinois-domestic-violence-fatality-review-committee-meeting-january-13-2022/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/illinois-domestic-violence-fatality-review-committee-meeting-january-13-2022/</guid>
+            <pubDate>Thu, 13 Jan 2022 16:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Illinois Domestic Violence Fatality Review Committee Meeting: January 13, 2022</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Illinois Domestic Violence Fatality Review Committee Meeting: January 13, 2022</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/DVFR_1_13_Agenda_d0a0a587a4.pdf">DVFR 1_13 Agenda.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Illinois_Domestic_Violence_Fatality_Review_Bylaws_1_13_22_187f9f2551.pdf">Illinois Domestic Violence Fatality Review Bylaws 1 13 22.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/DVFR_Task_Force_Meeting_Minutes_1_13_2022_Amended_31522_2f6e9ed176.pdf">DVFR Task Force Meeting Minutes 1.13.2022_Amended_31522.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[BUDGET] Budget Committee Meeting: Dec 16, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/budget-committee-meeting-dec-16-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/budget-committee-meeting-dec-16-2021/</guid>
+            <pubDate>Thu, 16 Dec 2021 16:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Thursday, Dec 16, 2021.</p>
+<p>10am to 12pm.</p>
+<p>Location:</p>
+<p>Via WebEx</p>
+]]></description>
+            <content:encoded><![CDATA[<p><strong>Thursday, Dec 16, 2021</strong></p>
+<p>10am to 12pm.</p>
+<p><strong>Location:</strong></p>
+<p>Via WebEx Video Conference / Teleconference</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Materials_121621_cec6ca44e5.pdf">Budget Committee Materials 121621.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Supplemental_Budget_Committee_Materials_121621_2564f83dd9.pdf">Supplemental Budget Committee Materials 121621.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Summary_121621_bb3560e385.pdf">Budget Committee Summary 121621.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Minutes_121621_4f91a9bba4.pdf">Budget Committee Minutes 121621.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Traffic and Pedestrian Stop Data Use and Collection Task Force Meeting: Dec 15, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/traffic-and-pedestrian-stop-data-use-and-collection-task-force-meeting-dec-15-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/traffic-and-pedestrian-stop-data-use-and-collection-task-force-meeting-dec-15-2021/</guid>
+            <pubDate>Wed, 15 Dec 2021 19:30:00 GMT</pubDate>
+            <description><![CDATA[<p>Traffic and Pedestrian Stop Data Use and Collection Task Force Meeting: December 15, 2021</p>
+<p>Time: 1:30-3:00PM Central</p>
+<p>Location: via WebEx Videoconference/Teleconference</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Traffic and Pedestrian Stop Data Use and Collection Task Force Meeting: December 15, 2021</p>
+<p>Time: 1:30-3:00PM Central</p>
+<p>Location: via WebEx Videoconference/Teleconference</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/IL_Traffic_Stop_Task_Force_Agenda_12_15_21_e7ded5f5ed.docx">IL Traffic Stop Task Force Agenda 12-15-21.docx</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Traffic_Stop_Task_Force_Minutes_12_15_21_9327744ba9.docx">Traffic Stop Task Force Minutes 12-15-21.docx</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Illinois Constitutional Rights and Remedies Task Force: Dec 8. 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/illinois-constitutional-rights-and-remedies-task-force-dec-8-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/illinois-constitutional-rights-and-remedies-task-force-dec-8-2021/</guid>
+            <pubDate>Wed, 08 Dec 2021 20:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Public notice is hereby given that the Illinois Task Force on Constitutional Rights and Remedies will conduct a public meeting on 12/8/2021, at 2:00 pm. by WebEx. All interested parties are invited to attend and will be given the opportunity for public comment.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Public notice is hereby given that the Illinois Task Force on Constitutional Rights and Remedies will conduct a public meeting on 12/8/2021, at 2:00 pm. by WebEx. All interested parties are invited to attend and will be given the opportunity for public comment.</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/TFCRR_12_8_Agenda_921d7e44b5.pdf">TFCRR_12.8 _Agenda.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Task_Force_on_Constitutional_Rights_and_Remedies_Recommendations_2faba283e5.pdf">Task Force on Constitutional Rights & Remedies Recommendations.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Proposed_votes_on_recommendations_12_8_5d7dba749c.pdf">Proposed votes on recommendations 12.8.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Illinois Constitutional Rights and Remedies Task Force: Nov 29. 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/llinois-constitutional-rights-and-remedies-task-force-nov-29-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/llinois-constitutional-rights-and-remedies-task-force-nov-29-2021/</guid>
+            <pubDate>Mon, 29 Nov 2021 20:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Public notice is hereby given that the Illinois Task Force on Constitutional Rights and Remedies will
+conduct a public meeting on 11/29/2021, at 2:00 pm. by WebEx. All interested parties are invited to
+attend and will be given the opportunity for public comment.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Public notice is hereby given that the Illinois Task Force on Constitutional Rights and Remedies will
+conduct a public meeting on 11/29/2021, at 2:00 pm. by WebEx. All interested parties are invited to
+attend and will be given the opportunity for public comment.</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/TFCRR_11_29_Agenda_270727b2b7.pdf">TFCRR_11_29_Agenda.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Illinois Constitutional Rights and Remedies Task Force: Nov 15, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/illinois-constitutional-rights-and-remedies-task-force-nov-15-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/illinois-constitutional-rights-and-remedies-task-force-nov-15-2021/</guid>
+            <pubDate>Mon, 15 Nov 2021 20:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Public notice is hereby given that the Illinois Task Force on Constitutional Rights and Remedies will conduct a public meeting on 11/15/2021, at 2:00 pm. by WebEx. All interested parties are invited to attend and will be given the opportunity for public comment.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Public notice is hereby given that the Illinois Task Force on Constitutional Rights and Remedies will conduct a public meeting on 11/15/2021, at 2:00 pm. by WebEx. All interested parties are invited to attend and will be given the opportunity for public comment.</p>
+<p><strong>Date</strong>: November 15, 2021</p>
+<p><strong>Time</strong>: 2:00 pm – 4:00 pm</p>
+<p><strong>Location</strong>: WebEx</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/TFCRR_11_15_Agenda_ef163011c8.pdf">TFCRR_11_15_Agenda.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/TF_Con_Rights_Remedies_Meeting_Minutes_11_15_21_6c08be70d1.docx">TF Con Rights Remedies Meeting Minutes 11-15-21.docx</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] STATEWIDE VIOLENCE PREVENTION AD HOC COMMITTEE: Nov 4, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/statewide-violence-prevention-ad-hoc-committee-nov-4-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/statewide-violence-prevention-ad-hoc-committee-nov-4-2021/</guid>
+            <pubDate>Thu, 04 Nov 2021 15:00:00 GMT</pubDate>
+            <description><![CDATA[<p>STATEWIDE VIOLENCE PREVENTION AD HOC COMMITTEE, November 4, 2021, 10:00 AM-12:00 PM
+Webex Video Conference/Teleconference</p>
+]]></description>
+            <content:encoded><![CDATA[<p>November 4, 2021</p>
+<p>10:00 AM-12:00 PM</p>
+<p><strong>Location:</strong></p>
+<p>Via Webex Video Conference/Teleconference</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/VPAHCAGENDA_Nov4_2736221b45.pdf">VPAHCAGENDANov4.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Illinois Constitutional Rights and Remedies Task Force: Nov 1, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/illinois-task-force-on-constitutional-rights-and-remedies-nov-1-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/illinois-task-force-on-constitutional-rights-and-remedies-nov-1-2021/</guid>
+            <pubDate>Mon, 01 Nov 2021 18:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Public notice is hereby given that the Illinois Task Force on Constitutional Rights and Remedies will
+conduct a public meeting on 11/1/2021, at 1:00 pm. by WebEx. All interested parties are invited to
+attend and will be given the opportunity for public comment.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Public notice is hereby given that the Illinois Task Force on Constitutional Rights and Remedies will
+conduct a public meeting on 11/1/2021, at 1:00 pm. by WebEx. All interested parties are invited to
+attend and will be given the opportunity for public comment.</p>
+<p><strong>Date</strong>: November 1, 2021</p>
+<p><strong>Time</strong>: 1:00 pm – 3:00 pm</p>
+<p><strong>Location</strong>: WebEx</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/TFCRR_11_1_Agenda_35f27c0911.pdf">TFCRR 11_1 Agenda.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Materials_for_Preliminary_Report_752d045ddb.zip">Materials for Preliminary Report.zip</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Constitutional_Rights_Taskforce_f510e4289a.pdf">Constitutional Rights Taskforce.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/TF_Con_Rights_Remedies_Meeting_Minutes_11_1_21_Amended_11_15_21_002_e7499f5be2.docx">TF Con Rights Remedies Meeting Minutes 11-1-21 Amended 11-15-21 (002).docx</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Illinois Constitutional Rights and Remedies Task Force: Oct 25, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/illinois-constitutional-rights-and-remedies-task-force-oct-25-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/illinois-constitutional-rights-and-remedies-task-force-oct-25-2021/</guid>
+            <pubDate>Mon, 25 Oct 2021 18:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Public notice is hereby given that the Illinois Task Force on Constitutional Rights and Remedies will conduct a public meeting on 10/25/2021, at 1:00 pm. by WebEx. All interested parties are invited to attend and will be given the opportunity for public comment.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Public notice is hereby given that the Illinois Task Force on Constitutional Rights and Remedies will conduct a public meeting on 10/25/2021, at 1:00 pm. by WebEx. All interested parties are invited to attend and will be given the opportunity for public comment.</p>
+<p>Date: October 25, 2021</p>
+<p>Time: 1:00 pm – 3:00 pm</p>
+<p>Location: WebEx</p>
+<p>Phone: 312- 535-8110 or US Toll 1-415-655-0002</p>
+<p>Access Code: 2456 460 3049</p>
+<p>Access Password: REDACTED</p>
+<p>Subject: Third Meeting of the Illinois Constitutional Rights and Remedies Task Force</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/TFCRR_10_25_Agenda_v_1_bdfed4173c.docx">TFCRR 10_25 Agenda v.1.docx</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Illinois Constitutional Rights and Remedies Task Force: Oct 21, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/illinois-constitutional-rights-and-remedies-task-force-oct-21-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/illinois-constitutional-rights-and-remedies-task-force-oct-21-2021/</guid>
+            <pubDate>Thu, 21 Oct 2021 20:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Illinois Constitutional Rights and Remedies Task Force: Oct 21, 2021</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Illinois Constitutional Rights and Remedies Task Force: Oct 21, 2021</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Materials_submitted_10_13_21_2_b1cd1ff3dc.zip">Materials submitted 10.13.21(2).zip</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Materials_submitted_by_10_13_2021_42789bec05.zip">Materials submitted by 10.13.2021.zip</a></li><li><a href="https://agency.icjia-api.cloud/uploads/TFCRR_10_21_Agenda_7523a5d030.pdf">TFCRR 10_21 Agenda.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/TFCRR_Recommendations_f9eb6ada89.zip">TFCRR Recommendations.zip</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[BUDGET] Budget Committee Meeting: Oct 21, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/budget-committee-meeting-oct-21-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/budget-committee-meeting-oct-21-2021/</guid>
+            <pubDate>Thu, 21 Oct 2021 15:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Thu 10/21/2021 10:00 AM - 12:00 PM</p>
+<p>WebEx</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Thu 10/21/2021 10:00 AM - 12:00 PM</p>
+<p>WebEx</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Materials_102121v2_32d0dd6009.pdf">Budget_Committee_Materials_102121v2.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/VOCA_memo_for_102121_v12_Revised_01299a12d7.pdf">VOCA memo for 102121 v12 Revised.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Summary_102121_d38de8656f.pdf">Budget_Committee_Summary_102121.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Minutes_102121_b9e3daef68.pdf">Budget Committee Minutes 102121.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Illinois Constitutional Rights and Remedies Task Force: Oct 7, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/illinois-constitutional-rights-and-remedies-task-force-meeting-october-7-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/illinois-constitutional-rights-and-remedies-task-force-meeting-october-7-2021/</guid>
+            <pubDate>Thu, 07 Oct 2021 17:00:00 GMT</pubDate>
+            <description><![CDATA[<p>ILLINOIS CONSTITUTIONAL RIGHTS AND REMEDIES TASK FORCE MEETING: OCTOBER 7, 2021</p>
+]]></description>
+            <content:encoded><![CDATA[<p>ILLINOIS CONSTITUTIONAL RIGHTS AND REMEDIES TASK FORCE MEETING: OCTOBER 7, 2021</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/TFCRR_10_7_Agenda_6b62f7390a.pdf">TFCRR 10_7 Agenda.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Illinois_Constitutional_Rights_Remedies_Task_Force_Bylaws_10_5_2021_82b4161856.pdf">Illinois Constitutional Rights  Remedies Task Force Bylaws 10 5 2021.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/TF_Con_Right_Remedies_Readings_bbfb74c299.zip">TF Con Right Remedies Readings.zip</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Illinois Constitutional Rights and Remedies Task Force: Sep 23, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/illinois-constitutional-rights-and-remedies-task-force/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/illinois-constitutional-rights-and-remedies-task-force/</guid>
+            <pubDate>Thu, 23 Sep 2021 15:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Location
+Via WebEx Video Conference/Teleconference</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Location:</p>
+<p>Via WebEx Video Conference/Teleconference</p>
+<p>20 ILCS 5165/4-5 P.A. 101-652</p>
+<p>Thursday, September 23, 2021, 10:00 a.m. – 12:00 p.m.</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Updated_Constitutional_Rights_and_Remedies_Agenda_09_23_21_cf6193ad43.pdf">Updated Constitutional Rights and Remedies Agenda 09-23-21.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Traffic and Pedestrian Stop Data Use and Collection Task Force Meeting: September 22, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/traffic-and-pedestrian-stop-data-use-and-collection-task-force-meeting-september-22-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/traffic-and-pedestrian-stop-data-use-and-collection-task-force-meeting-september-22-2021/</guid>
+            <pubDate>Wed, 22 Sep 2021 18:30:00 GMT</pubDate>
+            <description><![CDATA[<p>Traffic and Pedestrian Stop Data Use and Collection Task Force Meeting, Wednesday, September 22, 2021</p>
+<p>1:30 p.m. to 3:00 p.m.</p>
+<p>Location: Via Webex Video Conference/Teleconference</p>
+<p>Agenda to follow.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Traffic and Pedestrian Stop Data Use and Collection Task Force Meeting, Wednesday, September 22, 2021</p>
+<p>1:30 p.m. to 3:00 p.m.</p>
+<p>Location: Via Webex Video Conference/Teleconference</p>
+<p>Agenda to follow.</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Traffic_Stop_Task_Force_Minutes_09_22_21_65f4880cb6.docx">Traffic Stop Task Force Minutes 09-22-21.docx</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[BOARD] Authority Board Meeting: Sep 16, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/authority-board-meeting-sep-16-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/authority-board-meeting-sep-16-2021/</guid>
+            <pubDate>Thu, 16 Sep 2021 15:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Authority Board Meeting</p>
+<p>Thursday, September 16. 10a to 12p.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Authority Board Meeting</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/1_Board_Agenda_09_16_21_mdj_b954071190.docx">1 Board Agenda 09.16.21 mdj.docx</a></li><li><a href="https://agency.icjia-api.cloud/uploads/4_Authority_Board_Meeting_Minutes_9_16_21_mdj_24c9d17b77.docx">4 Authority Board Meeting Minutes 9.16.21 mdj.docx</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Statewide Violence Prevention Ad Hoc Committee: September 2, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/statewide-violence-prevention-ad-hoc-committee-september-2-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/statewide-violence-prevention-ad-hoc-committee-september-2-2021/</guid>
+            <pubDate>Thu, 02 Sep 2021 15:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Location:
+Via Webex Video Conference/Teleconference</p>
+]]></description>
+            <content:encoded><![CDATA[<p><strong>Location:</strong></p>
+<p>Via Webex Video Conference/Teleconference</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/VPAHCAGENDA_Sept_2_ff85931400.pdf">VPAHCAGENDASept 2.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[BUDGET] Budget Committee Meeting: Aug 19, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/budget-committee-meeting-aug-19-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/budget-committee-meeting-aug-19-2021/</guid>
+            <pubDate>Thu, 19 Aug 2021 15:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Budget Committee, Thursday, August 19, 2021, 10:00am to 12:00pm.</p>
+]]></description>
+            <content:encoded><![CDATA[<h2 id="location" tabindex="-1">Location</h2>
+<p>Via WebEx Video Conference / Teleconference</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Materials_081921_82886ff5e8.pdf">Budget Committee Materials 081921.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Summary_081921_9198f6e091.pdf">Budget Committee Summary 081921.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Minutes_081921_5e65e71c28.pdf">Budget Committee Minutes 081921.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[IRB] IRB Meeting: July 21, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/irb-meeting-july-21-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/irb-meeting-july-21-2021/</guid>
+            <pubDate>Wed, 21 Jul 2021 15:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Institutional Review Board,
+July 21, 2021,
+10:00 am- 11:00 am,
+Illinois Criminal Justice Information Authority,
+300 W. Adams Street, Suite 200,
+Chicago, IL 60606,</p>
+]]></description>
+            <content:encoded><![CDATA[<p><strong>Institutional Review Board</strong></p>
+<p>July 21, 2021</p>
+<p>10:00 am- 11:00 am</p>
+<p>Illinois Criminal Justice Information Authority</p>
+<p>300 W. Adams Street, Suite 200</p>
+<p>Chicago, IL 60606</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/IRB_Agenda7212021_acf71aeaec.pdf">IRBAgenda7212021.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Statewide Violence Prevention Ad Hoc Committee: July 20, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/statewide-violence-prevention-ad-hoc-committee-july-20-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/statewide-violence-prevention-ad-hoc-committee-july-20-2021/</guid>
+            <pubDate>Tue, 20 Jul 2021 15:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Location: Via Webex Video Conference/Teleconference</p>
+]]></description>
+            <content:encoded><![CDATA[<p><strong>Location:</strong></p>
+<p>Via Webex Video Conference/Teleconference</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/VPAHCAGENDA_72021_27d255a984.pdf">VPAHCAGENDA72021.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Traffic and Pedestrian Stop Data Use and Collection Task Force Meeting: June 30, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/traffic-and-pedestrian-stop-data-use-and-collection-task-force-meeting-june-30-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/traffic-and-pedestrian-stop-data-use-and-collection-task-force-meeting-june-30-2021/</guid>
+            <pubDate>Wed, 30 Jun 2021 18:30:00 GMT</pubDate>
+            <description><![CDATA[<p>Location: Via Webex Video Conference/Teleconference</p>
+]]></description>
+            <content:encoded><![CDATA[<p><strong>Location:</strong></p>
+<p>Via Webex Video Conference/Teleconference</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/IL_Traffic_Stop_Task_Force_Agenda_06_30_21_587599a99e.pdf">IL Traffic Stop Task Force Agenda 06-30-21.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Traffic_Stop_Task_Force_Minutes_06_30_21_603ce14068.docx">Traffic Stop Task Force Minutes 06-30-21.docx</a></li><li><a href="https://agency.icjia-api.cloud/uploads/IL_Traffic_Stop_Task_Force_Agenda_06_30_21_1ca9e74533.docx">IL Traffic Stop Task Force Agenda 06-30-21.docx</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[BUDGET] Budget Committee Meeting June 25 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/budget-committee-meeting-june-25-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/budget-committee-meeting-june-25-2021/</guid>
+            <pubDate>Fri, 25 Jun 2021 15:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Budget Committee Meeting</p>
+<p>Friday, June 25, 2021.</p>
+<p>10am to 12pm.</p>
+<p>Location:</p>
+<p>Via WebEx</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Budget Committee Meeting</p>
+<p>Friday, June 25, 2021.</p>
+<p>10am to 12pm.</p>
+<p>Location:</p>
+<p>Via WebEx</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Summary_062521_abf37a36a7.pdf">Budget_Committee_Summary_062521.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Minutes_062521_afec7d0f5d.pdf">Budget_Committee_Minutes_062521.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Materials_062521_fb94249487.pdf">Budget_Committee_Materials_062521.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[BUDGET] Budget Committee Meeting May 14 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/budget-committee-meeting-may-14-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/budget-committee-meeting-may-14-2021/</guid>
+            <pubDate>Fri, 14 May 2021 17:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Budget Committee Meeting</p>
+<p>Friday, May 14, 2021.</p>
+<p>11am to 12pm.</p>
+<p>Location:</p>
+<p>Via WebEx</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Budget Committee Meeting</p>
+<p>Friday, May 14, 2021.</p>
+<p>11am to 12pm.</p>
+<p>Location:</p>
+<p>Via WebEx</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Minutes_051421_fb1451ba21.pdf">Budget_Committee_Minutes_051421.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Summary_051421_44c18b3f9b.pdf">Budget_Committee_Summary_051421.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Materials_051421_f8b3b35d2c.pdf">Budget_Committee_Materials_051421.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[BUDGET] Budget Committee Meeting April 15 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/budget-committee-meeting-april-15-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/budget-committee-meeting-april-15-2021/</guid>
+            <pubDate>Thu, 15 Apr 2021 17:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Budget Committee Meeting</p>
+<p>Thursday, April 15, 2021.</p>
+<p>10am to 12pm.</p>
+<p>Location:</p>
+<p>Via WebEx</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Budget Committee Meeting</p>
+<p>Thursday, April 15, 2021.</p>
+<p>10am to 12pm.</p>
+<p>Location:</p>
+<p>Via WebEx</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Summary_041521_4d2f7f5042.pdf">Budget_Committee_Summary_041521.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Minutes_041521_07aa3b7e78.pdf">Budget_Committee_Minutes_041521.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Materials_041521v2_50ba920c4a.pdf">Budget_Committee_Materials_041521v2.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[BOARD] Authority Board Meeting: March 18, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/authority-board-meeting-march-18-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/authority-board-meeting-march-18-2021/</guid>
+            <pubDate>Thu, 18 Mar 2021 15:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Regular Board Meeting, Thursday, March 18, 2021, 10:00 a.m. to 12:00 p.m., Illinois Criminal Justice Information Authority</p>
+]]></description>
+            <content:encoded><![CDATA[<p><strong>Regular Board Meeting</strong></p>
+<p>Thursday, March 18, 2021</p>
+<p>10:00 a.m. to 12:00 p.m.</p>
+<p>Illinois Criminal Justice Information Authority</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/1_Board_Agenda_03_18_21_mdj_13b5c3f47d.pdf">1 Board Agenda 03.18.21 mdj.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/3_Authority_Board_Meeting_Minutes_3_18_21_mdj_ce_8900978797.pdf">3 Authority Board Meeting Minutes 3.18.21 mdj ce.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Traffic and Pedestrian Stop Data Use and Collection Task Force Meeting: March 17, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/traffic-and-pedestrian-stop-data-use-and-collection-task-force-meeting-march-17-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/traffic-and-pedestrian-stop-data-use-and-collection-task-force-meeting-march-17-2021/</guid>
+            <pubDate>Wed, 17 Mar 2021 18:30:00 GMT</pubDate>
+            <description><![CDATA[<p>Location: Via WebEx Video Conference/Teleconference</p>
+]]></description>
+            <content:encoded><![CDATA[<p><strong>Location</strong></p>
+<p>Via WebEx Video Conference/Teleconference</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Traffic_Stop_Task_Force_Minutes_03_17_21_af0371a704.docx">Traffic Stop Task Force Minutes 03-17-21.docx</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[BUDGET] Budget Committee February 18 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/budget-committee-february-18-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/budget-committee-february-18-2021/</guid>
+            <pubDate>Thu, 18 Feb 2021 16:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Budget Committee Meeting</p>
+<p>Thursday, February 18, 2021.</p>
+<p>10am to 12pm.</p>
+<p>Location:</p>
+<p>Via WebEx</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Budget Committee Meeting</p>
+<p>Thursday, February 18, 2021.</p>
+<p>10am to 12pm.</p>
+<p>Location:</p>
+<p>Via WebEx</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Summary_021821_e18d80e810.pdf">Budget_Committee_Summary_021821.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Minutes_021821_d3c8ca0eb4.pdf">Budget_Committee_Minutes_021821.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Materials_021821_724fa764a1.pdf">Budget_Committee_Materials_021821.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[BUDGET] Budget Committee January 27 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/budget-committee-January-27-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/budget-committee-January-27-2021/</guid>
+            <pubDate>Wed, 27 Jan 2021 16:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Wednesday, January 27, 2021.</p>
+<p>10am to 12pm.</p>
+<p>Location:</p>
+<p>Via WebEx</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Budget Committee Meeting</p>
+<p>Wednesday, January 27, 2021.</p>
+<p>10am to 12pm.</p>
+<p>Location:</p>
+<p>Via WebEx</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Materials_012721_f969a5da21.pdf">Budget_Committee_Materials_012721.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Summary_012721_f168de87f6.pdf">Budget_Committee_Summary 012721.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Minutes_012721_ff0d840e27.pdf">Budget_Committee_Minutes_012721.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[BOARD] Authority Board Meeting: Jan 21, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/authority-board-meeting-jan-21-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/authority-board-meeting-jan-21-2021/</guid>
+            <pubDate>Thu, 21 Jan 2021 18:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Regular Board Meeting, Thursday, January 21, 2021, 10:00 a.m. to 12:00 p.m. Illinois Criminal Justice Information Authority</p>
+]]></description>
+            <content:encoded><![CDATA[<p><strong>Regular Board Meeting</strong></p>
+<p>Thursday, January 21, 2021</p>
+<p>10:00 a.m. to 12:00 p.m.</p>
+<p>Illinois Criminal Justice Information Authority</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/3_Grants_Update_1_14_21_a0309c5c48.pdf">3 Grants Update 1.14.21.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/4_NOFO_schedule_1_13_21_e3f2fe033e.pdf">4 NOFO schedule 1.13.21.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/5_RA_update_1_13_21_5f50889b68.pdf">5 RA update 1-13-21.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/1_Board_Agenda_01_21_21_mdj_8be9fe6f01.pdf">1 Board Agenda 01.21.21 mdj.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/2_Meeting_Minutes_9_17_2020_1_mdj_b21dcb399c.pdf">2 Meeting Minutes 9.17.2020 (1) mdj.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Statewide_Violence_Prevention_Plan_Jan_21_board_mtg_presentation_RG_RD_9341802279.pptx">Statewide Violence Prevention Plan Jan 21 board mtg presentation_RG RD.pptx</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Meeting_Minutes_1_21_21_ce_2550d5ad4e.pdf">Meeting Minutes 1.21.21 ce.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/2_Meeting_Minutes_1_21_21_mdj_e579e01a30.pdf">2 Meeting Minutes 1.21.21 mdj.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[BUDGET] Budget Committee Meeting: Jan 12, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/budget-committee-meeting-jan-12-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/budget-committee-meeting-jan-12-2021/</guid>
+            <pubDate>Tue, 12 Jan 2021 16:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Budget Committee Meeting, January 12, 2021, 10:00 a.m. to 12:00 p.m., Illinois Criminal Justice Information Authority</p>
+]]></description>
+            <content:encoded><![CDATA[<p><strong>Budget Committee Meeting</strong></p>
+<p>January 12, 2021, 10:00 a.m. to 12:00 p.m., Illinois Criminal Justice Information Authority</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/011221_Budget_Committee_Summary_ab96261946.pdf">011221 Budget Committee Summary.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/BC_MINUTES_011221_b099c5963c.pdf">BC MINUTES 011221.pdf</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Minutes_011221_8415d3296f.pdf">Budget Committee Minutes 011221.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SPECIAL] Traffic and Pedestrian Stop Data Use and Collection Task Force Meeting: December 16, 2020]]></title>
+            <link>https://icjia.illinois.gov/news/meetings/traffic-and-pedestrian-stop-data-use-and-collection-task-force-meeting-december-16-2020/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=meetings</link>
+            <guid>https://icjia.illinois.gov/news/meetings/traffic-and-pedestrian-stop-data-use-and-collection-task-force-meeting-december-16-2020/</guid>
+            <pubDate>Wed, 16 Dec 2020 19:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Location: Via WebEx Video Conference/Teleconference</p>
+]]></description>
+            <content:encoded><![CDATA[<p><strong>Location</strong></p>
+<p>Via WebEx Video Conference/Teleconference</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Traffic_Stop_Task_Force_Minutes_12_16_20_b12867b0ea.docx">Traffic Stop Task Force Minutes 12-16-20.docx</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://icjia.illinois.gov/icjia-logo.png" length="0" type="image/png"/>
+        </item>
+    </channel>
+</rss>

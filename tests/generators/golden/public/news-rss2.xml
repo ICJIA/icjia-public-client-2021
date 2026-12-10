@@ -1,0 +1,915 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>ICJIA News and Information Feed</title>
+        <link>https://icjia.illinois.gov/</link>
+        <description>This is ICJIA's RSS news and information feed.</description>
+        <lastBuildDate>Thu, 10 Dec 2026 18:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>Feed for Node.js</generator>
+        <language>en</language>
+        <image>
+            <title>ICJIA News and Information Feed</title>
+            <url>https://icjia.illinois.gov/icjia-logo.png</url>
+            <link>https://icjia.illinois.gov/</link>
+        </image>
+        <copyright>All rights reserved 2026, Illinois Criminal Justice Information Authority</copyright>
+        <atom:link href="https://icjia.illinois.gov/news-rss2.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[ICJIA Fiscal Year 2022 Annual Report]]></title>
+            <link>https://icjia.illinois.gov/news/icjia-fiscal-year-2022-annual-report/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/icjia-fiscal-year-2022-annual-report/</guid>
+            <pubDate>Mon, 01 May 2023 18:41:34 GMT</pubDate>
+            <description><![CDATA[<p>View the ICJIA Fiscal Year 2022 Annual Report</p>
+]]></description>
+            <content:encoded><![CDATA[<h2 id="a-message-from-the-executive-director" tabindex="-1">A message from the Executive Director</h2>
+<p>On behalf of the Illinois Criminal Justice Information Authority, I am pleased to present
+the Fiscal Year 2022 Annual Report. This report features ICJIA’s work in Illinois
+criminal justice policy and planning, grants administration, research, and technology
+throughout the year.</p>
+<p>This year, ICJIA staff processed 605 individual grants under 11 federal and 13
+state programs and numerous general revenue-supported programs, with $169.9 million in
+disbursements.</p>
+<p>Equity, fairness, and opportunity are the overarching priorities for every grant program
+ICJIA administers. Our innovative approach to advancing equity, specifically with
+Restore, Reinvest, and Renew (R3) and Violence Prevention programs, aligns with member
+initiatives that target localized grassroots organizations. As a result, funding access and availability to historically
+underinvested, under-resourced Black, Latinx, and rural communities has increased. We are investing in smaller,
+new, and emerging community-based organizations that can solve challenges at the local level.</p>
+<p>We administered unprecedented investments in Illinois’ most vulnerable communities during the fiscal year.
+ICJIA received a $75-million appropriation to administer the R3 program during the fiscal year and released a
+notice of funding opportunity for organizations to apply for grant funds. Organizations submitted record-breaking
+512 applications, reviewed and scored by criminal justice practitioners, community stakeholders, and formerly
+justice-involved individuals. ICJIA awarded R3 grants totaling $45 million to 148 organizations, including $40.5
+million to support service delivery programs and $4.5 million for community assessment and planning initiatives.
+Approximately 75% of the awardees are small organizations with budgets of less than $2 million.</p>
+<p>ICJIA also disbursed more than $18 million in Violence Prevention and Reduction funds to 18 organizations
+across Illinois for violence prevention and reduction services, strategies to mediate and intervene in community
+conflict, and provide other supports to reduce the shooting and homicide incidents in high-need communities.</p>
+<p>To assist with readiness challenges, ICJIA developed the Institute to Innovate (i2i), a new capacity-building
+hub offering 18 months of technical assistance to community-based and grassroots organizations committed to
+preventing violence in their communities. The i2i curriculum will be a resource for potential partners who need
+help with operational infrastructure and capacity. While local organizations are in the best position to identify
+and address the needs of their communities, many are not equipped to manage a state grant or meet their program
+goals. i2i serves groups seeking R3 and Violence Prevention funding and builds equity into the grant-making
+process.</p>
+<p>These and other ICJIA initiatives are informed by research on evidence-based, promising, and emerging
+practices to address victim needs, improve public safety practices, contribute to violence prevention, and deflect
+at-risk individuals from criminal justice system involvement. This year, ICJIA researchers developed three new
+data visualization tools allowing users to research broad criminal justice issues and examine crime trends. With
+these visualizations, users may examine arrest and parole trends and deaths in custody sorted by county, age, race,
+and gender.</p>
+<p>Researchers also published reports on police deflection efforts, understanding and addressing police stress,
+firearm restraining orders, trauma experiences within LGBTQ+ populations, and the impact of pre-vaccine COVID
+on Illinois corrections residents.</p>
+<p>Equity will remain at the center of ICJIA’s work. We look forward to continuing our partnerships with the
+criminal justice community, the legislature, and the general public to ensure an equitable and effective justice
+system.</p>
+<p>Delrice Adams</p>
+<p>ICJIA Executive Director</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/FY_22_ICJIA_Annual_Report_7c7ba4f4f0.pdf">FY22 ICJIA Annual Report.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/ICJIA_Annual_Report_cover_2_f2f82bbde2.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Spring 2023 Illinois HEALS CONNECT Newsletter]]></title>
+            <link>https://icjia.illinois.gov/news/spring-2023-illinois-heals-newsletter/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/spring-2023-illinois-heals-newsletter/</guid>
+            <pubDate>Thu, 27 Apr 2023 16:41:13 GMT</pubDate>
+            <description><![CDATA[<p>Check out the latest Illinois HEALS CONNECT newsletter. This final issue features Illinois program updates and new resources applicable to serving victims of crime.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Check out the latest Illinois HEALS CONNECT newsletter. This final issue features Illinois program updates and new resources applicable to serving victims of crime.</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/IL_HEALS_Spring_2023_47e28444e1.pdf">IL HEALS Spring 2023.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/IL_HEALS_cover_b0a2aa91df.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Spring 2023 Research & Analysis Update]]></title>
+            <link>https://icjia.illinois.gov/news/spring-2023-research-and-analysis-update/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/spring-2023-research-and-analysis-update/</guid>
+            <pubDate>Thu, 27 Apr 2023 16:11:23 GMT</pubDate>
+            <description><![CDATA[<p>Check out the latest Research &amp; Analysis Update newsletter, spotlighting new research, grant projects, and more!</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Check out the latest Research &amp; Analysis Update newsletter, spotlighting new research, grant projects, and more!</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/SPRING_2023_Research_Newsletter_3bbfaec9f4.pdf">SPRING 2023 Research Newsletter.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/S_Pring_2023_newsletter_cover_697fc448f4.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[ICJIA Budget Committee Funding Actions 4/13/23]]></title>
+            <link>https://icjia.illinois.gov/news/icjia-budget-committee-funding-actions-4-13-23/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/icjia-budget-committee-funding-actions-4-13-23/</guid>
+            <pubDate>Wed, 26 Apr 2023 18:34:21 GMT</pubDate>
+            <description><![CDATA[<p>View a summary of ICJIA Budget Committee Meeting actions taken on April 13, 2023.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>On April 13, 2023, the ICJIA Budget Committee approved five future funding opportunities totaling about $53.6 million and awarded nearly $132.8 million in grants to agencies and organizations across Illinois.</p>
+<h3 id="notices-of-funding-opportunity" tabindex="-1">Notices of Funding Opportunity</h3>
+<p>The Committee allocated:</p>
+<p>•	$760,000 in federal fiscal year (FFY) 2021 Residential Substance Abuse Treatment grants to support a funding opportunity open to state and local correctional and detention facilities to increase and/or expand evidence-based substance use disorder treatment services. These services will be provided to individuals in jails and prisons to reduce their risk of overdose and death.</p>
+<p>•	$300,000 in FFY22 Violence Against Women Act (VAWA) grants to support a funding opportunity for organizations that provide culturally specific victim services.</p>
+<p>•	$4.1 million in FFY21 and FFY22 Victims of Crime Act (VOCA) grants to support a funding opportunity open to organizations that provide legal assistance for victims of crime.</p>
+<p>•	$20 million in state fiscal year (SFY) 2023 Less Lethal Alternatives for Law Enforcement grants to provide less lethal devices, less lethal training, and other less lethal alternatives to local law enforcement agencies.</p>
+<p>•	$28.5 million in SFY23 Violent Crime Witness Protection Program grants to:
+o	Support prosecutor-based relocation programs for witnesses, victims, and others aiding in the prosecution of violent crime.
+o	Allow local law enforcement agencies to establish local violent crime witness protection programs.</p>
+<h3 id="grant-awards" tabindex="-1">Grant Awards</h3>
+<p>The Committee designated:</p>
+<p>•	$91,521 in FFY19 Justice Assistance Grant funds to the University of Illinois at Urbana-Champaign to support a dating violence prevention program.</p>
+<p>•	$1.4 million in FFY22 VAWA funds to the Illinois Coalition Against Domestic Violence and Illinois Coalition Against Sexual Assault to support subgrants organizations serving underserved areas and victim groups.</p>
+<p>•	$26.7 million in FFY21 VOCA funds to the Illinois Coalition Against Domestic Violence, Illinois Coalition Against Sexual Assault, and Children’s Advocacy Centers of Illinois, which will provide subgrants to service providers.</p>
+<p>•	$7.5 million in SFY23 and SFY24 American Rescue Plan Act (ARPA) grant increases to 144 entities.</p>
+<p>•	$4 million in SFY23 ARPA funds to AFC Center to support violence prevention activities.</p>
+<p>•	$3.1 million in SFY23 Co-Responder Pilot Program funds that will allow the Peoria Police Department to establish a co-responder unit that employs licensed clinical social workers to follow up with victims who may benefit from mental or behavioral health services.</p>
+<p>•	$90 million in SFY24 and SFY25 Restore, Reinvest, and Renew (R3) grant increases to 151 entities.</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Budget_Committee_Materials_041323_635bccb971_2822436223.pdf">Budget_Committee_Materials_041323_635bccb971.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/State_Seal_Full_Color_Blue_33b14d8ea6.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Restore, Reinvest, Renew (R3) 2022 Annual Report]]></title>
+            <link>https://icjia.illinois.gov/news/restore-reinvest-renew-r3-2022-annual-report/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/restore-reinvest-renew-r3-2022-annual-report/</guid>
+            <pubDate>Fri, 07 Apr 2023 20:58:57 GMT</pubDate>
+            <description><![CDATA[<p>A Letter from Lieutenant Governor Stratton: The creation of the Restore, Reinvest and Renew (R3) program marked an unprecedented milestone in the State of Illinois: a commitment to addressing decades of underinvestment and harm caused by the war on drugs.</p>
+]]></description>
+            <content:encoded><![CDATA[<h2 id="a-letter-from-lieutenant-governor-stratton" tabindex="-1">A Letter from Lieutenant Governor Stratton</h2>
+<p>The creation of the Restore, Reinvest and Renew (R3) program marked an unprecedented milestone in the State of Illinois: a commitment to addressing decades of underinvestment and harm caused by the war on drugs. In January 2021, the First round of R3 funds provided $31.5 million to 80 grantees and their collaborative partners, providing services in the areas of civil legal aid, economic development, reentry, violence prevention, and youth development.</p>
+<p>As Chair of the R3 Program Board, I am proud that we have continued to build upon the success of the First round of funding. In our second year, we allocated approximately $144.6 million to both existing and new grantees who are providing critical programming across the state. Throughout this process, we have centered the needs and voices of communities that are most in need of reinvestment. Community members that represent neighborhoods receiving R3 funds sit on the R3 Program Board and participate in the applicant review process. Additionally, based on feedback we received from the community, we made a series of changes to the second round of funding that improved access for smaller applicants. We also have expanded educational and technical assistance opportunities, so organizations seeking to grow and develop sustainable programming can improve their readiness to compete for state funding opportunities.</p>
+<p>We have also continued to develop programs to support small, grassroots organizations that are new to applying for state grants. In January 2023, ICJIA will officially launch Institute 2 Innovate (i2i). This capacity-building initiative will provide group and one-on- one coaching to grassroots organizations looking to expand their programming.</p>
+<p>This work would not be possible without R3 Program Board members, Illinois Criminal Justice Information Authority Director Delrice Adams and her team, and the Justice, Equity, and Opportunity Initiative staff in my office. I am grateful for their tireless efforts to repair the harm done in our state. Finally, thank you to the current R3 grantees who are the center of the R3 program. I am honored to support their mission to create a more just and equitable Illinois.</p>
+<p>Sincerely,
+Lieutenant Governor Juliana Stratton</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/R3_Report_Final_c3f12abc60.pdf">R3_Report_Final.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/Twitter_Logo_25f9507390.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[ICJIA Budget Committee Funding Actions 2/16/23]]></title>
+            <link>https://icjia.illinois.gov/news/icjia-budget-committee-funding-actions-2-16-23/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/icjia-budget-committee-funding-actions-2-16-23/</guid>
+            <pubDate>Tue, 21 Feb 2023 17:01:04 GMT</pubDate>
+            <description><![CDATA[<p>Read a summary of Budget Committee Meeting actions taken on February 15, 2023.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>On February 16, 2023, the ICJIA Budget Committee approved two future funding opportunities totaling about $1.5 million and awarded nearly $5.6 million in grants to agencies and organizations across Illinois.</p>
+<h4 id="notices-of-funding-opportunities" tabindex="-1">Notices of Funding Opportunities</h4>
+<p>The Committee allocated:</p>
+<ul>
+<li>
+<p>$714,900 in FFY22 National Forensic Science Improvement Act funds for a notice of funding opportunity to state and local accredited laboratories and medical examiners’ offices for programs to improve the quality and timeliness of forensic science or medical examiner services in the state.</p>
+</li>
+<li>
+<p>$770,512 in FFY22 Violence Against Women Act Sexual Assault Services Program funds for a notice of funding opportunity to support rape crisis centers and other non-profit, non-governmental programs that provide direct intervention and related assistance to victims of sexual assault.</p>
+</li>
+</ul>
+<h4 id="grant-awards" tabindex="-1">Grant Awards</h4>
+<p>The Committee designated:</p>
+<ul>
+<li>
+<p>$166,040 in Albany Park/Irving Park Violence Prevention Grant Program funds to the North River Commission to support a trauma-informed case management and community engagement program.</p>
+</li>
+<li>
+<p>$405,000 in American Rescue Plan Act (ARPA) funds to Save the Hampton House and Telpochcalli Community Education Project for violence prevention programs.</p>
+</li>
+<li>
+<p>$1.9 million in line item-appropriated ARPA funds to Live Free Chicago to support its Community Healing Resource Center.</p>
+</li>
+<li>
+<p>$200,000 in Justice Assistance Grant funds to address community transportation barriers. The committee awarded $50,000 grants to the Administrative Office of Illinois Courts Judicial-Supreme Court, Circuit Court of Cook County, County of Montgomery Health Department, and Peoria County.</p>
+</li>
+<li>
+<p>$2.9 million in Victims of Crime Act funds to support transitional housing programs for victims of crime.</p>
+</li>
+</ul>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/REVISED_Budget_Committee_Materials_021623_8f6f29479c_0d4c1a9ab9.pdf">REVISED_Budget_Committee_Materials_021623_8f6f29479c.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/State_Seal_Full_Color_Blue_33b14d8ea6.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Criminal History Record Checks For Federally Assisted Housing Applications: A Progress Report]]></title>
+            <link>https://icjia.illinois.gov/news/criminal-history-record-checks-for-federally-assisted-housing-applications-progress-report/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/criminal-history-record-checks-for-federally-assisted-housing-applications-progress-report/</guid>
+            <pubDate>Tue, 07 Feb 2023 00:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Section 8.10a of the Housing Authorities Act requires all Illinois public housing programs to collect
+and report to the Illinois Criminal Justice Information Authority (ICJIA) the following on an annual
+basis.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Section 8.10a of the Housing Authorities Act requires all Illinois public housing programs to collect
+and report to the Illinois Criminal Justice Information Authority (ICJIA) the following on an annual
+basis:</p>
+<p>(1) The number of applications submitted for admission to federally assisted housing.</p>
+<p>(2) The number of applications submitted for admission to federally assisted housing of
+individuals with a criminal history record, if the authority is conducting criminal history
+records checks of applicants or other household members.</p>
+<p>(3) The number of applications for admission to federally assisted housing that were denied
+on the basis of a criminal history record, if the authority is conducting criminal history
+records checks of applicants or other household members.</p>
+<p>(4) The number of criminal records assessment hearings requested by applicants for housing
+who were denied federally assisted housing on the basis of a criminal history records
+check.</p>
+<p>(5) The number of denials for federally assisted housing that was overturned after a criminal
+records assessment hearing (310 ilcs 10/8.10a).</p>
+<p>For more information, please see our article here: <a href="https://icjia.illinois.gov/researchhub/articles/criminal-history-record-checks-for-federally-assisted-housing-applications-progress-report/" target="_blank">https://icjia.illinois.gov/researchhub/articles/criminal-history-record-checks-for-federally-assisted-housing-applications-progress-report/</a></p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/FINAL_REPORT_PDF_FOR_POSTING_230207_T16344430_49053f1a8a.pdf">FINAL REPORT PDF FOR POSTING-230207T16344430.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/State_Seal_Full_Color_Blue_33b14d8ea6.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ICJIA Affirmative Action Plan FY2023]]></title>
+            <link>https://icjia.illinois.gov/news/affirmative-action-plan-fy-2023/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/affirmative-action-plan-fy-2023/</guid>
+            <pubDate>Mon, 30 Jan 2023 13:52:20 GMT</pubDate>
+            <description><![CDATA[<p>Under Title VII of the 1964 Civil Rights Act, and the 1980 Illinois Human Rights Act, all employees and applicants are entitled to equal opportunity for all staff positions within the Illinois Criminal Justice Information Authority (Authority).</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Under Title VII of the 1964 Civil Rights Act, and the 1980 Illinois Human Rights Act, all employees and applicants are entitled to equal opportunity for all staff positions within the Illinois Criminal Justice Information Authority (Authority).</p>
+<p>It is the policy of the Authority that it will not discriminate against any employee or applicant for employment because of race, color, religion, sex, national origin, ancestry, age, marital status, disability, arrest record, citizenship status, military status, or an unfavorable discharge from the military service, sexual orientation, gender identity, pregnancy, parental status, or source of income or any other unlawful basis or non-merit factor except where such may be a bona fide job qualification. The Authority is committed to equal opportunity.</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Affirmative_Action_Plan_FY_2023_docx_ab781e3543.pdf">Affirmative Action Plan FY2023.docx.pdf</a></li></ul></div>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[ICJIA Quarterly Research Newsletter]]></title>
+            <link>https://icjia.illinois.gov/news/icjia-quarterly-research-newsletter/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/icjia-quarterly-research-newsletter/</guid>
+            <pubDate>Wed, 18 Jan 2023 16:19:29 GMT</pubDate>
+            <description><![CDATA[<p>Check out the latest Research &amp; Analysis Update newsletter, spotlighting new research, grant projects, and more!</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Check out the latest Research &amp; Analysis Update newsletter, spotlighting new research, grant projects, and more!</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Research_Fall_Winter_Newsletter_2022_FINAL_13_d2256b0cb3.pdf">Research FallWinter Newsletter 2022 FINAL (13).pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/RA_Newsletter_cover_f079b55a19.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Top 10 Most Popular Publications of 2022]]></title>
+            <link>https://icjia.illinois.gov/news/top-10-most-popular-publications-of-2/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/top-10-most-popular-publications-of-2/</guid>
+            <pubDate>Mon, 09 Jan 2023 17:38:04 GMT</pubDate>
+            <description><![CDATA[<p>Check out ICJIA’s Top 10 most downloaded products of 2022!</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Did you know ICJIA maintains <a href="https://icjia.illinois.gov/researchhub/publications/" target="_blank">a database</a> of nearly 1,000 articles, reports, and other products? Check out ICJIA’s Top 10 most downloaded products of 2022:</p>
+<ol>
+<li>
+<p><a href="https://icjia.illinois.gov/researchhub/articles/the-2021-safe-t-act-icjia-roles-and-responsibilities" target="_blank">The 2021 SAFE-T Act: ICJIA Roles and Responsibilities</a></p>
+</li>
+<li>
+<p><a href="https://icjia.illinois.gov/researchhub/articles/the-victim-offender-overlap-examining-the-relationship-between-victimization-and-offending" target="_blank">The Victim-Offender Overlap: Examining the Relationship Between Victimization and Offending</a></p>
+</li>
+<li>
+<p><a href="https://icjia.illinois.gov/researchhub/articles/mental-illness-and-violence-is-there-a-link" target="_blank">Mental Illness and Violence: Is there a link?</a></p>
+</li>
+<li>
+<p><a href="https://icjia.illinois.gov/researchhub/articles/programs-and-practices-to-prevent-school-violence-and-improve-school-safety" target="_blank">Programs and Practices to Prevent School Violence and Improve School Safety</a></p>
+</li>
+<li>
+<p><a href="https://icjia.illinois.gov/researchhub/articles/a-study-of-drug-testing-practices-in-probation" target="_blank">A Study of Drug Testing Practices in Probation</a></p>
+</li>
+<li>
+<p><a href="https://icjia.illinois.gov/researchhub/articles/firearm-restraining-orders-in-illinois/" target="_blank">Firearm Restraining Orders in Illinois</a></p>
+</li>
+<li>
+<p><a href="https://icjia.illinois.gov/researchhub/articles/an-examination-of-illinois-and-national-pretrial-practices-detention-and-reform-efforts" target="_blank">An Examination of Illinois and National Pretrial Practices, Detention, and Reform Efforts</a></p>
+</li>
+<li>
+<p><a href="https://icjia.illinois.gov/researchhub/articles/an-overview-of-evidence-based-practices-and-programs-in-prison-reentry" target="_blank">An Overview of Evidence-Based Practices and Programs in Prison Reentry</a></p>
+</li>
+<li>
+<p><a href="https://icjia.illinois.gov/researchhub/articles/individual-and-community-trauma-individual-experiences-in-collective-environments" target="_blank">Individual and Community Trauma: Individual Experiences in Collective Environments</a></p>
+</li>
+<li>
+<p><a href="https://icjia.illinois.gov/researchhub/articles/domestic-violence-trends-in-illinois-victimization-characteristics-help-seeking-and-service-utilization" target="_blank">Domestic Violence Trends in Illinois: Victimization Characteristics, Help-Seeking, and Service Utilization</a></p>
+</li>
+</ol>
+]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/CC_ICJIA_2022_Top_10_b4cdf72889.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[ICJIA Budget Committee Funding Actions 12/15/22]]></title>
+            <link>https://icjia.illinois.gov/news/icjia-budget-committee-funding-actions-12-15-22/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/icjia-budget-committee-funding-actions-12-15-22/</guid>
+            <pubDate>Fri, 16 Dec 2022 18:07:42 GMT</pubDate>
+            <description><![CDATA[<p>Read a summary of Budget Committee Meeting actions taken Thursday, December 15.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>At the December 15, 2022, ICJIA Budget Committee Meeting, the committee approved one future funding opportunity and awarded nearly $47.6 million in grants to agencies and organizations across Illinois.</p>
+<h3 id="notices-of-funding-opportunity" tabindex="-1">Notices of Funding Opportunity</h3>
+<p>The committee:</p>
+<ul>
+<li>Allocated $1.4 million in FFY22 Violence Against Women Act grants to support a notice of funding opportunity. This opportunity will be open to two lead entities that will oversee subgrants to organizations that provide services to underserved victims of domestic violence and sexual assault.</li>
+</ul>
+<h3 id="grant-awards" tabindex="-1">Grant Awards</h3>
+<p>The committee:</p>
+<ul>
+<li>
+<p>Designated $264,100 in FFY22 Improving Reentry Education and Employment Outcomes program funds to Adler University to support the Access to Higher Education in Prisons Program. This program will provide individuals who are incarcerated the opportunity to earn a bachelor’s degree in psychology.</p>
+</li>
+<li>
+<p>Designated $6,165 in FFY18 Justice Assistance Grants funds to Cook County’s Human Trafficking Outreach Coordinator Program. This designation brings the program’s total grant award to $111,425.</p>
+</li>
+<li>
+<p>Designated over $2.5 million in FFY20 Victims of Crime Act funds to support 12 Court-Appointed Special Advocate Victim Assistance programs.</p>
+</li>
+<li>
+<p>Designated about $5.3 million in SFY23 line item-appropriated American Rescue Plan Act funds to support 12 violence prevention programs across Illinois.</p>
+</li>
+<li>
+<p>Designated over $6.5 million in SFY23 Co-Responder Pilot Program funds to three police departments. Police will partner with licensed clinical social workers to provide follow-up care to victims who may benefit from mental or behavioral health services.</p>
+</li>
+<li>
+<p>Designated nearly $31 million in Restore, Reinvest, and Renew (R3) program funds to support 56 current R3 programs for a third year.</p>
+</li>
+</ul>
+]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/State_Seal_Full_Color_Blue_33b14d8ea6.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ICJIA Budget Committee Funding Actions]]></title>
+            <link>https://icjia.illinois.gov/news/icjia-budget-committee-funding-actions/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/icjia-budget-committee-funding-actions/</guid>
+            <pubDate>Mon, 24 Oct 2022 17:17:50 GMT</pubDate>
+            <description><![CDATA[<p>Read a summary of Budget Committee Meeting actions taken Thursday, October 20, 2022.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>At the October 20, 2022, ICJIA Budget Committee Meeting, the committee approved two future funding opportunities and awarded nearly $8 million in grants to agencies and organizations across Illinois.</p>
+<h3 id="notices-of-funding-opportunity" tabindex="-1">Notices of Funding Opportunity</h3>
+<p>The committee:</p>
+<p>•	Approved a $2.9 million notice of funding opportunity for transitional housing programs to be released early next year. This initiative will be supported with Victims of Crime Act funding.</p>
+<p>•	Approved a $180,000 notice of funding opportunity to support the Albany Park/Irving Park Violence Prevention Grant Program. This program will offer violence prevention service grants to the Albany Park and Irving Park communities of Chicago.</p>
+<h3 id="grant-awards" tabindex="-1">Grant Awards</h3>
+<p>The committee:</p>
+<p>•	Designated $3.5 million in Violence Against Women Act funds to support multidisciplinary response teams (MDT) across the state. MDTs offer coordinated approaches from law enforcement to prosecution that improve responses to victims of domestic violence and sexual assault in their jurisdictions.</p>
+<p>•	Designated more than $4 million in American Rescue Plan Act (ARPA) funds to 10 local organizations to provide violence prevention services across Illinois.</p>
+<p>•	Designated $296,600 in Restore, Reinvest, and Renew (R3) grant funding to Teens Against Killing Everywhere (TAKE) to provide economic development, re-entry, and violence prevention services.</p>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[ICJIA Announces $255,000 Grant Opportunity to Ease Transportation Barriers for Justice-Impacted Individuals]]></title>
+            <link>https://icjia.illinois.gov/news/icjia-announces-255-000-grant-opportunity-to-ease-transportation-barriers-for-justice-impacted-individuals/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/icjia-announces-255-000-grant-opportunity-to-ease-transportation-barriers-for-justice-impacted-individuals/</guid>
+            <pubDate>Thu, 20 Oct 2022 13:43:14 GMT</pubDate>
+            <description><![CDATA[<p>ICJIA today announced a $255,000 funding opportunity to support justice-impacted individuals in need of transportation to meet their pre-trial court, probation, or parole conditions.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>CHICAGO— The Illinois Criminal Justice Information Authority (ICJIA) today announced a $255,000 funding opportunity to support justice-impacted individuals in need of transportation to meet their pre-trial court, probation, or parole conditions.</p>
+<p>Supported with federal Edward Byrne Memorial Justice Assistance Grant funds (JAG), this opportunity will offer grants to local units of government in both rural and urban counties to support programs that assist in providing transportation to court proceedings, court-ordered services, probation appointments, employment, community service, and treatment.</p>
+<p>“Justice-impacted individuals across Illinois are faced with significant barriers to safe, affordable, and reliable transportation,” said <strong>ICJIA Executive Director Delrice Adams</strong>. “Without transportation to complete drug testing, meet with a probation officer, attend court proceedings, or participate in a treatment program, individuals may become at increased risk for relapse, recidivism, or a period of incarceration.”</p>
+<p>Transportation barriers are a concern in both rural and urban communities. With fewer local services in rural areas, individuals must travel longer distances to attend treatment or obtain employment. In urban communities, public transportation is not always available or reliable. In addition, some clients become at increased risk for violence when moving through gang territories.</p>
+<p>Grants will be made in the amounts of $40,000 to $50,000 and must be expended between April 1, 2023, and March 31, 2024. The application deadline for this program is November 10, 2022.</p>
+<p>JAG funds may be used for state and local initiatives, technical assistance, training, personnel, and information systems for criminal justice in areas of law enforcement, the courts, drug treatment/enforcement, community corrections, and other aspects of the justice system.</p>
+<p>For more information, <a href="https://icjia.illinois.gov/grants/funding/jag-addressing-transportation-barriers-in-illinois-communities-2-nofo-2094-2386/" target="_blank">see the JAG Addressing Transportation Barriers funding opportunity</a>.</p>
+<p>ICJIA is dedicated to improving the administration of criminal justice through work in the areas of grants administration, research and analysis, policy and planning, and information systems and technology.</p>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Language Services Announcement]]></title>
+            <link>https://icjia.illinois.gov/news/language-services-announcement/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/language-services-announcement/</guid>
+            <pubDate>Fri, 14 Oct 2022 15:00:10 GMT</pubDate>
+            <description><![CDATA[<p>To support its goals of being inclusive and accessible to all, ICJIA provides free language assistance services to individuals whose primary language is not English. Language assistance services include providing qualified interpreters and translating documents to ease access to important information about ICJIA programs, benefits, and activities. These services are available in various languages.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>The Illinois Criminal Justice Information Authority (ICJIA) complies with applicable federal civil rights laws and does not discriminate based on race, color, national origin, age, disability, gender, or sex.</p>
+<p>To support its goals of being inclusive and accessible to all, ICJIA provides free language assistance services to individuals whose primary language is not English. Language assistance services include providing qualified interpreters and translating documents to ease access to important information about ICJIA programs, benefits, and activities. These services are available in various languages.</p>
+<p>ICJIA also provides qualified sign language interpreters to people with disabilities who may need assistance to effectively communicate with us.</p>
+<p>In addition, the ICJIA website allows users to quickly translate its content into multiple languages. Simply click TRANSLATE at the top right of the homepage to view the available languages and choose your preferred language. If your preferred language does not appear as an option, please email ICJIA at <a href="mailto:CJA.LAPRequests@illinois.gov" target="_blank">CJA.LAPRequests@illinois.gov</a> for further assistance.</p>
+<p>If you need additional language access assistance, please fill out <a href="/forms/lap-request/" target="_blank">this online form</a>.</p>
+<p>If you have any questions about the availability of language assistance services or wish to request the use of such services, please complete the Language Assistance Services Request Form located on the ICJIA website or email your request to ICJIA at <a href="mailto:CJA.LAPRequests@illinois.gov" target="_blank">CJA.LAPRequests@illinois.gov</a>.</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Language_Services_Announcement_ICJIA_9_26_2022_Arabic_final_c1c64d992a.docx">Language-Services-Announcement-ICJIA.9.26.2022_Arabic_final.docx</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Language_Services_Announcement_ICJIA_9_26_2022_Chinese_final_58acc636e6.docx">Language-Services-Announcement-ICJIA.9.26.2022_Chinese_final.docx</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Language_Services_Announcement_ICJIA_9_26_2022_Hindi_final_08257556bd.docx">Language-Services-Announcement-ICJIA.9.26.2022_Hindi_final.docx</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Language_Services_Announcement_ICJIA_9_26_2022_Polish_final_cbc25c5afe.docx">Language-Services-Announcement-ICJIA.9.26.2022_Polish_final.docx</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Language_Services_Announcement_ICJIA_9_26_2022_Spanish_final_f529ab1c59.docx">Language-Services-Announcement-ICJIA.9.26.2022_Spanish_final.docx</a></li><li><a href="https://agency.icjia-api.cloud/uploads/Language_Services_Announcement_ICJIA_9_26_2022_Tagalog_final_74dd6fbc27.docx">Language-Services-Announcement-ICJIA.9.26.2022_Tagalog_final.docx</a></li></ul></div>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[DEADLINE EXTENDED: ICJIA Requests Public Input for Promoting Successful and Effective Justice Assistance Grant Programming]]></title>
+            <link>https://icjia.illinois.gov/news/justice-assistance-grants-request-for-input/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/justice-assistance-grants-request-for-input/</guid>
+            <pubDate>Tue, 12 Jul 2022 15:10:08 GMT</pubDate>
+            <description><![CDATA[<p>ICJIA, the state administering agency for the federal Edward Byrne Memorial Justice Assistance Grant Program (JAG), is seeking public input on its federal fiscal year 2022 JAG application. JAG funds can be used for state and local initiatives, technical assistance, training, personnel, equipment, supplies, contractual support, and information systems for criminal justice in any of the purpose areas. In its application for these funds, ICJIA will submit a program narrative that includes a five-year strategic plan to be approved by the ICJIA Board. You are invited to comment on these priorities.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>The Illinois Criminal Justice Information Authority (ICJIA), the state administering agency for the federal Edward Byrne Memorial Justice Assistance Grant Program (JAG), is seeking public input on its federal fiscal year 2022 JAG application.</p>
+<p>JAG allows state and local governments to support a broad range of activities to prevent and control crime and improve the criminal justice system. JAG funds have supported government programs to enforce Illinois drug laws, decrease the likelihood of violent crime, and improve the criminal justice system and its outcomes.</p>
+<h2 id="justice-assistance-grant-purpose-areas-and-priorities" tabindex="-1">Justice Assistance Grant Purpose Areas and Priorities</h2>
+<p>JAG funds can be used for state and local initiatives, technical assistance, training, personnel, equipment, supplies, contractual support, and information systems for criminal justice in any of the purpose areas. In its application for these funds, ICJIA will submit a program narrative that includes a five-year strategic plan to be approved by the ICJIA Board. The strategic plan will guide the use of JAG funds to address these priorities:</p>
+<ul>
+<li>Law enforcement programs</li>
+<li>Prosecution and court programs</li>
+<li>Prevention and education programs</li>
+<li>Corrections and community corrections programs</li>
+<li>Drug treatment programs</li>
+<li>Planning, evaluation, and technology improvement programs</li>
+<li>Crime victim and witness programs (other than compensation)</li>
+<li>Mental health programs and related enforcement and corrections programs</li>
+</ul>
+<h2 id="request-for-input" tabindex="-1">Request for Input</h2>
+<p>You are invited to comment on these priorities. All input will be considered. This is your opportunity to inform ICJIA of emerging criminal justice issues, crime problems, and possible interventions, and to help guide ICJIA’s administration of JAG funding.</p>
+<p>Submit comments by e-mail, or U.S. mail. Submission of comments does not constitute an application for grant funding. <strong>DEADLINE EXTENDED: All comments must be received by July 27, 2022.</strong></p>
+<p>Public comments may be e-mailed to <strong><a href="mailto:Luisa.Salazar@Illinois.gov" target="_blank">Luisa.Salazar@Illinois.gov</a></strong>.</p>
+<p>Written public comments may be mailed to Luisa Salazar at Illinois Criminal Justice Information Authority, 60 East Van Buren Street, 6th Floor, Chicago, IL, 60605.</p>
+<p><strong>Questions?</strong> Call Luisa Salazar at (312) 793-8550.</p>
+]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/State_Seal_Full_Color_Blue_33b14d8ea6.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ICJIA Awards $45 Million in Restore, Reinvest, and Renew (R3) Program Grants]]></title>
+            <link>https://icjia.illinois.gov/news/icjia-awards-45-million-in-restore-reinvest-and-renew-r3-program-grants/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/icjia-awards-45-million-in-restore-reinvest-and-renew-r3-program-grants/</guid>
+            <pubDate>Thu, 23 Jun 2022 19:45:29 GMT</pubDate>
+            <description><![CDATA[<p>CHICAGO— Using revenue from adult-use cannabis sales, the Illinois Criminal Justice Information Authority (ICJIA) today announced $45 million in grant funding will support 148 programs run by small organizations in communities hardest hit by the failed war on drugs.</p>
+]]></description>
+            <content:encoded><![CDATA[<p><em>Funds will support local organizations operating on smaller budgets in communities heavily affected by violence, criminal justice system overuse, and economic deprivation</em></p>
+<p>CHICAGO—Using revenue from adult-use, recreational cannabis sales, the Illinois Criminal Justice Information Authority (ICJIA) today announced $45 million in grant funding that will support 148 programs run by organizations in communities hardest hit by the failed war on drugs.</p>
+<p>“A modern and equitable cannabis industry requires equity, opportunity, and a robust investment in righting the wrongs of the war on drugs,” <strong>said Governor JB Pritzker</strong>. “That means investing in our underserved communities who’ve gone far too long without the funding and resources they need and deserve to heal and prosper. We’re proud to use cannabis revenue to directly support community-based organizations invested in creating opportunity.”</p>
+<p>The grants are part of the R3 Program, created as a key equity element of the Cannabis Regulation and Tax Act signed by Governor Pritzker in 2019. The law requires using 25 percent of all cannabis tax revenue to support communities hurt by economic disinvestment, violence, and the severe and disproportionate damage caused by the war on drugs. These issues largely impact low-income Illinoisans and communities of color.</p>
+<p>Grants were awarded to organizations that serve residents of designated <a href="https://r3.illinois.gov/eligibility" target="_blank">R3 eligible zones</a>.</p>
+<p>“Illinois is showing what it looks like to work toward repairing the harm impacting our communities, by continuing to build the infrastructure that addresses decades of disinvestment, over-incarceration, and trauma,” <strong>said Lt. Governor Juliana Stratton</strong>. “As a tool connecting communities to the resources they need equitably and sustainably, R3 is at the core of our efforts to bring restorative, healing solutions to the people and regions that have for too long been unheard and underserved.”</p>
+<p>The funds will be administered in the 2023 calendar year and include approximately $40.5 million to support agencies providing service delivery and $4.5 million to support community planning and capacity building for future R3 funding.</p>
+<p>ICJIA received 512 completed applications, which were reviewed by community residents and other stakeholders. All reviewers received implicit bias training and training on application review.</p>
+<p>In response to feedback received after the last round of R3 grants was completed, the application included questions designed to build equity in grant distribution. Applicants received additional points for agency leadership that represented the communities they served, program responsiveness to local issues, and community success stories.</p>
+<p>Grassroot organizations with operating budgets of less than $2 million were prioritized during this round to ease funding access. This priority helped level the playing field with larger organizations that are heavily resourced to apply for and access funding.</p>
+<p>“R3 is about equity, investing in all of our communities, and making sure all service organizations large and small become equipped to create innovative programs and strategies that address the diverse needs of their communities and build a safer Illinois,” <strong>said ICJIA Executive Director Delrice Adams</strong>. “These organizations share the common goals of diminishing violence and providing economic advancements to as many individuals within Illinois as possible. Their efforts will provide opportunity through constructive programming and innovative activities.”</p>
+<p>To build capacity within smaller organizations, ICJIA also offered several training webinars on the application process, creating a budget, how to use the grant application system, and other topics. In addition, once organizations are awarded funding, ICJIA offers immediate administrative support to help new grantees successfully manage their grants and realize their visions of addressing community needs with their programs.</p>
+<p>Funded programs will offer evidence-based, promising, or innovative practices within the R3 Program Priority Areas of civil legal aid, economic development, community re-entry from the criminal justice system, violence prevention, and youth development.</p>
+<p>Areas eligible for funding were identified using community-level data on gun injury, child poverty, unemployment, and state prison commitments and returns, combined with disproportionately impacted areas previously identified by the Illinois Department of Commerce and Economic Opportunity as being disproportionately impacted by historical economic disinvestment. <strong>See attachment below for a list of awardees</strong>.</p>
+<p>ICJIA is dedicated to improving the administering of criminal justice through work in the areas of grant administration, research and analysis, policy and planning, and information systems and technology.</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/SFY_23_R3_Grants_List_4a515603da.pdf">SFY23 R3 Grants List.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/Letterhead_b25167c13f.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ICJIA Releases FY21 Annual Report]]></title>
+            <link>https://icjia.illinois.gov/news/icjia-releases-fy-21-annual-report/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/icjia-releases-fy-21-annual-report/</guid>
+            <pubDate>Fri, 01 Apr 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[<p>This report features ICJIA’s work in Illinois criminal justice policy and planning, grants administration, research, and technology during state fiscal year 2021.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>To the Governor and Honorable Members of the General Assembly:</p>
+<p>On behalf of the Illinois Criminal Justice Information Authority, I am pleased to present the FY21 Annual Report. This report features ICJIA’s work in Illinois criminal justice policy and planning, grants administration, research, and technology during the fiscal year.
+This year, ICJIA collaborated with criminal justice practitioners, the legislature, and local communities to begin to achieve a vision that meets the diverse needs of communities while advancing equity in the justice system, integrating anti-racist frameworks, and bringing authentic community voices and individual experiences into research and policy.</p>
+<p>This year, ICJIA collaborated with criminal justice practitioners, the legislature, and local communities to begin to achieve a vision that meets the diverse needs of communities while advancing equity in the justice system, integrating anti-racist frameworks, and bringing authentic community voices and individual experiences into research and policy.</p>
+<p>While the COVID-19 pandemic created challenges for staff, ICJIA was able to operate at a capacity sufficient to administer much-needed funding and meet its other statutory requirements. The agency administered 23 state and federal grant programs in FY21, including the state’s Safe From the Start program, federal Victims of Crime and Violence Against Women acts, and the Community-Based Violence Prevention and Intervention grant program. More than 400 individual grants were processed, with $119 million in disbursements for the fiscal year. In addition, ICJIA led advancements in equitable grantmaking on a national scale as part of the National Criminal Justice Association Board and its Equity in Grantmaking Subcommittee.</p>
+<p>ICJIA received a $35-million appropriation to administer the state’s cannabis-revenue-supported Restore, Reinvest, and Renew (R3) program during the fiscal year and released a notice of funding opportunity for organizations to apply for grant funds. Nearly 400 applications were received (an agency record), reviewed, and scored by criminal justice practitioners, community stakeholders, and formerly justice-involved individuals. ICJIA awarded grants totaling $31.5 million to 81 organizations to support service delivery and community assessment and planning initiatives. ICJIA also released an additional $3.5 in emergency summer violence prevention grants to provide enhanced services in an R3-supported public health response to increased violence.</p>
+<p>Also in FY21, ICJIA’s 2020-2024 State Violence Prevention Plan was created to inform grant efforts to stop violence and promote safety; support children, youth, and families by emphasizing programs that foster social connectedness and belonging; address systemic inequities by increasing access to grants and other economic opportunities; support violence prevention programming that builds, supports, and sustains mentally and physically strong individuals, families, and communities; and promote collaboration across state, municipal, and community-based agencies with data and research support.</p>
+<p>ICJIA continued to offer new and innovative grant application training and technical assistance to help smaller, less experienced organizations build capacity to successfully apply for, and become equipped to manage, a grant. In FY21, ICJIA contracted with University of Illinois-Springfield to create an online, module-based, and self-paced training program on how to successfully manage the grant process, create a budget and a program narrative, and what it means to comply with the Grant Accountability and Transparency Act.</p>
+<p>In continuation of this work, ICJIA will be launching a new Institute 2 Innovate, or i2i, which will be a resource for prospective and new grantees to increase their capacity for grant management and program implementation and help them create a path to sustainability. These efforts empower organizations to leverage grant funding and create change in their communities.</p>
+<p>We look forward to continuing our partnership with the criminal justice community, the legislature, and the general public to ensure the Illinois justice system is fair, equitable, efficient, and effective.</p>
+<p>Delrice Adams, ICJIA Executive Director</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/FY_21_ICJIA_Annual_Report_e999274dcb.pdf">FY21 ICJIA Annual Report.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/lady_justice_2022_251303520a.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[R3 Grant Deadline Extended]]></title>
+            <link>https://icjia.illinois.gov/news/r3-nofo-deadline-extended/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/r3-nofo-deadline-extended/</guid>
+            <pubDate>Tue, 01 Mar 2022 17:54:43 GMT</pubDate>
+            <description><![CDATA[<p>Due to an unprecedented response to the R3 Notices of Funding Opportunity, ICJIA has extended the application deadlines to 2:00 p.m., on Tuesday, March 8, 2022. This extension will allow agencies more time to complete and submit their applications and address any technical issues that may arise.</p>
+]]></description>
+            <content:encoded><![CDATA[<h3 id="new-r3-application-deadline-200-pm-tuesday-march-8" tabindex="-1">New R3 Application Deadline: 2:00 p.m., Tuesday, March 8</h3>
+<p>Due to an unprecedented response to the R3 Notices of Funding Opportunity, ICJIA has extended the application deadlines to 2:00 p.m., on Tuesday, March 8, 2022. This extension will allow agencies more time to complete and submit their applications and address any technical issues that may arise.</p>
+<p>Agencies that have already submitted their applications may withdraw them and use the extra time for additional review and revision. However, withdrawing a completed application will require agencies to create a new application and copy and paste previously submitted responses to it. New/revised applications also must be submitted by the deadline of 2:00 p.m. on Tuesday, March 8, 2022. Withdrawn applications that are not resubmitted will not be considered.</p>
+<h3 id="technical-issues" tabindex="-1">TECHNICAL ISSUES</h3>
+<p>Experiencing technical issues? Access AmpliFund technical support using any of the following options:</p>
+<p>1.)   Visit the support portal: <a href="https://il-amplifund.zendesk.com" target="_blank">https://il-amplifund.zendesk.com</a></p>
+<p>2.)   Email a support ticket: <a href="mailto:support@il-amplifund.zendesk.com" target="_blank">support@il-amplifund.zendesk.com</a></p>
+<p>3.)   Call the help desk: (216) 377-5500 ext. 2</p>
+<p>For AmpliFund system log-in help:</p>
+<p>1.)   View the AmpliFund Log-In Tip Sheet: <a href="https://r3.illinois.gov/downloads/LoggingIntoAmpliFundAugust21.pdf" target="_blank">https://r3.illinois.gov/downloads/LoggingIntoAmpliFundAugust21.pdf</a></p>
+<p>2.)   View the AmpliFund Walkthrough video: <a href="https://youtu.be/ONGy3XawjCA" target="_blank">https://youtu.be/ONGy3XawjCA</a>.</p>
+<h3 id="other-resources" tabindex="-1">OTHER RESOURCES</h3>
+<p>1.)   R3 FAQs: <a href="https://r3.illinois.gov/faqs" target="_blank">https://r3.illinois.gov/faqs</a>.</p>
+<p>2.)   R3 Resource page: <a href="https://r3.illinois.gov/resources" target="_blank">https://r3.illinois.gov/resources</a>.</p>
+]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/E74iqlq_WQAE_5pq_M_7a2ccba5a4.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Volunteer Opportunities]]></title>
+            <link>https://icjia.illinois.gov/news/join-our-volunteer-reviewer-pool/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/join-our-volunteer-reviewer-pool/</guid>
+            <pubDate>Mon, 14 Feb 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[<p>The Illinois Criminal Justice Information Authority seeks individuals to participate in Restore, Reinvest, and Renew (R3) grant program application review.</p>
+]]></description>
+            <content:encoded><![CDATA[<h2 id="icjia-seeks-restore-reinvest-renew-r3-grant-application-reviewers" tabindex="-1">ICJIA Seeks Restore, Reinvest, Renew (R3) Grant Application Reviewers</h2>
+<h3 id="community-stakeholders-needed-to-help-identify-applicant-organizations-for-state-cannabis-grants" tabindex="-1">Community stakeholders needed to help identify applicant organizations for state cannabis grants</h3>
+<p>The Illinois Criminal Justice Information Authority seeks members of <a href="lhttps://r3.illinois.gov/" target="_blank">Restore, Reinvest, and Renew (R3)</a> grant-eligible communities to assist in its upcoming R3 grant application review process.</p>
+<p>ICJIA administers R3 program funding, which supports programs in Illinois communities that have been harmed by violence, excessive incarceration, and economic disinvestment. To build equity in R3 grantmaking, ICJIA invites volunteers from communities most impacted by high rates of gun injury, child poverty, unemployment and overuse of incarceration to engage in ICJIA’s process of determining the best use of these funds.</p>
+<p>“It is imperative that we engage those with lived experience in our mission of transforming ICJIA grantmaking processes to ensure funds are equitably distributed,” said <strong>ICJIA Acting Executive Director Delrice Adams</strong>.</p>
+<p>R3 grant applications are due at 2 p.m. on March 1, 2022. The application review period will begin March 1 and last approximately six weeks. Each volunteer will review up to five applications. A single application review will take approximately two hours.</p>
+<p>Application reviewer responsibilities include:</p>
+<ul>
+<li>Participating in a training process on how to effectively, ethically, and equitably review grant applications.</li>
+<li>Using a web-based portal to review a set of applications submitted by organizations seeking grant funding.</li>
+<li>Scoring all assigned applications based on a rubric that will be provided to all reviewers.</li>
+<li>Providing detailed comments justifying their scores and as feedback to the applicants.</li>
+<li>Participating in one meeting to discuss the assigned applications and scores.</li>
+<li>Submitting final application scores and comments by a set due date.</li>
+</ul>
+<p>Through this process, selected application reviewers will receive:</p>
+<ul>
+<li>Training on grant application review, cultural competency, and confronting our own implicit biases.</li>
+<li>Valuable information on what state agencies look for in a successful grant application.</li>
+<li>A $25 gift card.</li>
+</ul>
+<p><a href="https://r3.illinois.gov/eligibility/" target="_blank">Reviewers must reside in designated R3 zones, which can be identified using this map</a>. Enter your address in the box at the top left corner of the map. Eligible areas are identified within the color-coded areas of the state. If your address appears in a color-coded area, you are eligible to participate as a reviewer!</p>
+<p>To apply, click here: <a href="https://icjia.az1.qualtrics.com/jfe/form/SV_7WdQmeqmzqkPHWC" target="_blank">Reviewer Registration Survey</a></p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/Reviewer_Requirements_d802a8a349.docx">Reviewer Requirements.docx</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/E74iqlq_WQAE_5pq_M_7a2ccba5a4.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ICJIA ANNOUNCES $4.5 MILLION IN GRANTS TO SUPPORT VIOLENCE PREVENTION IN COMMUNITIES ACROSS ILLINOIS]]></title>
+            <link>https://icjia.illinois.gov/news/icjia-announces-4-5-million-in-grants-to-support-violence-prevention-in-communities-across-illinois/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/icjia-announces-4-5-million-in-grants-to-support-violence-prevention-in-communities-across-illinois/</guid>
+            <pubDate>Tue, 21 Dec 2021 23:27:13 GMT</pubDate>
+            <description><![CDATA[<p>CHICAGO—The Illinois Criminal Justice Information Authority (ICJIA) today
+announced grant awards totaling $4.5 million in state fiscal year 2022
+Community-Based Violence Prevention and Intervention Program (CBVIP)
+funds.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>CHICAGO—The Illinois Criminal Justice Information Authority (ICJIA) today
+announced grant awards totaling $4.5 million in state fiscal year 2022
+Community-Based Violence Prevention and Intervention Program (CBVIP)
+funds.</p>
+<p>A total of 31 organizations will receive grants to provide community engagement
+and support, prevention supports for children, youth, and families at risk for
+being harmed or harming others, and long-term or ongoing trauma-informed
+support and services both to those harmed by violence and those who have
+harmed others.</p>
+<p>“These grants will empower organizations to provide programs and services that
+meet the unique needs of their communities. They also align with the State
+Violence Prevention Plan which promotes prevention programming that aims to
+build safe and thriving communities by addressing individual and community
+trauma and community violence,” said <strong>ICJIA Acting Executive Director Delrice Adams</strong>.</p>
+<p><a href="https://vpp.icjia.cloud/" target="_blank">lCJIA’s 2020-2024 State Violence Prevention Plan</a> goals include stopping
+violence and promoting safety; supporting children, youth, and families;
+advancing equity in communities; and building healthy communities.</p>
+<p>Local organizations with operating budgets of $3 million or less were awarded
+funding. Grants were awarded to the following organizations:</p>
+<table>
+<thead>
+<tr>
+<th>Organization</th>
+<th>Award Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alternatives</td>
+<td>$166,281</td>
+</tr>
+<tr>
+<td>Area Consortium of Educational Services for Our Youth DBA: ACES 4 Youth</td>
+<td>$225,436</td>
+</tr>
+<tr>
+<td>BandWith Chicago</td>
+<td>$60,465</td>
+</tr>
+<tr>
+<td>Between Friends</td>
+<td>$109,399</td>
+</tr>
+<tr>
+<td>Boxing Out Negativity, Inc.</td>
+<td>$109,399</td>
+</tr>
+<tr>
+<td>CHAMPS Male Mentoring Program</td>
+<td>$101,45</td>
+</tr>
+<tr>
+<td>Chicago Youth Boxing Club Inc.</td>
+<td>$87,693</td>
+</tr>
+<tr>
+<td>Chicago Youth Programs</td>
+<td>$88,450</td>
+</tr>
+<tr>
+<td>CircEsteem, Inc.</td>
+<td>$182,144</td>
+</tr>
+<tr>
+<td>Duane Dean</td>
+<td>$125,000</td>
+</tr>
+<tr>
+<td>Entrepreneurs Academy</td>
+<td>$193,684</td>
+</tr>
+<tr>
+<td>Girls Inc.</td>
+<td>$181,200</td>
+</tr>
+<tr>
+<td>Greater Chatham Initiative</td>
+<td>$156,229</td>
+</tr>
+<tr>
+<td>Hope Center Foundation</td>
+<td>$142,678</td>
+</tr>
+<tr>
+<td>Illinois Association of Juvenile Justice Councils</td>
+<td>$130,220</td>
+</tr>
+<tr>
+<td>Ladies of Virtue NFP</td>
+<td>$100,000</td>
+</tr>
+<tr>
+<td>Leaders In Transformational Education</td>
+<td>$57,254</td>
+</tr>
+<tr>
+<td>Lost Boyz Inc.</td>
+<td>$203,834</td>
+</tr>
+<tr>
+<td>Project H.O.O.D. Communities Development Corporation</td>
+<td>$198,921</td>
+</tr>
+<tr>
+<td>Reflections Foundation</td>
+<td>$50,005</td>
+</tr>
+<tr>
+<td>Ring of Hope</td>
+<td>$110,247</td>
+</tr>
+<tr>
+<td>River City Community Development Center</td>
+<td>$60,465</td>
+</tr>
+<tr>
+<td>Roseland Ceasefire Project Inc.</td>
+<td>$199,682</td>
+</tr>
+<tr>
+<td>Taking Back Our Lives</td>
+<td>$113,116</td>
+</tr>
+<tr>
+<td>The Blessed Child</td>
+<td>$199,311</td>
+</tr>
+<tr>
+<td>The Firehouse Community Arts Center of Chicago</td>
+<td>$176,550</td>
+</tr>
+<tr>
+<td>The Support Group</td>
+<td>$199,980</td>
+</tr>
+<tr>
+<td>Trickster Cultural Center</td>
+<td>$50,535</td>
+</tr>
+<tr>
+<td>True to Life Foundation</td>
+<td>$137,807</td>
+</tr>
+<tr>
+<td>Vermilion County Rape Crisis Center</td>
+<td>$88,000</td>
+</tr>
+<tr>
+<td>Youth With A Positive Direction</td>
+<td>$212,380</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>$4,457,083</strong></td>
+</tr>
+</tbody>
+</table>
+<p>CBVIP grants must be spent between February 1, 2022, and June 30, 2022, and organizations in good standing will be eligible for up to 31 more months of funding support.</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/ICJIA_CBVIP_Award_Announcement_Final_12_22_22_1dbb1969df.pdf">ICJIA_CBVIP_Award_Announcement_Final 12.22.22.pdf</a></li></ul></div>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[PRITZKER ADMINISTRATION ANNOUNCES $45 MILLION IN GRANTS AVAILABLE THROUGH RESTORE, REINVEST, RENEW (R3) FUNDING OPPORTUNITY]]></title>
+            <link>https://icjia.illinois.gov/news/pritzker-administration-announces-45-million-in-grants-available-through-restore-reinvest-renew-r3-funding-opportunity/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/pritzker-administration-announces-45-million-in-grants-available-through-restore-reinvest-renew-r3-funding-opportunity/</guid>
+            <pubDate>Thu, 16 Dec 2021 18:36:10 GMT</pubDate>
+            <description><![CDATA[<p>Governor JB Pritzker and Lt. Governor Julianna Stratton today announced $45 million in Restore, Reinvest, and Renew (R3) program funding to support community organizations that serve neighborhoods most impacted by economic disinvestment, violence, and the war on drugs.</p>
+]]></description>
+            <content:encoded><![CDATA[<p><em>Program’s Second Round of Funding Will Support Organizations Working in Communities Most Impacted by Failed War on Drugs</em></p>
+<p>CHICAGO — Governor JB Pritzker and Lt. Governor Julianna Stratton today announced $45 million in Restore, Reinvest, and Renew (R3) program funding to support community organizations that serve neighborhoods most impacted by economic disinvestment, violence, and the war on drugs. Managed by the Illinois Criminal Justice Information Authority (ICJIA), this latest round of grants is making $40.5 million available for organizations that provide services within the five priority funding areas: civil legal aid, economic development, re-entry from the criminal justice system, violence prevention, and youth development. Additionally, $4.5 million is available for capacity-building grants to help small organizations expand. Organizations interested in applying for funding can review the Notice of Funding Opportunity (NOFO) at <a href="http://R3.Illinois.gov" target="_blank">R3.Illinois.gov</a>.</p>
+<p>“As we launch applications for the second round of R3 grants, I know our recipients will keep transforming lives with their work, and in turn transform our cities and state. Because when we reinvest in the potential of our people, we invite the economic activity that creates resiliency,” said Governor JB Pritzker. “When we renew hope in communities historically left out, we inspire the next generation to pursue a brighter future. And in public service, that is our obligation.”</p>
+<p>Created by the Cannabis Regulation and Tax Act which Governor Pritzker signed into law in 2019, the R3 program is funded using 25% of adult-use cannabis tax revenue. R3 is a key component of the Pritzker-Stratton administration’s commitment to equity and repairing the severe harms caused by the failed war on drugs, which disproportionately hurt communities of color.</p>
+<p>“R3 epitomizes one of the key tenets of restorative justice, that the wisdom is in the room,” said Lieutenant Governor Juliana Stratton. “Solutions to the challenges that our neighborhoods face can be found in those very communities, and R3 seeks to invest in organizations that have the closest ties to the communities they serve.”</p>
+<p>Areas eligible for funding were identified using community-level data on gun injury, child poverty, unemployment, and state prison commitments and returns, combined with disproportionately impacted areas identified by the Illinois Department of Commerce and Economic Opportunity (DCEO).
+Of the available funds, 75% will be dedicated to organizations that have been in operation for less than five years or have a budget of less than $2 million. To improve small organizations’ access to state funds, ICJIA offers an online, self-guided technical assistance course. ICJIA will also offer several online webinars to provide guidance about specific components of the application for R3 funds. For more information about technical assistance opportunities, visit <a href="http://R3.illinois.gov" target="_blank">R3.illinois.gov</a>.</p>
+<p>“As we work to distribute this next round of funding, we continue to prioritize equity-centered grant making and ensure much-needed resources are distributed fairly and efficiently,” said ICJIA Acting Executing Director Delrice Adams. “We also recognize our responsibility to provide technical assistance to build community and organizational capacity within small organizations, not only to apply for and access grant funding, but also to manage those funds successfully in alignment with the Grant Accountability and Transparency Act. Technical assistance is crucial to local programs working to achieve their goals.”</p>
+<p>The R3 Board, chaired by Lieutenant Governor Stratton, governs the R3 program and consists of people directly impacted by incarceration, community members, state agency leadership, members of the General Assembly, and service providers and experts in the five priority funding areas. A working group of R3 Board members advised ICJIA about how to ground the second-round application process in restorative justice principles and make it accessible to grassroots organizations.</p>
+<p>“As one of the first states to legalize cannabis for recreational use through the legislative process, it was imperative that we put equity at the forefront of the law,” said State Senator Cristina Castro (D-Elgin). “The R3 grant programs are an important way that we are addressing the harmful effects of the war on drugs, inequities in incarceration and gun violence.”</p>
+<p>“Dedicating 75% of the R3 funds to smaller grassroots organizations with budgets less than $2 million is key in the fight against systemic problems like joblessness and violent crime,” said Leader Jacqueline Collins (D-Chicago). “R3 reshapes grant making and ensures that the communities and people most impacted by the war on drugs will directly benefit.”</p>
+<p>This grant opportunity builds upon previous R3 funding that distributed $35 million to 80 grantees and their partner organizations. All executed first-round grants will be renewed for an additional year to ensure continuity of services as the state continues to recover from the COVID-19 pandemic.
+One of the organizations funded in the first round, the Chicago Youth Boxing Club, received $40,000 to provide youth development programming in Chicago’s South Lawndale community.</p>
+<p>“I would like to thank the R3 grant program and everyone that is involved with making sure that organizations like Chicago Youth Boxing Club are opened for a long time for youth like me,” said 17-year-old Zahid Salgado. “It has made a difference in my life and I am proud it is in my community.”</p>
+<p>ICJIA is dedicated to improving the administration of criminal justice through work in the areas of grants administration, research and analysis, policy and planning, and information systems and technology. For more information, go to <a href="http://icjia.illinois.gov" target="_blank">icjia.illinois.gov</a>.</p>
+<div class="text-center">
+###
+</div>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[The Illinois Restore, Reinvest, and Renew (R3) Grant Program: Examining Grant Applicant Feedback]]></title>
+            <link>https://icjia.illinois.gov/news/the-illinois-restore-reinvest-and-renew-r3-grant-program-examining-grant-applicant-feedback/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/the-illinois-restore-reinvest-and-renew-r3-grant-program-examining-grant-applicant-feedback/</guid>
+            <pubDate>Wed, 10 Nov 2021 22:29:25 GMT</pubDate>
+            <description><![CDATA[<p>Read our latest R3 brief describing results of an applicant survey. Overall, survey respondents appeared satisfied with the application process and offered recommendations for improving future grant application cycles.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Read our latest R3 brief describing results of an applicant survey. Overall, survey respondents appeared satisfied with the application process and offered recommendations for improving future grant application cycles.</p>
+<p><a href="https://icjia.illinois.gov/researchhub/articles/the-illinois-restore-reinvest-and-renew-r3-grant-program-examining-grant-applicant-feedback" target="_blank">Read Article</a></p>
+]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/R3_survey_d500f8a7af.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Webinar: Policing in an Era of Reform: Nov 3, 2021]]></title>
+            <link>https://icjia.illinois.gov/news/policing-in-an-era-of-reform-nov-3-2021/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/policing-in-an-era-of-reform-nov-3-2021/</guid>
+            <pubDate>Tue, 12 Oct 2021 17:28:11 GMT</pubDate>
+            <description><![CDATA[<p>The Illinois Safety, Accountability, Fairness, and Equity-Today (SAFE-T) requires sweeping reform impacting many aspects of the criminal justice system. This event will feature a panel discussion and research presentations on police use of force and police reforms in the Illinois SAFE-T act.</p>
+]]></description>
+            <content:encoded><![CDATA[<p><strong>Policing in an Era of Reform</strong></p>
+<p>Webinar</p>
+<p>Wednesday, Nov 3 2021 10:00 AM - 11:30 AM</p>
+<p>(UTC-05:00) Central Time (US &amp; Canada)</p>
+<p>The Illinois Safety, Accountability, Fairness, and Equity-Today (SAFE-T) requires sweeping reform impacting many aspects of the criminal justice system. This event will feature a panel discussion and research presentations on police use of force and police reforms in the Illinois SAFE-T act.</p>
+<p><a href="https://t.co/npyDpFfnHN?amp=1" target="_blank">Register Here</a></p>
+<p>If you want to attend, register now. When your registration is approved, you’ll receive an invitation to join.</p>
+<p><strong>Host</strong></p>
+<p>Cristin Evans</p>
+<p><strong>Agenda</strong></p>
+<p>I. Welcome</p>
+<p>Kennedy Hayes, ICJIA Community Engagement Specialist</p>
+<p>II. Introduction</p>
+<p>Delrice Adams, ICJIA Acting Executive Director</p>
+<p>III. Presentations</p>
+<p>An Overview of Police Reform Efforts and Strategy
+Emilee Green, Research Analyst, ICJIA Center for Research &amp; Evaluation</p>
+<p>Police Reform in the Illinois SAFE-T Act
+Jessica Reichert, Manager, ICJIA Center for Research &amp; Evaluation</p>
+<p>IV. Panel Discussion</p>
+<p>Panelists:</p>
+<p>Marc Maton, Chief of Police, City of Lemont; Chair, Illinois Association of Chiefs of Police Legislative Committee
+Robert Peters, Illinois State Senator, 13th District, SAFE-T Act Co-Sponsor
+Shareese Pryor, Senior Staff Counsel and Director of Justice Reform, BPI</p>
+<p>Moderator: Egerton Abulu, ICJIA Community Engagement Specialist</p>
+]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/police_reform_5aa0ceded7.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ICJIA ANNOUNCES $3.8 MILLION GRANT OPPORTUNITY TO SUPPORT VIOLENCE PREVENTION]]></title>
+            <link>https://icjia.illinois.gov/news/icjia-announces-3-8-million-grant-opportunity-to-support-violence-prevention-in-communities-across-illinois/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/icjia-announces-3-8-million-grant-opportunity-to-support-violence-prevention-in-communities-across-illinois/</guid>
+            <pubDate>Mon, 04 Oct 2021 16:27:29 GMT</pubDate>
+            <description><![CDATA[<p>CHICAGO—The Illinois Criminal Justice Information Authority (ICJIA) today announced a $3.8 million funding opportunity to support community violence prevention initiatives, prevention services for children and families at risk for harm, and long-term, trauma-informed services.</p>
+]]></description>
+            <content:encoded><![CDATA[<p><strong>CHICAGO</strong>—The Illinois Criminal Justice Information Authority (ICJIA) today announced a $3.8 million funding opportunity to support community violence prevention initiatives, prevention services for children and families at risk for harm, and long-term, trauma-informed services.</p>
+<p>[his grant opportunity will be supported with state Community-Based Violence Prevention and Intervention Program (CBVIP) funds. Grants will align with the <a href="https://vpp.icjia.cloud" target="_blank">2020-2024 State Violence Prevention Plan</a>, with goals of stopping violence and promoting safety; supporting children, youth, and families; advancing equity in communities; and building healthy communities.</p>
+<p>“Every community has its own unique challenges and issues and community members know better than anyone how those challenges can be addressed,” said <strong>ICJIA Acting Executive Director Delrice Adams</strong>. “This opportunity empowers organizations to design their own programs and leverage state resources to create safer and more resilient communities.”</p>
+<p>Grants will support smaller local organizations (with operating budgets of $3 million or less) in areas of community engagement and support, such as recreational activities and community events that promote peace and non-violence; prevention services for children, youth and families at risk of harm; and long-term trauma-informed services, both for those harmed by violence and those who have harmed others. Awards will be made for between $50,000 and $200,000.</p>
+<p>Another agency with expertise in providing training and technical assistance on trauma-informed and restorative justice practices and implementation will be awarded approximately $100,000 to provide technical support to the organizations awarded CBVIP grants.</p>
+<p>[ live virtual bidder’s conference for potential applicants will be held on October 7, 2021, from 10:00 a.m. to 12:00 p.m. <a href="https://illinois.webex.com/webappng/sites/illinois/meeting/download/dd4cc1a2cb9741b2ad514cf299d612b7?siteurl=illinois&amp;MTID=m90c9648e506c9907946e76d7a3de796b" target="_blank">Join here</a>. It is highly recommended that applicants attend the bidder’s conference or watch the recording, which will be posted on the ICJIA website at <a href="https://www.icjia.state.il.us" target="_blank">https://www.icjia.state.il.us</a>.</p>
+<p>Goals of the 2020-202 Statewide Violence Prevention Plan include the following:</p>
+<ul>
+<li>Stop violence and promote safety.</li>
+<li>Support children, youth, and families by emphasizing programs that foster social connectedness and belonging.</li>
+<li>Address systemic equities by increasing access to grants and other economic opportunities.</li>
+<li>Support violence prevention programming that builds, supports, and sustains mentally and physically strong individuals, families, and communities.</li>
+<li>Promote collaboration across state, municipal, and community based agencies with data and research support.</li>
+</ul>
+<p>CBVIP grants must be spent between January 1-June 30, 2022. Applicants in good standing will be eligible for continued funding for up to 30 months, contingent on state appropriation. The application deadline for this funding opportunity is November 1, 2021.</p>
+<p>To ease the application process and increase access to available grant funding, ICJIA offers technical assistance to organizations via <a href="https://icjia.illinois.gov/gata/technical-assistance" target="_blank">online training</a>. <strong>Register for the October Training.</strong></p>
+<p><strong>View the application:</strong></p>
+<p><a href="https://icjia.illinois.gov/gata/funding/2021-cbvip-sfy22" target="_blank">https://icjia.illinois.gov/gata/funding/2021-cbvip-sfy22</a></p>
+<p>ICJIA is dedicated to improving the administration of criminal justice through work in the areas of grants administration, research and analysis, policy and planning, and information systems and technology. Visit <a href="http://www.icjia.state.il.us" target="_blank">www.icjia.state.il.us</a>.</p>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Statewide Violence Prevention Plan: 2020-2024 Released]]></title>
+            <link>https://icjia.illinois.gov/news/statewide-violence-prevention-plan-2020-2024/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/statewide-violence-prevention-plan-2020-2024/</guid>
+            <pubDate>Thu, 30 Sep 2021 10:54:47 GMT</pubDate>
+            <description><![CDATA[<p>Statewide Violence Prevention Plan: 2020-2024:  Review of Programs and Strategies, Needs Assessment of Violence in Illinois, and Recommendations for Funding. This innovative statewide violence prevention plan develops a framework that acknowledges youth development, family services, and investments in trauma-informed and restorative practices as prevention strategies.</p>
+]]></description>
+            <content:encoded><![CDATA[<p><strong>Statewide Violence Prevention Plan: 2020-2024:  Review of Programs and Strategies, Needs Assessment of Violence in Illinois, and Recommendations for Funding</strong>.</p>
+<p>This innovative statewide violence prevention plan develops a framework that acknowledges youth development, family services, and investments in trauma-informed and restorative practices as prevention strategies.</p>
+<p>We’re very proud of this report and are looking forward to using this framework with all our stakeholders to build the community infrastructure needed to support healthy communities. This is one important step of many in our journey to improving the quality of life for every resident throughout our great state.</p>
+<p><a href="https://vpp.icjia.cloud" target="_blank">Go to the Statewide Violence Prevention Plan: 2020-2024 website »</a></p>
+]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/Dad_Boy_Hand_f05fc3c877.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Webinar: The Pandemic's Impact on Illinois Criminal Justice and Victim Services]]></title>
+            <link>https://icjia.illinois.gov/news/webinar-the-pandemic-s-impact-on-illinois-criminal-justice-and-victim-services/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/webinar-the-pandemic-s-impact-on-illinois-criminal-justice-and-victim-services/</guid>
+            <pubDate>Mon, 26 Jul 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Webinar: The Pandemic’s Impact on Illinois Criminal Justice and Victim Services: Assessing Outcomes and Moving Forward</p>
+]]></description>
+            <content:encoded><![CDATA[<p><img src="https://agency.icjia-api.cloud/uploads/07_28_2021_pandemic_ff795b8dc0.jpg" alt="Webinar"></p>
+<p>The Pandemic’s Impact on Illinois Criminal Justice and Victim Services, July 28, 2021, 10:00am to 11:30am.</p>
+<p>A webinar sponsored by the Illinois Criminal Justice Information Authority.</p>
+<p>Register here: <a href="https://bit.ly/2VGYV1N" target="_blank">https://bit.ly/2VGYV1N</a></p>
+]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/fusion_medical_animation_rnr8_D3_FNUNY_unsplash_ff7673f8ad.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Pritzker Administration Awards $3.5 Million in Restore, Reinvest, and Renew Program Grants in Response to Summer Violence]]></title>
+            <link>https://icjia.illinois.gov/news/pritzker-administration-awards-3-5-million-in-restore-reinvest-and-renew-program-grants-in-response-to-summer-violence/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/pritzker-administration-awards-3-5-million-in-restore-reinvest-and-renew-program-grants-in-response-to-summer-violence/</guid>
+            <pubDate>Fri, 16 Jul 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[<p>CHICAGO— Using revenue generated from adult-use cannabis sales, the Illinois
+Criminal Justice Information Authority (ICJIA) today announced 21 grants totaling $3.5
+million to organizations offering young people and emerging adults (ages 10 to 25) prosocial activities that may reduce violence and victimization or provide increased street
+intervention this summer. Grant awards will support three months of programming, from
+July 1 to September 30.</p>
+]]></description>
+            <content:encoded><![CDATA[<p class="text-center"><em>Grants funded by cannabis sales to support summer programs offering youth
+development, employment, and street intervention/outreach across Illinois</em></p>
+<p><strong>CHICAGO</strong>— Using revenue generated from adult-use cannabis sales, the Illinois
+Criminal Justice Information Authority (ICJIA) today announced 21 grants totaling $3.5
+million to organizations offering young people and emerging adults (ages 10 to 25) prosocial activities that may reduce violence and victimization or provide increased street
+intervention this summer. Grant awards will support three months of programming, from
+July 1 to September 30.</p>
+<p>The grants are part of the Restore, Reinvest, and Renew (R3) Program, created to
+promote equity within the Cannabis Regulation and Tax Act, signed by Governor
+Pritzker in 2019. The Act states 25 percent of all cannabis revenue must be used to
+support communities harmed by violence, excessive incarceration, and economic
+disinvestment.</p>
+<p>“We have to address the root causes of violence and invest in communities and the
+people who deserve more resources and opportunities than they have historically been
+given” said Lieutenant Governor Juliana Stratton. “These grants will increase
+programming, job opportunities, provide safe spaces, and other positive outlets for youth
+and emerging adults. When we empower people, we change lives and communities.”
+Chicago Police Department crime data recorded monthly over the past decade show
+violent crime totals are routinely highest from June to August. Other large urban areas
+across the state also experience high crime and anticipate an increase in violent crime
+during the summer months. Funding was made available to organizations that serve
+communities in Aurora, Bloomington, Champaign, Chicago, Decatur, East St. Louis,
+Joliet, Peoria, Rockford, Springfield, Suburban Cook County, and Waukegan.</p>
+<p>“Using a public health approach, this emergency response to summer violence will
+expand and increase resources aimed at addressing the risk of escalating violence, which
+is experienced each year in the state’s most vulnerable communities,” said Acting ICJIA
+Executive Director Delrice Adams.</p>
+<p>Funded organizations have at least two years of experience providing violence
+prevention, intervention, or reduction services and the capacity and ability to
+independently operate and expand the program. Current R3 grantees and subgrantees
+were not eligible for the grants.</p>
+<p>Applications were reviewed by of ICJIA staff, external experts, and community members
+from R3 zones. Additional points were given to organizations headquartered in
+communities they proposed to serve, whose composition resembled that of the
+community they proposed to serve, and whose models incorporated community members
+in service delivery. Organizations with operating budgets of less than $2 million also
+received additional points.</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/07_16_21_ICJIA_Summer_Violence_Grants_Release_ae78fa203a.pdf">07.16.21ICJIASummerViolenceGrantsRelease.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/r3_a7cad5e152.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ICJIA Request Public Input For Promoting Successful and Effective Justice Assistance Grant Programming]]></title>
+            <link>https://icjia.illinois.gov/news/icjia-request-public-input-for-promoting-successful-and-effective-justice-assistance-grant-programming/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/icjia-request-public-input-for-promoting-successful-and-effective-justice-assistance-grant-programming/</guid>
+            <pubDate>Mon, 28 Jun 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[<p>The Illinois Criminal Justice Information Authority (ICJIA), the state administering agency for the federal
+Edward Byrne Memorial Justice Assistance Grant Program (JAG), is seeking public input on its federal fiscal
+year 2021 JAG application.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>The Illinois Criminal Justice Information Authority (ICJIA), the state administering agency for the federal
+Edward Byrne Memorial Justice Assistance Grant Program (JAG), is seeking public input on its federal fiscal
+year 2021 JAG application.</p>
+<p>JAG allows state and local governments to support a broad range of activities to prevent and control crime and
+improve the criminal justice system. JAG funds have supported government programs to enforce Illinois drug
+laws, decrease the likelihood of violent crime, and improve the criminal justice system and its outcomes.</p>
+<h2 id="justice-assistance-grant-purpose-areas-and-priorities" tabindex="-1">JUSTICE ASSISTANCE GRANT PURPOSE AREAS AND PRIORITIES</h2>
+<p>JAG funds can be used for state and local initiatives, technical assistance, training, personnel, equipment,
+supplies, contractual support, and information systems for criminal justice in any of the purpose areas. In its
+application for these funds, ICJIA will submit a program narrative that includes a five-year strategic plan to be
+approved by the Authority Board. The strategic plan will guide the use of JAG funds to address these priorities:
+• Law enforcement programs</p>
+<p>• Prosecution and court programs</p>
+<p>• Prevention and education programs</p>
+<p>• Corrections and community corrections programs</p>
+<p>• Drug treatment programs</p>
+<p>• Planning, evaluation, and technology improvement programs</p>
+<p>• Crime victim and witness programs (other than compensation)</p>
+<p>• Mental health programs and related enforcement and corrections programs</p>
+<div><h2>Attachments</h2><ul><li><a href="https://agency.icjia-api.cloud/uploads/JAG_Request_for_Input_2021_to_July_22_2ef9213aa0.pdf">JAG Request for Input 2021 - to July 22.pdf</a></li></ul></div>]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/generic_computer_01_1034c2789d.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[ICJIA Celebrates Juneteenth: A Message from the Acting Executive Director]]></title>
+            <link>https://icjia.illinois.gov/news/icjia-celebrates-juneteenth/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/icjia-celebrates-juneteenth/</guid>
+            <pubDate>Fri, 18 Jun 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Today ICJIA celebrates Juneteenth in commemoration of the Emancipation Proclamation signed in 1863 and for the freedom that finally came for those still enslaved by the confederates on June 19, 1865. On that day, some 2,000 Union troops arrived in Galveston Bay, Texas. The army announced that the more than 250,000 enslaved Black people in the state were free by executive decree. Upon their freedom, newly freed Black people in Texas organized a Jubilee Day for the next year and in decades to come, this day came to be known as “Juneteenth.” Juneteenth marks our country’s second Independence Day.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Today ICJIA celebrates Juneteenth in commemoration of the Emancipation Proclamation signed in 1863 and for the freedom that finally came for those still enslaved by the confederates on June 19, 1865. On that day, some 2,000 Union troops arrived in Galveston Bay, Texas. The army announced that the more than 250,000 enslaved Black people in the state were free by executive decree. Upon their freedom, newly freed Black people in Texas organized a Jubilee Day for the next year and in decades to come, this day came to be known as “Juneteenth.” Juneteenth marks our country’s second Independence Day.</p>
+<p>While the end of slavery is an important milestone in our country’s history, we know that it has been followed by over 150 years of continued oppression and inequities. In 2020, the nation experienced unprecedented racial and civil unrest with the killings of George Floyd and Breonna Taylor at the hands of police, as well as Ahmaud Arbery’s fatal shooting by two white men. These events happened during a global pandemic and shut down that gave pause and an opportunity for all to witness these atrocities. As a result, a collective national uprising gave acknowledgement that Black Lives Matter and rendered momentum to those who had fought over the past five decades for Juneteenth to become a national holiday.</p>
+<p>This year in Illinois, Juneteenth was voted an official state holiday and signed into law by Governor JB Pritzker on June 17, 2021. Illinois became the 47th state to observe Juneteenth as a paid state holiday.</p>
+<p>While it is a time for celebrating, we recognize there is much yet to do. As a leading voice in criminal justice reform, we are committed to healing and restoration and building partnerships with historically underserved communities, including those most harmed by the criminal justice system, and steering resources to organizations that have held the burden for failed policies and systemic oppression.</p>
+<p>In the spirit of Juneteenth, we will intentionally push forward to advance equity, incorporate authentic community voices, and integrate anti-racist frameworks across all sectors of the criminal justice system.</p>
+<p>Yours in Peace and Justice,</p>
+<p><strong>Delrice Adams</strong></p>
+<p>Acting Executive Director</p>
+<p>Illinois Criminal Justice Information Authority</p>
+]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/Juneteenth_2021_c8dafaf133.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Deputy Director Charise Williams joined Lt. Governor Juliana Stratton and Director Yaacov Delaney of Justice, Equity, and Opportunity Initiative for a fireside chat with Young Leaders in Action]]></title>
+            <link>https://icjia.illinois.gov/news/deputy-director-charise-williams-joined-lt-governor-juliana-stratton-and-director-yaacov-delaney-of-justice-equity-and-opportunity-initiative-for-a-fireside-chat-with-young-leaders-in-action/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=news</link>
+            <guid>https://icjia.illinois.gov/news/deputy-director-charise-williams-joined-lt-governor-juliana-stratton-and-director-yaacov-delaney-of-justice-equity-and-opportunity-initiative-for-a-fireside-chat-with-young-leaders-in-action/</guid>
+            <pubDate>Fri, 18 Jun 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Deputy Director Charise Williams joined Lt. Governor Juliana Stratton and Director Yaacov Delaney of Justice, Equity, and Opportunity Initiative for a fireside chat with Young Leaders in Action.</p>
+]]></description>
+            <content:encoded><![CDATA[<p>Deputy Director Charise Williams joined Lt. Governor Juliana Stratton and Director Yaacov Delaney of Justice, Equity, and Opportunity Initiative for a fireside chat with Young Leaders in Action.</p>
+<p>This program led by Dr. Sherrod is funded through the R3 program and teaches young people to use their leadership skills to better their community.</p>
+<p>They are proud recipients of the Governor’s Cup Award and help lead violence prevention efforts with local officials in Macon County.</p>
+<p>Lt. Governor Stratton encouraged the young leaders by reminding them they belong. “You’re in those rooms for a reason. Your insight could change the course of everything.”</p>
+<p><img src="https://agency.icjia-api.cloud/uploads/202938363_4441212125903012_5531648152470045802_n_d5ca9618d1.jpg" alt="Three speakers from the fireside chat stand side by side in front of a wood-paneled wall, wearing face masks"></p>
+<!-- *this is a test caption* -->
+<p><img src="https://agency.icjia-api.cloud/uploads/202337060_4441212282569663_3895907229158568344_n_7fb4d16b0c.jpg" alt="The speakers sit in a circle with members of Young Leaders in Action during the fireside chat"></p>
+<p><img src="https://agency.icjia-api.cloud/uploads/202519338_4441212299236328_8922475240488948112_n_05546f84c5.jpg" alt="The Governor's Award for Hometown Excellence in Volunteerism"></p>
+]]></content:encoded>
+            <enclosure url="https://agency.icjia-api.cloud/uploads/203434178_4441211992569692_1157273930478927743_n_10b0f357bf.jpg" length="0" type="image/jpg"/>
+        </item>
+    </channel>
+</rss>
