@@ -49,6 +49,10 @@ export default [
         "error",
         { tags: [], roles: ["tabpanel", "region"], allowExpressionValues: true },
       ],
+      // Lists styled `list-style: none` (the publications list and its topics) lose
+      // their list semantics in Safari/VoiceOver; `role="list"` puts them back, so it
+      // is not redundant there.
+      "astro/jsx-a11y/no-redundant-roles": ["error", { ul: ["list"] }],
     },
   },
 ];

@@ -1,7 +1,6 @@
 // The search's parity with the live site (v1.5.146): the index extras ported
 // from generators/, the closing-day rule without dayjs, and the downloads.
 import { describe, it, expect } from 'vitest';
-// @ts-expect-error — plain .mjs build script
 import { addKeywords, withoutRetired, labelsByPage, MANUAL_PAGES, partnerRecords, KEYWORDS } from '../../../scripts/search-index-extras.mjs';
 import menus from '../../config/menus.json';
 import { isPastLastDay, isMeetingOver } from './ended.js';
@@ -16,7 +15,7 @@ describe('search index extras (generators/ parity)', () => {
   });
 
   it("adds a list page's link names from its collections", () => {
-    const labels = labelsByPage({ requiredForms: [{ title: 'Time  Certification' }, { title: 'GATA' }] });
+    const labels = labelsByPage({ requiredForms: [{ title: 'Time  Certification' }, { title: 'GATA' }] }) as Record<string, string>;
     expect(labels['/grants/required-forms/']).toBe('Time Certification GATA');
     const [page] = addKeywords([{ fullPath: '/grants/required-forms/', searchMeta: 'forms' }], labels);
     expect(page.searchMeta).toBe('forms Time Certification GATA');
@@ -34,7 +33,7 @@ describe('search index extras (generators/ parity)', () => {
   it("builds the Partners menu's records, with no Illinois Heals (removed v1.5.93)", () => {
     const records = partnerRecords(menus);
     expect(records.length).toBe(10);
-    expect(records.find((r: { altTitle: string }) => r.altTitle === 'R3').tags).toContain('website');
+    expect(records.find((r: { altTitle: string }) => r.altTitle === 'R3')?.tags).toContain('website');
     expect(records.filter((r: { contentType: string }) => r.contentType === 'plan').length).toBe(4);
     expect(records.some((r: { fullPath: string }) => r.fullPath.includes('ilheals'))).toBe(false);
   });
