@@ -1,6 +1,6 @@
 {
   "name": "icjia-public-client",
-  "version": "1.5.158",
+  "version": "1.5.159",
   "private": true,
   "description": "ICJIA Public Website (2024)",
   "author": {
@@ -27,7 +27,6 @@
     "audit": "node scripts/a11y-audit-by-type.js",
     "check-links": "node scripts/check-broken-links.js",
     "export:publications": "node scripts/export-publications.js",
-    "release": "release-it",
     "scripts": "npm run generate:schema && npm run generate:search && npm run generate:feeds"
   },
   "dependencies": {
@@ -80,7 +79,6 @@
   "devDependencies": {
     "@axe-core/puppeteer": "^4.10.2",
     "@playwright/test": "^1.58.2",
-    "@release-it/bumper": "^3.0.1",
     "@vue/cli-plugin-babel": "~5.0.9",
     "@vue/cli-plugin-eslint": "~5.0.9",
     "@vue/cli-plugin-router": "~5.0.9",
@@ -99,7 +97,6 @@
     "exceljs": "^4.4.0",
     "prettier": "^2.4.0",
     "puppeteer": "^24.23.0",
-    "release-it": "^14.11.5",
     "sass": "~1.32.13",
     "sass-loader": "10.1.1",
     "vue-cli-plugin-compression": "^2.0.0",
