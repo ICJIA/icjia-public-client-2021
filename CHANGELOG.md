@@ -84,6 +84,23 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.160] - 2026-12-10
+
+### build: the unit tests gate every Netlify build
+
+Until now Netlify ran only `npm run build`: the unit tests ran on GitHub, beside the deploy, and a failure there did
+not stop it (`main` has no branch protection). Netlify now runs `npm run tests:ci && npm run build`, so a failing test
+stops the build and the live site stays on the last good deploy. This covers merges, direct pushes and the nightly
+rebuild.
+
+- `package.json`: `tests:ci` (new) runs the unit tests without `config.spec.js`, which reads the `public/api/*.json`
+  files the build itself generates (gitignored, so absent on a fresh checkout); the same set the CI job runs. The
+  tests read only saved fixtures, never the CMS, so editing CMS content cannot fail a build.
+- `netlify.toml`: the build command, with a comment saying why.
+
+Checked: with `public/api` moved away (a fresh checkout), `npm run tests:ci` passes 813 tests and exits 0; with a
+deliberately failing test it exits 1 and `npm run build` does not run. Adds about 1–2 minutes to each build.
+
 ## [1.5.159] - 2026-12-10
 
 ### chore: release-it removed (Dependabot #25; tooling only, the site is byte-identical)

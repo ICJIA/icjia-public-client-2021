@@ -1,5 +1,10 @@
 [build]
-  command = "npm run build"
+  # The unit tests run first: a failing test stops the build, and the live site
+  # stays on the last good deploy (this covers merges, direct pushes and the
+  # nightly rebuild). tests:ci leaves out config.spec.js, which needs the
+  # public/api/*.json files the build itself generates. The tests read only
+  # saved fixtures, never the CMS.
+  command = "npm run tests:ci && npm run build"
   publish = "dist"
 
 [build.environment]
