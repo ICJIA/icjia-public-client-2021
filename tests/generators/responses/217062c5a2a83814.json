@@ -1,0 +1,577 @@
+{
+ "request": "post https://agency.icjia-api.cloud/graphql",
+ "data": {
+  "data": {
+   "pages": [
+    {
+     "id": "3",
+     "title": "Research and Analysis Unit Overview",
+     "created_at": "2021-06-28T13:25:14.734Z",
+     "updated_at": "2025-07-23T22:52:57.456Z",
+     "slug": "hub-overview",
+     "summary": "The Research & Analysis Unit serves as Illinois’ Statistical Analysis Center (SAC). State SACs provide objective analysis of criminal justice data for informing statewide policy and practice. The Illinois SAC is affiliated with and supported by the Justice Information Resource Network (JIRN) , a national nonprofit organization that promotes collaboration and exchange of information among state SACs, and acts as a liaison between state agencies and the U.S. Department of Justice.",
+     "category": "researchhub",
+     "searchMeta": "JIRN ",
+     "published_at": "2021-06-28T13:25:17.027Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "4",
+     "title": "Institutional Review Board",
+     "created_at": "2021-06-29T14:46:39.472Z",
+     "updated_at": "2021-11-08T13:07:25.152Z",
+     "slug": "irb-home",
+     "summary": "The Institutional Review Board (IRB) is a committee formally appointed by the Director of the Illinois Criminal Justice Information Authority (ICJIA). The IRB works to protect the rights of human subjects involved in research by reviewing all research activities involving human subjects conducted by ICJIA staff. ICJIA's IRB always contains at least five members from varying backgrounds including at least one scientific representative, at least one nonscientific representative, and at least one member not affiliated with the institution. Additionally, ICJIA’s IRB contains members that represent prisoners and victims.",
+     "category": "irb",
+     "searchMeta": "lauren weisner Scott Risolute Office of Human Research Protections ",
+     "published_at": "2021-06-29T14:46:41.636Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "5",
+     "title": "IRB Members & Staff",
+     "created_at": "2021-06-29T15:01:42.081Z",
+     "updated_at": "2025-09-04T15:03:03.780Z",
+     "slug": "irb-members-and-staff",
+     "summary": "A description of ICJIA's IRB members and staff.",
+     "category": "irb",
+     "searchMeta": "Kyle Hucke Scott Risolute ",
+     "published_at": "2021-06-29T15:01:43.797Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "6",
+     "title": "IRB Other Resources",
+     "created_at": "2021-06-29T15:39:47.369Z",
+     "updated_at": "2022-03-21T14:23:38.443Z",
+     "slug": "irb-other-resources",
+     "summary": "Many other resources exist to provide guidance on IRB related issues. ",
+     "category": "irb",
+     "searchMeta": null,
+     "published_at": "2021-06-29T15:39:53.201Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "7",
+     "title": "IRB Policies and Procedures",
+     "created_at": "2021-06-29T15:41:20.158Z",
+     "updated_at": "2025-12-08T21:17:34.182Z",
+     "slug": "irb-policies-and-procedures",
+     "summary": "A summary of IRB policies and procedures.",
+     "category": "irb",
+     "searchMeta": "irb forms ",
+     "published_at": "2021-06-29T15:41:21.486Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "10",
+     "title": "Technical Assistance",
+     "created_at": "2021-06-30T13:21:49.018Z",
+     "updated_at": "2026-11-16T13:48:12.766Z",
+     "slug": "technical-assistance",
+     "summary": "Workshop participants are given an overview of the ICJIA grant process and what it means to comply with the Grant Accountability and Transparency Act (GATA). ",
+     "category": "grants",
+     "searchMeta": "AmpliFund \nRecipe for Grant Success Course \nCAPE \nGATA registration",
+     "published_at": "2023-09-07T16:55:27.162Z",
+     "hideFromSearch": false,
+     "tags": [
+      {
+       "title": "Funding",
+       "slug": "funding"
+      },
+      {
+       "title": "Training",
+       "slug": "training"
+      },
+      {
+       "title": "Webinar",
+       "slug": "webinar"
+      },
+      {
+       "title": "Amplifund",
+       "slug": "amplifund"
+      }
+     ],
+     "splash": null
+    },
+    {
+     "id": "11",
+     "title": "Composition and Membership",
+     "created_at": "2021-07-02T15:01:31.380Z",
+     "updated_at": "2023-09-01T19:32:59.574Z",
+     "slug": "composition-and-membership",
+     "summary": "The Illinois Criminal Justice Information Authority is governed by a 25-member board of state and local leaders in the criminal justice community, and experts from the private sector. ICJIA is supported by a full-time professional staff working from the agency’s offices in Chicago and Springfield.",
+     "category": "about",
+     "searchMeta": null,
+     "published_at": "2021-07-02T15:12:37.681Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "12",
+     "title": "About the the Illinois Criminal Justice Information Authority",
+     "created_at": "2021-07-02T17:07:16.649Z",
+     "updated_at": "2024-12-16T19:57:48.414Z",
+     "slug": "about-the-authority",
+     "summary": "Created in 1983, the Illinois Criminal Justice Information Authority (ICJIA) is a state agency dedicated to improving the administration of criminal justice. ICJIA brings together key leaders from the justice system and the public to identify critical issues faced by the criminal justice system in Illinois.",
+     "category": "about",
+     "searchMeta": " latest annual report ",
+     "published_at": "2021-08-04T14:03:15.136Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "13",
+     "title": "Staff Organization",
+     "created_at": "2021-07-02T17:25:11.922Z",
+     "updated_at": "2024-12-16T19:51:30.090Z",
+     "slug": "icjia-staff",
+     "summary": "While ICJIA members set priorities for the agency and monitor their progress, the day-to-day work is carried out by ICJIA staff, who come from a variety of backgrounds and disciplines.",
+     "category": "about",
+     "searchMeta": null,
+     "published_at": "2021-07-02T17:25:13.625Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "14",
+     "title": "Value Statement",
+     "created_at": "2021-07-02T17:32:37.540Z",
+     "updated_at": "2023-09-19T20:22:31.250Z",
+     "slug": "icjia-values",
+     "summary": "The Illinois Criminal Justice Information Authority works to identify critical issues facing the criminal justice system and proposes legislation, programs, and policies that address those issues. ICJIA also strives to ensure the criminal justice system is as efficient and effective as possible. ICJIA staff are guided by the following values as they work to fulfill this mission. ",
+     "category": "about",
+     "searchMeta": "dei equity diversity inclusion leadership integrity professional development respect teamwork excellence",
+     "published_at": "2021-07-02T17:32:42.328Z",
+     "hideFromSearch": false,
+     "tags": [
+      {
+       "title": "Diversity, Equity, and Inclusion (DEI)",
+       "slug": "diversity-equity-and-inclusion"
+      }
+     ],
+     "splash": null
+    },
+    {
+     "id": "15",
+     "title": "Committees",
+     "created_at": "2021-07-02T17:42:04.561Z",
+     "updated_at": "2021-11-08T13:05:53.891Z",
+     "slug": "icjia-committees",
+     "summary": "The Illinois Criminal Justice Information\nAuthority has both ad hoc and standing\ncommittees. The ICJIA chair appoints\ncommittee chairs and vice chairs. Non-ICJIA\nmembers may be appointed to ad hoc committees\nas long as the committees include at least one\nBoard member. Standing committees help direct\nand review much of the agency’s work. With the\nexception of the Appeals Committee, standing\ncommittees consist of at least seven members of\nthe ICJIA Board.",
+     "category": "about",
+     "searchMeta": null,
+     "published_at": "2021-07-02T17:42:07.245Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "18",
+     "title": "Drone Reporting for Law Enforcement Agencies",
+     "created_at": "2021-07-16T16:45:29.026Z",
+     "updated_at": "2026-07-01T11:21:33.062Z",
+     "slug": "drone",
+     "summary": "The use of drone technology by law enforcement practitioners may vary among departments and\njurisdictions, though information regarding specific uses and the extent of drone use among law\nenforcement is limited. Some potential uses of drone technology by law enforcement\npractitioners includes use in accident or crime scene investigation or to provide a tactical\nadvantage in dangerous situations.\n",
+     "category": "innovationAndDigitalServices",
+     "searchMeta": "freedom drones",
+     "published_at": "2021-07-16T16:46:11.908Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "19",
+     "title": "Contact ICJIA",
+     "created_at": "2021-07-19T14:29:43.678Z",
+     "updated_at": "2026-11-16T15:09:19.761Z",
+     "slug": "contact",
+     "summary": "How to contact the Illinois Criminal Justice Information Authority.",
+     "category": "about",
+     "searchMeta": "cristin evans foia lap language access request translation schweda ",
+     "published_at": "2021-07-19T14:30:06.713Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "20",
+     "title": "Freedom of Information Act (FOIA) Requests",
+     "created_at": "2021-07-19T14:35:45.516Z",
+     "updated_at": "2024-03-01T20:02:56.379Z",
+     "slug": "foia",
+     "summary": "ICJIA’s statutory responsibilities fall under the categories of grants administration, research and analysis, policy and planning, and information systems and technology. Under the [Illinois Freedom of Information Act (5 ILCS 140) (FOIA), records in possession of public agencies may be accessed by the public upon written request.  ",
+     "category": "about",
+     "searchMeta": null,
+     "published_at": "2021-07-19T14:36:11.851Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "21",
+     "title": "ICJIA's Research Hub",
+     "created_at": "2021-07-19T20:15:59.965Z",
+     "updated_at": "2023-09-14T13:48:02.929Z",
+     "slug": "hub-home",
+     "summary": "The Research & Analysis Unit serves as Illinois’ Statistical Analysis Center (SAC). State SACs provide objective analysis of criminal justice data for informing statewide policy and practice. The Illinois SAC is affiliated with and supported by the Justice Information Resource Network (JIRN), a national nonprofit organization that promotes collaboration and exchange of information among state SACs, and acts as a liaison between state agencies and the U.S. Department of Justice.",
+     "category": "researchhub",
+     "searchMeta": null,
+     "published_at": "2021-07-19T20:16:01.345Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "22",
+     "title": "InfoNet",
+     "created_at": "2021-07-21T12:55:12.570Z",
+     "updated_at": "2022-12-03T16:42:57.899Z",
+     "slug": "infonet",
+     "summary": "InfoNet is a web-based data collection and reporting system used by victim service providers in Illinois. The system is nationally recognized for facilitating standardized data collection and reporting at the statewide level. Initial development of InfoNet began in the mid-90s as a collaborative effort between the Illinois Criminal Justice Information Authority, the Illinois Coalition Against Sexual Assault, and the Illinois Coalition Against Domestic Violence. Since then, InfoNet has grown to include partnerships with the Illinois Department of Human Services and the Children’s Advocacy Centers of Illinois.",
+     "category": "innovationAndDigitalServices",
+     "searchMeta": "jennifer hiselman ming xie data collection reporting sexual assault domestic violence ",
+     "published_at": "2021-07-21T12:56:06.540Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "23",
+     "title": "Employment",
+     "created_at": "2021-08-01T18:19:40.358Z",
+     "updated_at": "2026-10-21T14:49:47.772Z",
+     "slug": "employment",
+     "summary": "Visit the State of Illinois web-based electronic hiring system for job opportunities in Illinois government. This system significantly expands access to state employment while increasing transparency, accessibility, accountability, and consistency in the state hiring process. The State provides job opportunities in a wide range of occupations and titles. The website will guide you through the state employment process for the departments under the jurisdiction of the Governor. For more information visit the State of Illinois Employment Opportunities website.",
+     "category": "about",
+     "searchMeta": "intern jobs internship intern jessica reichert help",
+     "published_at": "2021-08-27T14:33:20.744Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "24",
+     "title": "ICJIA Covid-19 Response",
+     "created_at": "2021-08-03T14:39:56.666Z",
+     "updated_at": "2021-11-08T13:18:25.335Z",
+     "slug": "covid-19",
+     "summary": "Gov. J.B. Pritzker has issued a state of emergency amidst the COVID-19 outbreak.  This COVID-19 resource page will provide updated grants, research and fiscal information as it becomes available.",
+     "category": "about",
+     "searchMeta": "pandemic coronavirus",
+     "published_at": "2021-08-03T14:39:59.322Z",
+     "hideFromSearch": false,
+     "tags": [
+      {
+       "title": "Coronavirus",
+       "slug": "coronavirus"
+      },
+      {
+       "title": "Covid-19",
+       "slug": "covid-19"
+      }
+     ],
+     "splash": null
+    },
+    {
+     "id": "26",
+     "title": "Privacy Policy",
+     "created_at": "2021-08-15T13:24:43.562Z",
+     "updated_at": "2023-02-16T03:32:58.772Z",
+     "slug": "privacy",
+     "summary": "For each visitor to our Web page, our Web server automatically recognizes the visitor’s IP address.",
+     "category": "about",
+     "searchMeta": "policy information IP address",
+     "published_at": "2021-08-15T13:24:45.599Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "28",
+     "title": "RSS Feeds",
+     "created_at": "2021-09-01T14:08:20.601Z",
+     "updated_at": "2026-11-16T15:09:20.139Z",
+     "slug": "rss",
+     "summary": "ICJIA's RSS (Real Simple Syndication) Feeds",
+     "category": "about",
+     "searchMeta": "rss feeds syndication xml json ",
+     "published_at": "2021-09-01T14:08:22.298Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "29",
+     "title": "Funding Opportunities",
+     "created_at": "2021-09-06T14:31:25.066Z",
+     "updated_at": "2023-11-29T19:14:56.139Z",
+     "slug": "funding",
+     "summary": "The Federal & State Grants Unit (FSGU) administers grant programs overseen by ICJIA. Authorized to receive and disburse grant money, ICJIA also is responsible for assuring compliance with federal and state regulations. ICJIA began administering federal grants in 1985, following the passage of the Justice Assistance Act and the Victims of Crime Act by Congress.",
+     "category": "grants",
+     "searchMeta": "funding ",
+     "published_at": "2021-09-06T14:31:26.862Z",
+     "hideFromSearch": false,
+     "tags": [
+      {
+       "title": "Funding",
+       "slug": "funding"
+      },
+      {
+       "title": "Amplifund",
+       "slug": "amplifund"
+      }
+     ],
+     "splash": null
+    },
+    {
+     "id": "30",
+     "title": "Illinois Death in Custody Reporting",
+     "created_at": "2021-11-03T12:45:33.837Z",
+     "updated_at": "2026-08-19T17:02:33.197Z",
+     "slug": "dicra",
+     "summary": "Under the 2021 Illinois Reporting of Deaths in Custody Act (730 ILCS 210/Art. 3) and the federal Death in Custody Reporting Act of 2013 (DICRA), all Illinois law enforcement and correctional agencies are required to report any and all deaths of persons in their custody and arrest-related deaths. ",
+     "category": "researchhub",
+     "searchMeta": "dicra reporting death deaths in custody report annual ",
+     "published_at": "2022-09-09T15:08:10.587Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "32",
+     "title": " Institute to Innovate (i2i)",
+     "created_at": "2022-09-09T15:47:44.368Z",
+     "updated_at": "2026-11-16T15:09:20.525Z",
+     "slug": "i2i",
+     "summary": "The Illinois Criminal Justice Information Authority (ICJIA) is launching a new capacity-building hub for statewide community-based organizations entitled Institute 2 Innovate (i2i). The i2i team will help organizations strengthen infrastructure, increase sustainability, and address capacity needs. Cohort members will include local organizations that have yet to receive funding from the state of Illinois and ICJIA grantees with capacity constraints.\n",
+     "category": "general",
+     "searchMeta": null,
+     "published_at": "2022-09-09T15:47:46.218Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": {
+      "name": "markus-winkler-aYPtEknQmXE-unsplash.jpg",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_markus-winkler-aYPtEknQmXE-unsplash.jpg",
+        "hash": "thumbnail_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 234,
+        "height": 156,
+        "size": 7.64,
+        "path": null,
+        "url": "/uploads/thumbnail_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac.jpg"
+       },
+       "large": {
+        "name": "large_markus-winkler-aYPtEknQmXE-unsplash.jpg",
+        "hash": "large_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 1000,
+        "height": 667,
+        "size": 79.4,
+        "path": null,
+        "url": "/uploads/large_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac.jpg"
+       },
+       "medium": {
+        "name": "medium_markus-winkler-aYPtEknQmXE-unsplash.jpg",
+        "hash": "medium_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 500,
+        "size": 48.93,
+        "path": null,
+        "url": "/uploads/medium_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac.jpg"
+       },
+       "small": {
+        "name": "small_markus-winkler-aYPtEknQmXE-unsplash.jpg",
+        "hash": "small_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 333,
+        "size": 22.82,
+        "path": null,
+        "url": "/uploads/small_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "33",
+     "title": "Institute 2 Innovate (DEVELOPMENT)",
+     "created_at": "2022-10-26T22:55:16.177Z",
+     "updated_at": "2022-11-10T13:59:46.622Z",
+     "slug": "i2i-dev",
+     "summary": null,
+     "category": "general",
+     "searchMeta": null,
+     "published_at": "2022-10-26T22:55:17.733Z",
+     "hideFromSearch": true,
+     "tags": [],
+     "splash": {
+      "name": "markus-winkler-aYPtEknQmXE-unsplash.jpg",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_markus-winkler-aYPtEknQmXE-unsplash.jpg",
+        "hash": "thumbnail_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 234,
+        "height": 156,
+        "size": 7.64,
+        "path": null,
+        "url": "/uploads/thumbnail_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac.jpg"
+       },
+       "large": {
+        "name": "large_markus-winkler-aYPtEknQmXE-unsplash.jpg",
+        "hash": "large_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 1000,
+        "height": 667,
+        "size": 79.4,
+        "path": null,
+        "url": "/uploads/large_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac.jpg"
+       },
+       "medium": {
+        "name": "medium_markus-winkler-aYPtEknQmXE-unsplash.jpg",
+        "hash": "medium_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 500,
+        "size": 48.93,
+        "path": null,
+        "url": "/uploads/medium_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac.jpg"
+       },
+       "small": {
+        "name": "small_markus-winkler-aYPtEknQmXE-unsplash.jpg",
+        "hash": "small_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 333,
+        "size": 22.82,
+        "path": null,
+        "url": "/uploads/small_markus_winkler_a_Y_Pt_Ekn_Qm_XE_unsplash_0f61baccac.jpg"
+       }
+      }
+     }
+    },
+    {
+     "id": "34",
+     "title": "Innovation and Digital Services",
+     "created_at": "2022-12-03T17:03:37.745Z",
+     "updated_at": "2022-12-03T18:21:15.098Z",
+     "slug": "innovation-and-digital-services-home",
+     "summary": "ICJIA’s Innovation and Digital Services Unit (IDS) is charged with designing, developing, and operating advanced technology that can be used to help Illinois public safety agencies collect and share information. Affordable information systems were created by the unit to strengthen communication between agencies and help these agencies coordinate their efforts to reduce crime.",
+     "category": "innovationAndDigitalServices",
+     "searchMeta": "roberto lopez ids information systems isu ",
+     "published_at": "2022-12-03T17:07:18.088Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "38",
+     "title": "Training",
+     "created_at": "2023-09-06T13:14:03.789Z",
+     "updated_at": "2026-11-16T15:09:20.864Z",
+     "slug": "training",
+     "summary": "The Grant Accountability and Transparency Act (GATA) of 2014, 30 ILCS 708/1 et seq., increased accountability and transparency in the use of grant funds and reduced the administrative burden on state agencies and grantees through adoption of federal grant guidelines and regulations.\n",
+     "category": "grants",
+     "searchMeta": "gata amplifund",
+     "published_at": "2023-09-06T13:14:05.908Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "39",
+     "title": "Required Forms",
+     "created_at": "2023-09-06T13:23:15.538Z",
+     "updated_at": "2024-05-17T12:26:35.883Z",
+     "slug": "required-forms",
+     "summary": "ICJIA Required Forms",
+     "category": "grants",
+     "searchMeta": "forms gata",
+     "published_at": "2024-05-17T12:25:54.469Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "40",
+     "title": "Rules, Regulations, Policies",
+     "created_at": "2023-09-06T13:25:18.435Z",
+     "updated_at": "2024-05-17T12:26:56.926Z",
+     "slug": "policies",
+     "summary": "ICJIA Rules, Regulations, Policies",
+     "category": "about",
+     "searchMeta": null,
+     "published_at": "2024-05-17T12:25:39.417Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    },
+    {
+     "id": "42",
+     "title": "Meeting Schedules",
+     "created_at": "2024-06-28T13:17:17.502Z",
+     "updated_at": "2026-07-22T18:19:28.800Z",
+     "slug": "meeting-schedules",
+     "summary": "ICJIA Meeting Schedules",
+     "category": "about",
+     "searchMeta": null,
+     "published_at": "2024-06-28T13:17:19.545Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": {
+      "name": "2025 Schedule Firearm Prohibitors Task Force Meeting V.4.pdf",
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/2025_Schedule_Firearm_Prohibitors_Task_Force_Meeting_V_4_b86f1450e1.pdf",
+      "formats": null
+     }
+    },
+    {
+     "id": "43",
+     "title": "Funded Programs Map",
+     "created_at": "2025-03-24T16:53:56.812Z",
+     "updated_at": "2026-10-06T18:54:28.592Z",
+     "slug": "funded-programs-map",
+     "summary": null,
+     "category": "grants",
+     "searchMeta": null,
+     "published_at": "2025-03-24T16:53:58.227Z",
+     "hideFromSearch": false,
+     "tags": [],
+     "splash": null
+    }
+   ]
+  }
+ }
+}

@@ -1,6 +1,6 @@
 {
   "name": "icjia-public-client",
-  "version": "1.5.161",
+  "version": "1.5.162",
   "private": true,
   "description": "ICJIA Public Website (2024)",
   "author": {
@@ -23,7 +23,7 @@
     "postbuild": "node ./generators/generateBuildInfo && node ./generators/generatePageShells",
     "test": "npx playwright test",
     "tests": "NODE_OPTIONS=--openssl-legacy-provider vue-cli-service test:unit --recursive --timeout 10000 --require ./tests/unit/setup.js --include ./tests/unit/vuetify.js",
-    "tests:ci": "NODE_OPTIONS=--openssl-legacy-provider vue-cli-service test:unit --timeout 10000 --require ./tests/unit/setup.js --include ./tests/unit/vuetify.js \"tests/unit/!(config).spec.js\"",
+    "tests:ci": "npm run tests",
     "tests:watch": "NODE_OPTIONS=--openssl-legacy-provider vue-cli-service test:unit --recursive --timeout 10000 --require ./tests/unit/setup.js --include ./tests/unit/vuetify.js --watch",
     "audit": "node scripts/a11y-audit-by-type.js",
     "check-links": "node scripts/check-broken-links.js",

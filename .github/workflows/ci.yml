@@ -72,10 +72,9 @@ jobs:
   # only cover astro/. Self-contained (no live server / no Strapi); search.spec
   # stubs fetch, AppInit reads committed src/config/*.json.
   #
-  # NOTE: config.spec.js reads public/api/*.json, which is .gitignored
-  # (build-generated from Strapi). It is excluded from the CI invocation below
-  # so the gate stays hermetic; run the full `npm run tests` locally to include
-  # the data-integrity checks.
+  # The whole suite runs, the same as Netlify's build (npm run tests:ci). Since
+  # v1.5.162 no test reads CMS data: the generators run on saved answers
+  # (tests/generators/), with network use refused.
   # ---------------------------------------------------------------------------
   vue-unit:
     name: Vue 2 unit tests (mocha — main app)
@@ -87,11 +86,5 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci --legacy-peer-deps
-      - name: Unit tests (excludes config.spec — needs build-generated public/api/*.json)
-        run: >-
-          NODE_OPTIONS=--openssl-legacy-provider
-          npx vue-cli-service test:unit
-          --require ./tests/unit/setup.js
-          --include ./tests/unit/vuetify.js
-          --timeout 10000
-          "tests/unit/!(config).spec.js"
+      - name: Unit tests (the same run as Netlify's build)
+        run: npm run tests:ci

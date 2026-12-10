@@ -1,0 +1,117 @@
+{
+ "request": "post https://agency.icjia-api.cloud/graphql",
+ "data": {
+  "data": {
+   "events": [
+    {
+     "id": "41",
+     "created_at": "2021-08-02T21:50:41.740Z",
+     "updated_at": "2021-08-02T21:59:07.470Z",
+     "published_at": "2021-08-02T21:52:17.567Z",
+     "title": "Webinar: The Pandemic's Impact on Illinois Criminal Justice and Victim Services",
+     "start": "2021-07-28T15:00:00.000Z",
+     "end": "2021-07-28T16:30:00.000Z",
+     "timed": true,
+     "summary": "Webinar: The Pandemic's Impact on Illinois Criminal Justice and Victim Services",
+     "category": "webinar",
+     "searchMeta": null,
+     "slug": "webinar-the-pandemic-s-impact-on-illinois-criminal-justice-and-victim-services",
+     "tags": [
+      {
+       "title": "Webinar",
+       "slug": "webinar"
+      },
+      {
+       "title": "Coronavirus",
+       "slug": "coronavirus"
+      },
+      {
+       "title": "Covid-19",
+       "slug": "covid-19"
+      }
+     ]
+    },
+    {
+     "id": "40",
+     "created_at": "2021-07-30T14:04:54.548Z",
+     "updated_at": "2021-10-07T18:17:34.972Z",
+     "published_at": "2021-07-30T14:04:56.540Z",
+     "title": "Labor Day",
+     "start": "2021-09-06T17:00:00.000Z",
+     "end": "2021-09-06T17:00:00.000Z",
+     "timed": false,
+     "summary": "Labor Day, 2021",
+     "category": "holiday",
+     "searchMeta": null,
+     "slug": "labor-day-2021",
+     "tags": []
+    },
+    {
+     "id": "44",
+     "created_at": "2021-10-12T17:56:49.183Z",
+     "updated_at": "2021-10-12T17:56:51.294Z",
+     "published_at": "2021-10-12T17:56:51.265Z",
+     "title": "Webinar: Policing in an Era of Reform: Nov 3, 2021",
+     "start": "2021-11-03T15:00:00.000Z",
+     "end": "2021-11-03T16:30:00.000Z",
+     "timed": true,
+     "summary": "Policing in an Era of Reform\n\nWebinar\n\nWednesday, Nov 3 2021 10:00 AM - 11:30 AM\n\n(UTC-05:00) Central Time (US & Canada)",
+     "category": "webinar",
+     "searchMeta": "reform webinar",
+     "slug": "webinar-policing-in-an-era-of-reform-nov-3-2021",
+     "tags": [
+      {
+       "title": "Webinar",
+       "slug": "webinar"
+      }
+     ]
+    },
+    {
+     "id": "45",
+     "created_at": "2021-10-12T17:58:38.389Z",
+     "updated_at": "2021-10-12T17:58:40.058Z",
+     "published_at": "2021-10-12T17:58:40.034Z",
+     "title": "Veteran's Day, 2021",
+     "start": "2021-11-11T18:00:00.000Z",
+     "end": "2021-11-11T18:00:00.000Z",
+     "timed": false,
+     "summary": "Veteran's Day, 2021",
+     "category": "holiday",
+     "searchMeta": null,
+     "slug": "veteran-s-day-2021",
+     "tags": []
+    },
+    {
+     "id": "46",
+     "created_at": "2021-10-12T17:59:49.730Z",
+     "updated_at": "2021-10-12T17:59:51.312Z",
+     "published_at": "2021-10-12T17:59:51.286Z",
+     "title": "Thanksgiving, 2021",
+     "start": "2021-11-25T18:00:00.000Z",
+     "end": "2021-11-26T18:00:00.000Z",
+     "timed": false,
+     "summary": "Thanksgiving, 2021",
+     "category": "holiday",
+     "searchMeta": null,
+     "slug": "thanksgiving-2021",
+     "tags": []
+    },
+    {
+     "id": "47",
+     "created_at": "2021-10-12T18:00:54.290Z",
+     "updated_at": "2021-10-12T18:10:45.285Z",
+     "published_at": "2021-10-12T18:00:56.673Z",
+     "title": "Christmas Holiday, 2021",
+     "start": "2021-12-24T18:00:00.000Z",
+     "end": "2021-12-24T18:00:00.000Z",
+     "timed": false,
+     "summary": "Christmas, 2021\n\nICJIA Closed",
+     "category": "holiday",
+     "searchMeta": null,
+     "slug": "christmas-2021",
+     "tags": []
+    }
+   ]
+  }
+ }
+}
