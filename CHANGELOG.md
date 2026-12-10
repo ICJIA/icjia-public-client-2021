@@ -84,6 +84,30 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.156] - 2026-12-10
+
+### tests: golden copies of real CMS content through both markdown renderers (tests only; the site's build is unchanged)
+
+Test plan phase 2, first step. 36 real CMS records (news, funding notices, meetings, biographies, pages, units and
+Research Hub articles), saved once, go through the renderer the site uses (`src/services/Markdown.js`) and, for news,
+funding and meetings, the one the RSS feeds use (`generators/utils/Markdown.mjs`). The HTML must match a saved golden
+copy exactly. This makes permanent the manual prod-vs-local diff that caught the v1.5.154 linkify slip: with the
+v1.5.154 fix taken out, the notice holding "https://grants.illinois.gov/portal/.</u>" fails in both renderers.
+
+- `tests/unit/fixtures/cms/capture.mjs` (new): saves the chosen records (by slug) to `tests/unit/fixtures/cms/*.json`.
+  The tests never reach the CMS; run it only to refresh the saved records. Research Hub pictures are inline base64,
+  so a short stand-in replaces them. Meeting passwords (public Webex notices) are saved as `REDACTED`: secret scanners flag them,
+  and the tests do not need them.
+- `tests/unit/contentGolden.spec.js` (new, 56 tests): compares with attributes sorted and table ids (`cmstbl<n>`,
+  numbered by a counter that runs for the whole session) renumbered per document. After an intended change:
+  `UPDATE_GOLDEN=1 npm run tests`, then read the diff of `tests/unit/fixtures/cms/golden/` before committing.
+- `vue.config.js`: in the tests' build only, the generators' own `.mjs` files are read as ordinary modules; Babel had
+  made them CommonJS and webpack, reading `.mjs` as strict ES modules, left their exports empty.
+- Found while doing it: `renderMarkdown` in `src/utils/markdownIt.js` is not called anywhere (Hub articles render
+  through `src/services/Markdown.js`); left as it is.
+
+`npm run tests`: 897 passing (841 before), 0 failing.
+
 ## [1.5.155] - 2026-12-10
 
 ### tests: the unit tests render components again (tests only; the site's build is unchanged)

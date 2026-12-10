@@ -14,6 +14,13 @@ module.exports = {
     // (tests/unit/setup.js). The site's build is unchanged.
     if (process.env.NODE_ENV === "test") {
       config.plugins.delete("VuetifyLoaderPlugin");
+      // The same trap for the generators' own .mjs files (the content golden
+      // tests import generators/utils/Markdown.mjs): webpack reads .mjs as
+      // strict ESM, Babel has made it CommonJS, and its exports came out empty.
+      config.module
+        .rule("generators-mjs")
+        .test(/generators[\\/].*\.mjs$/)
+        .type("javascript/auto");
     }
   },
 
