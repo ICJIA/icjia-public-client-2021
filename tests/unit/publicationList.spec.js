@@ -9,6 +9,7 @@
 import { expect } from "chai";
 import { mount, createLocalVue } from "@vue/test-utils";
 import VueRouter from "vue-router";
+import Vuetify from "vuetify";
 import PublicationList from "@/components/PublicationList.vue";
 import PublicationsAll from "@/views/About/PublicationsAll.vue";
 
@@ -31,14 +32,16 @@ const pub = (n, extra = {}) => ({
 });
 const sixty = Array.from({ length: 60 }, (_, i) => pub(i + 1));
 
+// Vuetify is registered for the unit tests (tests/unit/vuetify.js), and it
+// sets $vuetify itself, over a mocked one: the list gets a Vuetify of its own.
 function listOf(publications = sixty) {
   return mount(PublicationList, {
     localVue,
+    vuetify: new Vuetify(),
     router: new VueRouter(),
     propsData: { publications },
     mocks: {
       $myApp: { config: { daysToShowNew: 5 } },
-      $vuetify: { goTo: () => {} },
     },
     attachTo: document.body,
   });

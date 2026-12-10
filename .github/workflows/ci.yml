@@ -92,5 +92,6 @@ jobs:
           NODE_OPTIONS=--openssl-legacy-provider
           npx vue-cli-service test:unit
           --require ./tests/unit/setup.js
+          --include ./tests/unit/vuetify.js
           --timeout 10000
           "tests/unit/!(config).spec.js"

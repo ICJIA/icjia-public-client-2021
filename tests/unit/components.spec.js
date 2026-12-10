@@ -4,7 +4,7 @@
 // Requires: @vue/test-utils, chai, vuetify
 // =============================================================================
 import { expect } from "chai";
-import { shallowMount, createLocalVue } from "@vue/test-utils";
+import { mount, shallowMount, createLocalVue } from "@vue/test-utils";
 import Vuetify from "vuetify";
 import VueRouter from "vue-router";
 
@@ -91,13 +91,8 @@ describe("SkipLink component", () => {
 // ---------------------------------------------------------------------------
 // Banner / Disclaimer — rendering tests
 // ---------------------------------------------------------------------------
-// These components use Vuetify 2 a-la-carte imports (v-alert, v-card, etc.)
-// which are wired in by vuetify-loader at build time. vuetify-loader does
-// not execute inside the mocha/webpack bundle, so Vue emits "template or
-// render function not defined" for the Vuetify children and mount produces
-// empty output. The real component rendering is exercised by the Playwright
-// E2E suite; here we test only the pure-JS behavior (render() method, XSS
-// sanitization via the renderToHtml() service).
+// Vuetify's components are registered for the unit tests (tests/unit/vuetify.js),
+// so these render in full: v-alert and v-card included.
 describe("Banner component", () => {
   it("renders nothing when item is null", () => {
     const wrapper = shallowMount(Banner, {
@@ -108,11 +103,40 @@ describe("Banner component", () => {
     expect(wrapper.html()).to.equal("");
   });
 
-  // Skipped: requires vuetify-loader at test time (see block comment above)
-  it.skip("renders alert when item is provided", () => {});
+  const banner = (extra = {}) =>
+    mount(Banner, {
+      localVue,
+      vuetify,
+      propsData: {
+        item: {
+          bannerColor: "#333",
+          whiteText: true,
+          dismissable: false,
+          bannerText: "Offices <strong>closed</strong> Friday",
+          ...extra,
+        },
+      },
+    });
 
-  // Skipped: requires vuetify-loader at test time (see block comment above)
-  it.skip("passes dismissible prop correctly", () => {});
+  it("renders alert when item is provided", () => {
+    const wrapper = banner();
+    const alert = wrapper.find(".v-alert");
+    expect(alert.exists()).to.equal(true);
+    expect(alert.attributes("role")).to.equal("alert");
+    expect(wrapper.find(".banner-text").html()).to.include(
+      "Offices <strong>closed</strong> Friday"
+    );
+    expect(alert.classes()).to.include("theme--dark");
+  });
+
+  it("passes dismissible prop correctly", async () => {
+    expect(banner().find(".v-alert__dismissible").exists()).to.equal(false);
+    const wrapper = banner({ dismissable: true });
+    const close = wrapper.find(".v-alert__dismissible");
+    expect(close.exists()).to.equal(true);
+    await close.trigger("click");
+    expect(wrapper.vm.alert).to.equal(false);
+  });
 
   it("has a render method that returns HTML string", () => {
     const wrapper = shallowMount(Banner, {
@@ -163,11 +187,37 @@ describe("Disclaimer component", () => {
     expect(wrapper.html()).to.equal("");
   });
 
-  // Skipped: requires vuetify-loader at test time (see Banner block comment)
-  it.skip("renders disclaimer label as h2", () => {});
-  it.skip("renders body content via markdown", () => {});
-  it.skip("has id=disclaimer on container", () => {});
-  it.skip("sanitizes XSS in disclaimer body", () => {});
+  const disclaimer = (body = "Read the **terms**.") =>
+    mount(Disclaimer, {
+      localVue,
+      vuetify,
+      propsData: { disclaimer: [{ label: "Disclaimer", body }] },
+    });
+
+  it("renders disclaimer label as h2", () => {
+    expect(disclaimer().find("h2").text()).to.equal("Disclaimer");
+  });
+
+  it("renders body content via markdown", () => {
+    expect(disclaimer().find(".markdown-body div").html()).to.include(
+      "<strong>terms</strong>"
+    );
+  });
+
+  it("has id=disclaimer on container", () => {
+    const card = disclaimer().find("#disclaimer");
+    expect(card.exists()).to.equal(true);
+    expect(card.classes()).to.include("v-card");
+  });
+
+  it("sanitizes XSS in disclaimer body", () => {
+    const html = disclaimer(
+      '<img src=x onerror="alert(1)"><script>alert(2)</script>Safe'
+    ).find(".markdown-body div").html();
+    expect(html).to.not.include("onerror");
+    expect(html).to.not.include("<script");
+    expect(html).to.include("Safe");
+  });
 });
 
 import EventToggle from "@/components/EventToggle.vue";
