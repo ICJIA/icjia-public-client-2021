@@ -84,6 +84,28 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.161] - 2026-12-10
+
+### chore: loose ends: banner text sanitized, unused code and packages removed, Astro lint and type check green
+
+- `src/components/Banner.vue`: the CMS banner text now goes through DOMPurify, like every other CMS HTML on the site
+  (it went straight into `v-html`). The banner is not shown today (`Home.vue` has it commented out; the CMS banner is
+  empty), so nothing visible changes. `tests/unit/bannerSanitize.spec.js` (new, synthetic text): scripts, event
+  handlers and `javascript:` links are dropped, ordinary HTML is kept; 2 of its 4 tests fail on the old Banner.
+- `src/utils/markdownIt.js`: `renderMarkdown` and the helpers only it used (`fixImageLinks`, `fixTableHeaders`, its
+  DOMPurify options) removed; nothing called them (Hub articles render through `src/services/Markdown.js`). What
+  ArticleView uses (`parseHeadings`, `addImages`, `initMarkdownIt`) is unchanged.
+- `auto-changelog` removed with its settings block in `package.json`; only the `.release-it.json` removed in
+  v1.5.159 used it. The `browserslist` inside that block was never read (the build uses `.browserslistrc`).
+- Astro (`astro/`), red in CI since 2026-11-18:
+  - `eslint.config.mjs`: `role="list"` allowed on `<ul>`. The publications list and its topics are styled
+    `list-style: none`, which makes Safari/VoiceOver drop their list semantics, so the role is not redundant there
+    and stays.
+  - `src/scripts/search/search.test.ts`: three type errors in the test (an unused `@ts-expect-error`, two
+    loosely typed results) fixed; the test checks the same things.
+
+Checked: `npm run tests` 901 passing, 0 failing; Astro `pnpm lint` and `astro check` exit 0; Astro vitest 71 passing.
+
 ## [1.5.160] - 2026-12-10
 
 ### build: the unit tests gate every Netlify build

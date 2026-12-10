@@ -1,6 +1,6 @@
 {
   "name": "icjia-public-client",
-  "version": "1.5.160",
+  "version": "1.5.161",
   "private": true,
   "description": "ICJIA Public Website (2024)",
   "author": {
@@ -33,7 +33,6 @@
   "dependencies": {
     "@mdi/font": "^7.4.47",
     "arrford": "^2.0.1",
-    "auto-changelog": "^2.3.0",
     "axios": "^0.36.0",
     "concurrently": "^6.3.0",
     "core-js": "^3.18.0",
@@ -105,21 +104,6 @@
     "vue-cli-plugin-vuetify": "^2.4.2",
     "vue-template-compiler": "^2.6.14",
     "vuetify-loader": "^1.7.3"
-  },
-  "auto-changelog": {
-    "commitLimit": false,
-    "unreleased": true,
-    "issueUrl": "https://app.clickup.com/t/{id}",
-    "replaceText": {
-      "^ #(.{6})\\s": "[$1](https://app.clickup.com/t/$1) - "
-    },
-    "browserslist": [
-      "last 3 years"
-    ],
-    "includeBranch": [
-      "develop",
-      "master"
-    ]
   },
   "homepage": "https://icjia.illinois.gov/",
   "license": "MIT",
