@@ -6,6 +6,7 @@ import MarkdownItLinkAttributes from "markdown-it-link-attributes";
 import MarkdownItAttrs from "markdown-it-attrs";
 // Links typed without https:// or mailto: are repaired, as they are on the site.
 import { repairLinksInHtml } from "../../src/utils/linkRepair.js";
+import { linkifyFullStop } from "../../src/utils/linkifyFullStop.js";
 
 const mdAnchorOpts = {
   level: 2,
@@ -53,7 +54,8 @@ let md = new MarkdownIt({
   .use(MarkdownItAnchor, mdAnchorOpts)
   .use(MarkdownItFootnote)
   .use(MarkdownItLinkAttributes, mdLinkAttrOpts)
-  .use(MarkdownItAttrs, mdAttrs);
+  .use(MarkdownItAttrs, mdAttrs)
+  .use(linkifyFullStop);
 
 const renderToHtml = function (markdown) {
   return repairLinksInHtml(md.render(markdown));
