@@ -84,6 +84,17 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.158] - 2026-12-10
+
+### deps: vue-cli-plugin-compression 2.0.0 (Dependabot #30; build only, the site is byte-identical)
+
+`vue-cli-plugin-compression` 1.2.0 → 2.0.0, which brings `compression-webpack-plugin` 6.1.1 → 10.0.0. The old plugin
+was the only reason `tar` (through `cacache`) was in the tree, so `tar` and its alerts are gone; the lockfile loses
+about 340 lines.
+
+Checked: a production build with the new plugin is byte-identical to one with the old (every file, including the 144
+`.gz` and 132 `.br` copies, which decompress to their originals); `npm run tests` 897 passing, 0 failing.
+
 ## [1.5.157] - 2026-12-10
 
 ### deps: nanoid 5.1.16 (Dependabot #59)
