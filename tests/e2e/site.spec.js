@@ -1,0 +1,252 @@
+// @ts-check
+// =============================================================================
+// Browser tests for the Vue site (test plan phase 3), on saved CMS answers
+// only: see offline.js. Expectations about content come from the saved
+// answers (saved.js), so re-recording updates them without editing this file.
+// =============================================================================
+const { test, expect } = require("./offline");
+const { saved, savedRestAll } = require("./saved");
+
+const heading1 = (page) => page.locator("h1").first();
+// Open a page and let its CMS requests finish (some come one after another, as
+// the publications list does), so the saved answers it needs exist.
+const open = async (page, url) => {
+  await page.goto(url);
+  await page.waitForLoadState("networkidle");
+};
+
+test.describe("Home page", () => {
+  test("shows the agency name, the latest news and the front-page tabs", async ({
+    page,
+  }) => {
+    const home = saved("query Home");
+    await open(page, "/");
+    await expect(page).toHaveTitle("ICJIA | Home");
+    await expect(heading1(page)).toHaveText(
+      /Illinois Criminal Justice Information Authority/i
+    );
+    await expect(
+      page.getByRole("heading", { name: "News & Information" })
+    ).toBeVisible();
+    await expect(
+      page.getByText(home.posts[0].title, { exact: false }).first()
+    ).toBeVisible();
+    await expect(
+      page.getByRole("tab", { name: /funding/i }).first()
+    ).toBeVisible();
+  });
+
+  test("has one skip link that moves focus to the main content", async ({
+    page,
+  }) => {
+    await open(page, "/");
+    await page.keyboard.press("Tab");
+    const skip = page.locator(":focus");
+    await expect(skip).toHaveText(/skip/i);
+    await skip.press("Enter");
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
+  });
+});
+
+test.describe("Navigation", () => {
+  test("the logo returns to the home page", async ({ page }) => {
+    await open(page, "/about/");
+    await page.getByRole("link", { name: "ICJIA Home" }).first().click();
+    await expect(page).toHaveURL(/\/$/);
+    await expect(page).toHaveTitle("ICJIA | Home");
+  });
+
+  test("the app bar has the main menus", async ({ page }) => {
+    await open(page, "/");
+    for (const name of ["About", "Research", "Grant Resources", "Partners"])
+      await expect(
+        page.locator("header").getByRole("button", { name }).first()
+      ).toBeVisible();
+  });
+
+  test("a footer link opens its page", async ({ page }) => {
+    await open(page, "/");
+    await page
+      .locator("footer")
+      .getByRole("link", { name: "About", exact: true })
+      .click();
+    await expect(page).toHaveURL(/\/about\/$/);
+    await expect(heading1(page)).toBeVisible();
+  });
+
+  test("an unknown address shows the 404 page", async ({ page }) => {
+    await open(page, "/this-page-does-not-exist-xyz/");
+    await expect(page).toHaveTitle("ICJIA | Page Not Found");
+    await expect(heading1(page)).toHaveText(/404/);
+  });
+});
+
+test.describe("News", () => {
+  test("the list shows the saved posts and opens one", async ({ page }) => {
+    await open(page, "/news/");
+    await expect(page).toHaveTitle("ICJIA | News & Information");
+    const { posts } = saved("query news");
+    const first = page.getByRole("link", { name: posts[0].title }).first();
+    await expect(first).toBeVisible();
+    await first.click();
+    await expect(page).toHaveURL(new RegExp(`/news/${posts[0].slug}/?$`));
+    await expect(heading1(page)).toHaveText(posts[0].title);
+  });
+});
+
+// Funding opportunities are open through their last day, to midnight in
+// Chicago (src/utils/ended.js). The clock is FAKE_NOW unless a test moves it.
+test.describe("Funding", () => {
+  const openOn = (grants, day) =>
+    grants.filter((g) => g.end && g.end.slice(0, 10) >= day);
+  // 23:59 in Chicago on `day`, standard or daylight time as that day has it.
+  const chicago2359 = (day) => {
+    const zone = new Intl.DateTimeFormat("en-US", {
+      timeZone: "America/Chicago",
+      timeZoneName: "shortOffset",
+    })
+      .formatToParts(new Date(`${day}T12:00:00Z`))
+      .find((p) => p.type === "timeZoneName").value; // "GMT-6"
+    const hours = Number(zone.replace("GMT", ""));
+    return new Date(Date.parse(`${day}T23:59:00Z`) - hours * 3600_000);
+  };
+
+  test("lists exactly the notices still open today, and the rest under Expired", async ({
+    page,
+  }) => {
+    await open(page, "/grants/funding/");
+    await expect(page).toHaveTitle("ICJIA | Funding Opportunities");
+    const { grants } = saved("query allGrants");
+    const openNow = openOn(grants, "2026-12-10");
+    expect(
+      openNow.length,
+      "the saved answers need an open notice on FAKE_NOW"
+    ).toBeGreaterThan(0);
+    for (const g of openNow)
+      await expect(page.getByText(g.title, { exact: true })).toBeVisible();
+    const closed = grants.find((g) => !openNow.includes(g));
+    await expect(page.getByText(closed.title, { exact: true })).toHaveCount(0);
+    await page.getByRole("button", { name: "Expired" }).click();
+    await expect(page.getByText(closed.title, { exact: true })).toBeVisible();
+    await expect(page.getByText(openNow[0].title, { exact: true })).toHaveCount(
+      0
+    );
+  });
+
+  test("a notice stays open through its last day and closes at midnight in Chicago", async ({
+    page,
+  }) => {
+    const { grants } = saved("query allGrants");
+    const soonest = openOn(grants, "2026-12-10").sort((a, b) =>
+      a.end.localeCompare(b.end)
+    )[0];
+    const lastDay = soonest.end.slice(0, 10);
+    await page.clock.setSystemTime(chicago2359(lastDay));
+    await open(page, "/grants/funding/");
+    await expect(page.getByText(soonest.title, { exact: true })).toBeVisible();
+    await page.clock.setSystemTime(chicago2359(lastDay).getTime() + 60_000);
+    await open(page, "/grants/funding/");
+    await expect(heading1(page)).toHaveText("Funding Opportunities");
+    await expect(page.getByText(soonest.title, { exact: true })).toHaveCount(0);
+  });
+});
+
+test.describe("Meetings", () => {
+  test("the meetings page lists the saved meetings", async ({ page }) => {
+    await open(page, "/news/meetings/");
+    await expect(page).not.toHaveTitle(/Not Found/);
+    await expect(heading1(page)).toBeVisible();
+    const { meetings } = saved("query allMeetings");
+    await expect(
+      page.getByText(meetings[0].title, { exact: true }).first()
+    ).toBeVisible();
+  });
+});
+
+test.describe("Research Hub", () => {
+  test("the hub home lists the latest saved articles and opens one", async ({
+    page,
+  }) => {
+    await open(page, "/researchhub/");
+    await expect(page).toHaveTitle("ICJIA | Research Hub");
+    await expect(
+      page.getByRole("heading", { name: "Latest Articles" })
+    ).toBeVisible();
+    const { articles } = saved('articles (sort: "date:desc", limit: 3');
+    const link = page.getByRole("link", { name: articles[0].title }).first();
+    await expect(link).toBeVisible();
+    await link.click();
+    await expect(page).toHaveURL(
+      new RegExp(`/researchhub/articles/${articles[0].slug}/?$`)
+    );
+    await expect(heading1(page)).toHaveText(articles[0].title);
+  });
+});
+
+test.describe("About pages", () => {
+  test("staff", async ({ page }) => {
+    await open(page, "/about/icjia-staff/");
+    await expect(page).not.toHaveTitle(/Not Found/);
+    const [content] = saved("query page", { slug: "icjia-staff" }).pages;
+    await expect(heading1(page)).toHaveText(content.title);
+  });
+
+  test("employment", async ({ page }) => {
+    await open(page, "/about/employment/");
+    await expect(page).toHaveTitle("ICJIA | Employment");
+    await expect(
+      page.getByRole("heading", {
+        name: "Employment Opportunities",
+        exact: true,
+      })
+    ).toBeVisible();
+  });
+
+  test("publications", async ({ page }) => {
+    await open(page, "/about/publications/");
+    await expect(page).toHaveTitle("ICJIA | Publications");
+    // The page shows the newest first (by publicationDate), from every page of the list.
+    const newest = savedRestAll("/publications?_limit=")
+      .filter((p) => p.publicationDate)
+      .sort((a, b) => b.publicationDate.localeCompare(a.publicationDate))[0];
+    await expect(
+      page.getByText(newest.title, { exact: true }).first()
+    ).toBeVisible();
+  });
+
+  test("events", async ({ page }) => {
+    await open(page, "/events/");
+    await expect(page).toHaveTitle("ICJIA | Events");
+    await expect(heading1(page)).toHaveText("ICJIA Events");
+  });
+});
+
+test.describe("Search", () => {
+  test("a search shows results from the saved index and stays on the search page", async ({
+    page,
+  }) => {
+    await open(page, "/search/grants");
+    await expect(page).toHaveTitle("ICJIA | Search ICJIA");
+    const count = page.locator(".search-toolbar__count");
+    await expect(count).toHaveText(/^\d+ of \d+ results\s*$/);
+    await expect(page.locator(".search-toolbar__for")).toHaveText(
+      "for “grants”"
+    );
+    expect(
+      Number((await count.innerText()).match(/of (\d+)/)[1])
+    ).toBeGreaterThan(10);
+    // Search must never open a page by itself.
+    await page.waitForTimeout(1000);
+    await expect(page).toHaveURL(/\/search\/grants$/);
+  });
+
+  test("a search with no match says so", async ({ page }) => {
+    await open(page, "/search/qqxxzzyyqq");
+    await expect(
+      page.getByText("No results for “qqxxzzyyqq”.").first()
+    ).toBeVisible();
+    await expect(
+      page.getByText("0 of 0 results for “qqxxzzyyqq”")
+    ).toBeVisible();
+  });
+});

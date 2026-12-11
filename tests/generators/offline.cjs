@@ -60,7 +60,7 @@ const keyOf = (config) => {
 
 const redact = (value) => {
   if (typeof value === "string")
-    return value.replace(/(Password:\s*)\S+/gi, "$1REDACTED");
+    return value.replace(/(Password:\s*|password is\s+)[^\s)]+/gi, "$1REDACTED");
   if (Array.isArray(value)) return value.map(redact);
   if (value && typeof value === "object")
     return Object.fromEntries(

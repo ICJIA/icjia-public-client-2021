@@ -1,0 +1,37 @@
+{
+ "request": "POST https://agency.icjia-api.cloud/graphql",
+ "body": "{\"query\":\"\\n  query page($slug: String!) {\\n    pages(where: { slug: $slug }) {\\n      id\\n      title\\n      hideTitle\\n      created_at\\n      updated_at\\n      slug\\n      summary\\n      category\\n      showTOC\\n      body\\n      published_at\\n      attachments {\\n        updated_at\\n        created_at\\n        size\\n        name\\n        ext\\n        url\\n      }\\n      attachmentLabel\\n      tags {\\n        title\\n        slug\\n      }\\n      clickthrough {\\n        id\\n        title\\n        teaser\\n        icon\\n        url\\n      }\\n      splash {\\n        name\\n        caption\\n        alternativeText\\n        url\\n        formats\\n      }\\n    }\\n  }\\n\",\"variables\":{\"slug\":\"funding\"}}",
+ "data": {
+  "data": {
+   "pages": [
+    {
+     "id": "29",
+     "title": "Funding Opportunities",
+     "hideTitle": null,
+     "created_at": "2021-09-06T14:31:25.066Z",
+     "updated_at": "2023-11-29T19:14:56.139Z",
+     "slug": "funding",
+     "summary": "The Federal & State Grants Unit (FSGU) administers grant programs overseen by ICJIA. Authorized to receive and disburse grant money, ICJIA also is responsible for assuring compliance with federal and state regulations. ICJIA began administering federal grants in 1985, following the passage of the Justice Assistance Act and the Victims of Crime Act by Congress.",
+     "category": "grants",
+     "showTOC": false,
+     "body": "The Federal & State Grants Unit (FSGU) administers [grant programs](/grants/programs/){data-event-link} overseen by ICJIA. Authorized to receive and disburse grant money, ICJIA also is responsible for assuring compliance with federal and state regulations. ICJIA began administering federal grants in 1985, following the passage of the Justice Assistance Act and the Victims of Crime Act by Congress.\n\nTo request the status of your grant, please [submit an online request here](/forms/grant-status/){data-event-link}.\n\n For funding opportunities prior to 2019, please visit ICJIA's legacy GATA site: https://legacy-grants.icjia.cloud/grants\n",
+     "published_at": "2021-09-06T14:31:26.862Z",
+     "attachments": [],
+     "attachmentLabel": null,
+     "tags": [
+      {
+       "title": "Funding",
+       "slug": "funding"
+      },
+      {
+       "title": "Amplifund",
+       "slug": "amplifund"
+      }
+     ],
+     "clickthrough": [],
+     "splash": null
+    }
+   ]
+  }
+ }
+}

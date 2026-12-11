@@ -1,0 +1,43 @@
+{
+ "request": "POST https://agency.icjia-api.cloud/graphql",
+ "body": "{\"query\":\"\\n  query page($slug: String!) {\\n    pages(where: { slug: $slug }) {\\n      id\\n      title\\n      hideTitle\\n      created_at\\n      updated_at\\n      slug\\n      summary\\n      category\\n      showTOC\\n      body\\n      published_at\\n      attachments {\\n        updated_at\\n        created_at\\n        size\\n        name\\n        ext\\n        url\\n      }\\n      attachmentLabel\\n      tags {\\n        title\\n        slug\\n      }\\n      clickthrough {\\n        id\\n        title\\n        teaser\\n        icon\\n        url\\n      }\\n      splash {\\n        name\\n        caption\\n        alternativeText\\n        url\\n        formats\\n      }\\n    }\\n  }\\n\",\"variables\":{\"slug\":\"about-the-authority\"}}",
+ "data": {
+  "data": {
+   "pages": [
+    {
+     "id": "12",
+     "title": "About the the Illinois Criminal Justice Information Authority",
+     "hideTitle": null,
+     "created_at": "2021-07-02T17:07:16.649Z",
+     "updated_at": "2024-12-16T19:57:48.414Z",
+     "slug": "about-the-authority",
+     "summary": "Created in 1983, the Illinois Criminal Justice Information Authority (ICJIA) is a state agency dedicated to improving the administration of criminal justice. ICJIA brings together key leaders from the justice system and the public to identify critical issues faced by the criminal justice system in Illinois.",
+     "category": "about",
+     "showTOC": true,
+     "body": "Created in 1983, the Illinois Criminal Justice Information Authority (ICJIA) is a state agency dedicated to improving the administration of criminal justice. ICJIA brings together key leaders from the justice system and the public to identify critical issues faced by the criminal justice system in Illinois and to propose and evaluate policies, programs, and legislation that address those issues. The agency also works to ensure the criminal justice system in Illinois is efficient, effective, and equitable.\n\nICJIA’s specific powers and duties are detailed in the [Illinois Criminal Justice Information Act \\[20 ILCS 3930 *et. seq*.\\]](https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=397&ChapterID=5). \n\nThe statutory responsibilities of ICJIA fall under the categories of grants administration, research and analysis, policy and planning, and information systems and technology. \n\nDownload the [latest annual report here](https://agency.icjia-api.cloud/uploads/SFY_23_Annual_Report_Final_7bd1581d53.pdf).\n\n## Grants administration \n\nIn the area of [grants administration](/grants/){data-event-link}, ICJIA:\n\n- Implements and funds criminal justice and violence prevention programs under the Violence Against Women Act (VAWA), Victims of Crime Act (VOCA), Adult Redeploy Illinois (ARI), Restore, Reinvest, Renew (R3) Program, and other state and federal grant programs. \n\n- Monitors program activity, ensures accountability, and provides technical assistance to grantees. \n\n## Research and analysis \n\nIn the area of [research and analysis](/researchhub/){data-event-link}, ICJIA: \n\n- Publishes research studies that analyze a variety of crime trends and criminal justice issues. \n\n- Acts as a clearinghouse for information and research on crime, crime trends, and the criminal justice system. \n\n- Audits the state central repositories official criminal history record information for data accuracy and completeness. \n\n- Develops and evaluates state and local programs for improving law enforcement and the administration of criminal justice.\n\n- Provides or directs partners to technical\nassistance opportunities.\n\n- Identifies and provides information about\nevidence-based and promising practices for\nimplementation by policymakers and\npractitioners.\n\n## Policy and planning\n\nIn the area of policy and planning, ICJIA:\n\n- Develops and implements comprehensive\nstrategies for a coordinated response by the\nvarious components of the criminal justice\nsystem for crime prevention and control and\ncrime victim assistance using federal funds\nawarded to Illinois.\n\n- Advises the Governor and the General Assembly\non criminal justice policies and legislation.\n\n- Convenes groups of policymakers and practitioners\nto identify and address ongoing concerns\nof criminal justice officials.\n\n- Participates in initiatives that improve the\nimpact and cost effectiveness of the\ncriminal justice system.\n\n## Information systems and technology\n\nIn the area of [information systems and technology](/information-systems/){data-event-link},\nICJIA:\n\n- Designs, develops, and supports systems, including\nInfonet, which enhance the quality of\nvictim service data.\n\n- Serves as the sole administrative appeal body\nfor determining citizen challenges to the\naccuracy of their criminal history records.\n\n- Monitors the operation of existing criminal\njustice information systems to protect the\nconstitutional rights and privacy of citizens.\n\n- Supports the development of an integrated\ncriminal justice information network in\nIllinois.\n\n",
+     "published_at": "2021-08-04T14:03:15.136Z",
+     "attachments": [],
+     "attachmentLabel": null,
+     "tags": [],
+     "clickthrough": [
+      {
+       "id": "18",
+       "title": "ICJIA Board Members",
+       "teaser": "The Illinois Criminal Justice Information Authority is governed by a 25-member board of state and local leaders in the criminal justice community, and experts from the private sector",
+       "icon": "people",
+       "url": "/about/composition-and-membership/"
+      },
+      {
+       "id": "19",
+       "title": "ICJIA Staff",
+       "teaser": "While ICJIA members set priorities for the agency and monitor their progress, the day-to-day work is carried out by ICJIA staff, who come from a variety of backgrounds and disciplines",
+       "icon": "person",
+       "url": "/about/icjia-staff/"
+      }
+     ],
+     "splash": null
+    }
+   ]
+  }
+ }
+}

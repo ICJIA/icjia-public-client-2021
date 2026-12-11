@@ -9,9 +9,9 @@
 # (The 19 lint + 44 type findings present on 2026-06-01 were cleared, so lint + typecheck
 #  are now blocking gates — see CHANGELOG 0.42.28.)
 #
-# Not here (deliberately): the SSR `build` (Netlify deploy-preview covers it, and it hits
-# live Strapi ~140× so it'd be flaky in CI); Playwright E2E + axe/Lighthouse (need a
-# running server / the deploy-preview URL — wire as a deploy-preview-triggered job next).
+# Not here (deliberately): the Astro SSR `build` (Netlify deploy-preview covers it, and it
+# hits live Strapi ~140× so it'd be flaky in CI); Astro Playwright E2E + axe/Lighthouse.
+# The Vue 2 site's browser tests ARE here (vue-e2e): they run on saved CMS answers only.
 
 name: CI
 
@@ -88,3 +88,27 @@ jobs:
       - run: npm ci --legacy-peer-deps
       - name: Unit tests (the same run as Netlify's build)
         run: npm run tests:ci
+
+  vue-e2e:
+    name: Vue 2 browser tests (Playwright, saved CMS answers)
+    # Pinned: ubuntu-latest is 26.04, which Playwright 1.59 cannot install browsers on.
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --legacy-peer-deps
+      - run: npx playwright install --with-deps chromium
+      # Builds the app's code only (no generators, no CMS) and runs the browser
+      # tests against it; every CMS answer comes from tests/e2e/responses/.
+      - run: npm test
+        env:
+          CI: "true"
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-results
+          path: test-results/
+          retention-days: 7

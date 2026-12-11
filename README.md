@@ -15,18 +15,21 @@
 
 ## Testing the Vue 2 app
 
-The live site is the Vue 2 SPA at the **repository root** (`vue-cli-service`), tested with **mocha + chai + @vue/test-utils** (unit) and **Playwright** (regression). Commands run from the repo root with **npm** — not `pnpm`, and not from `astro/`:
+The live site is the Vue 2 SPA at the **repository root** (`vue-cli-service`), tested with **mocha + chai + @vue/test-utils** (unit) and **Playwright** (browser). Commands run from the repo root with **npm** — not `pnpm`, and not from `astro/`:
 
 ```bash
 npm run tests        # mocha unit suite (jsdom) — the main gate
 npm run tests:watch  # same, in watch mode
-npm test             # Playwright regression suite — needs a dev server (npm run serve) on :8080
+npm test             # Playwright browser tests: builds the app, serves it, CMS answers from saved files
+npm run e2e:record   # BY HAND ONLY: refresh the saved CMS answers the browser tests use
 npm run lint         # eslint (vue-cli-service)
 ```
 
 **Unit coverage** (`tests/unit/*.spec.js`, bootstrapped by `tests/unit/setup.js`): the content sanitizer (table/contrast/link a11y fixes), markdown rendering + XSS, the `src/a11y/` DOM-fix functions, all 22 Vue filters, `src/lib/utils.js` helpers, the events time-range builder, hub-image fallback, the auth Vuex module, the lazy Fuse search loader, publication-export helpers, security regressions, and config/data-integrity checks.
 
-**CI:** `.github/workflows/ci.yml` gates every PR/push with a **`vue-unit`** job (repo root, Node 22). It runs `tests/unit/!(config).spec.js` — `config.spec.js` is excluded because it reads `public/api/*.json`, which is git-ignored and generated at build time. Run the full `npm run tests` locally to include those data-integrity checks.
+**Browser tests** (`tests/e2e/`, Playwright): the home page, menus, news, funding (open through the last day, to midnight in Chicago), meetings, the Research Hub, About pages, publications, events, search and the 404 page, in a real browser against a build of the app. They never reach the CMS: every CMS answer comes from `tests/e2e/responses/`, the CMS-built files come from the unit tests' golden copies, other hosts are blocked and the clock is frozen (`tests/e2e/offline.js`). A request with no saved answer fails the test. `npm run e2e:record` refreshes the saved answers, by hand only.
+
+**CI:** `.github/workflows/ci.yml` gates every PR/push with a **`vue-unit`** job (repo root, Node 22; the whole mocha suite, the same run as Netlify's build) and a **`vue-e2e`** job (the browser tests). No test reads the live CMS, so editing the CMS cannot fail either.
 
 ---
 

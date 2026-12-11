@@ -1,0 +1,61 @@
+{
+ "request": "POST https://researchhub.icjia-api.cloud/graphql",
+ "body": "{\"query\":\"{\\n    datasets (sort: \\\"date:desc\\\", limit: 3, where: {status: \\\"published\\\"}) {\\n      id\\n      title\\n      date\\n      slug\\n      description\\n      status\\n      external\\n      categories\\n      tags\\n      project\\n    }\\n  }\"}",
+ "data": {
+  "data": {
+   "datasets": [
+    {
+     "id": "631e2ae6d175a307e74418a0",
+     "title": "Death in Custody Reports",
+     "date": "2025-12-31T00:00:00.000Z",
+     "slug": "death-in-custody-reports",
+     "description": "Illinois Death in Custody Data\n\nThe Illinois Reporting of Deaths in Custody Act requires the Illinois Criminal Justice Information Authority to publish death in custody data. This data table was created to comply with this requirement. With few exceptions, the data was provided to ICJIA by partnering State of Illinois government agencies. Specifically, ICJIA receives death in custody information from the following Illinois government agencies, who in turn receive information from local agencies with reportable incidents: (1) Illinois State Police (incidents involving local law enforcement agencies), (2) Illinois Department of Corrections (incidents occurring at county jails or state adult prisons), (3) Illinois Department of Juvenile Justice (incidents occurring at state-operated Youth Centers). In some instances, these agencies were already collecting death in custody information independent from state and federal reporting requirements. For example, prior to enactment of the Illinois Reporting of Deaths in Custody Act, the Illinois State Police was collecting similar information on \"arrest-related deaths\" pursuant to the Illinois Uniform Crime Reporting Act (50 ILCS 709/5-12(1)). In other instances, agencies provided ICJIA with information that was collected by them specifically for state or agency-level death in custody reporting. Overall, because the data comes from multiple sources, each with distinct reporting capabilities, users should review data definitions. The definitions identify instances when ICJIA analysts made measurement decisions in order to combine slightly different data on the same topic. \n\nEach record in the data table pertains to a single decedent. The Illinois Reporting of Deaths in Custody Act and federal Death in Custody Reporting Act both list specific data elements that must be reported. The available dataset currently includes data from 2019 through present and is updated quarterly. The data includes elements that, as of September 2022, were relatively consistent and available across sources. \n",
+     "status": "published",
+     "external": false,
+     "categories": [
+      "corrections",
+      "law enforcement"
+     ],
+     "tags": [
+      "DICRA - Death in Custody Reporting Act"
+     ],
+     "project": false
+    },
+    {
+     "id": "68238a639839560863be1c35",
+     "title": "Illinois Juvenile Justice Data Dashboard",
+     "date": "2022-12-31T00:00:00.000Z",
+     "slug": "illinois-juvenile-justice-data-dashboard-dataset",
+     "description": "This dataset contains Illinois juvenile justice data from the years 2017 to 2022. This dataset will continue to be updated with additional data upon availability of all data sources. The dataset includes five different juvenile justice system points—arrest, detention, informal probation, transfer to adult court, and confinement. The dataset also includes the year of the event, the race/ethnicity of the individual, the county where it occurred, the geographic region of that county, and the rural/urban designation for that county. Arrest information is protected per our data sharing agreement with the Illinois State Police. Specific modifications have been made to arrest data. For more details, click here: https://icjia.illinois.gov/arrestexplorer/docs/#data-privacy-and-precision",
+     "status": "published",
+     "external": false,
+     "categories": [
+      "courts"
+     ],
+     "tags": [
+      "youth",
+      "covid-19",
+      "trends"
+     ],
+     "project": null
+    },
+    {
+     "id": "5da0c0dc3bb01c36d66f6883",
+     "title": "Illinois Uniform Crime Reports (UCR) Index Crime Offense",
+     "date": "2020-12-31T00:00:00.000Z",
+     "slug": "illinois-uniform-crime-reports-ucr-index-crime-offense",
+     "description": "Index offenses include Violent Index offenses (murder, criminal sexual assault, robbery, aggravated battery/assault) and Property Index offenses (burglary, theft, motor vehicle theft, arson). ICJIA uses the latest data published in Crime in Illinois by the Illinois State Police and the latest population estimates are sourced from Center for Disease Control / U.S. Census Bureau Bridged Race Population Estimates ( https://wonder.cdc.gov/bridged-race-population.html )",
+     "status": "published",
+     "external": false,
+     "categories": [
+      "crimes"
+     ],
+     "tags": [
+      "index crime"
+     ],
+     "project": null
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "request": "POST https://agency.icjia-api.cloud/graphql",
+ "body": "{\"query\":\"\\n  query allUnits {\\n    units {\\n      id\\n      title\\n      shortName\\n      url\\n      summary\\n      created_at\\n      updated_at\\n      body\\n    }\\n  }\\n\",\"variables\":{}}",
+ "data": {
+  "data": {
+   "units": [
+    {
+     "id": "3",
+     "title": "Federal and State Grants Unit",
+     "shortName": "FSGU",
+     "url": "/grants/",
+     "summary": "The Federal & State Grants Unit oversees federal and state assistance programs administered by ICJIA, including the Edward Byrne Memorial Justice Assistance Grant Program, Victims of Crime Act, and Violence Against Women Act. The unit is responsible for developing program strategies, recommending programs to be funded, and monitoring grant awards.",
+     "created_at": "2021-05-04T13:36:07.332Z",
+     "updated_at": "2021-08-09T20:09:13.313Z",
+     "body": "\nThe Federal & State Grants Unit (FSGU) administers grant programs overseen by ICJIA. Authorized to receive and disburse grant money, ICJIA also is responsible for assuring compliance with federal and state regulations. ICJIA began administering federal grants in 1985, following the passage of the Justice Assistance Act and the Victims of Crime Act by Congress. \n\nIn FY20, 25 staff members processed 303 individual grants under 11 federal and 13 state programs, with $106.7 million in disbursements for the fiscal year. FSGU staff perform a variety of functions in developing, implementing, and monitoring state and local programs. These tasks include planning, program development, technical assistance, coordination, and administration."
+    },
+    {
+     "id": "4",
+     "title": "Office of Administrative Services",
+     "shortName": "OAS",
+     "url": null,
+     "summary": "The Office of Administrative Services is responsible for office security and the day-to-day general operations of the agency, including procurements.",
+     "created_at": "2021-05-04T13:36:07.755Z",
+     "updated_at": "2021-08-30T13:25:05.867Z",
+     "body": "The Office of Administrative Services is responsible for office security and the day-to-day general operations of the agency, including procurements."
+    },
+    {
+     "id": "6",
+     "title": "Office of the Deputy Director",
+     "shortName": "ODD",
+     "url": null,
+     "summary": "No summary provided.",
+     "created_at": "2021-05-04T13:36:07.775Z",
+     "updated_at": "2022-02-24T13:50:04.321Z",
+     "body": null
+    },
+    {
+     "id": "7",
+     "title": "Office of Fiscal Management",
+     "shortName": "OFM",
+     "url": null,
+     "summary": "The Office of Fiscal Management formulates ICJIA’s annual budget, administers its financial transactions, manages audits, and prepares mandated financial reports for the Office of the Comptroller, the U.S.Department of Justice, and other funding agencies. ",
+     "created_at": "2021-05-04T13:36:07.785Z",
+     "updated_at": "2021-08-30T13:26:31.925Z",
+     "body": "The Office of Fiscal Management formulates ICJIA’s annual budget, administers its financial transactions, manages audits, and prepares mandated financial reports for the Office of the Comptroller, the U.S.Department of Justice, and other funding agencies. "
+    },
+    {
+     "id": "8",
+     "title": "Office of General Counsel",
+     "shortName": "OGC",
+     "url": null,
+     "summary": "The general counsel provides legal services to ICJIA, particularly in areas such as access to criminal justice information, privacy and security concerns, the Illinois Freedom of Information Act, and interagency funding agreements. ",
+     "created_at": "2021-05-04T13:36:07.793Z",
+     "updated_at": "2021-08-30T13:26:08.401Z",
+     "body": "The general counsel provides legal services to ICJIA, particularly in areas such as access to criminal justice information, privacy and security concerns, the Illinois Freedom of Information Act, and interagency funding agreements. \n\nThe office directs ICJIA’s legislative program and the general counsel serves as secretary to ICJIA and the Institutional ReviewBoard. The general counsel also acts as chief of staff and oversees the Office of Human Resources andOffice of Public Information."
+    },
+    {
+     "id": "9",
+     "title": "Office of Human Resources",
+     "shortName": "HR",
+     "url": null,
+     "summary": "The Office of Human Resources develops and oversees compliance with mandated programs and implements personnel policies. It also coordinates a variety of employee training initiatives, and administers employee benefit programs, compliance with the Americans with Disabilities Act, and the agency’s annual Affirmative Action Plan. ",
+     "created_at": "2021-05-04T13:36:07.800Z",
+     "updated_at": "2021-08-30T13:25:17.520Z",
+     "body": "The Office of Human Resources develops and oversees compliance with mandated programs and implements personnel policies. It also coordinates a variety of employee training initiatives, and administers employee benefit programs, compliance with the Americans with Disabilities Act, and the agency’s annual Affirmative Action Plan. "
+    },
+    {
+     "id": "10",
+     "title": "Office of Public Information",
+     "shortName": "OPI",
+     "url": null,
+     "summary": "The Office of Public Information manages media relations and external communications for ICJIA. It oversees the editing, design, and production of research reports, brochures, guidebooks, the annual report, and other documents published by ICJIA. ",
+     "created_at": "2021-05-04T13:36:07.809Z",
+     "updated_at": "2021-08-09T20:09:23.341Z",
+     "body": "The Office of Public Information manages media relations and external communications for ICJIA. It oversees the editing, design, and production of research reports, brochures, guidebooks, the annual report, and other documents published by ICJIA. "
+    },
+    {
+     "id": "11",
+     "title": "Office of the Executive Director",
+     "shortName": "OED",
+     "url": null,
+     "summary": "The agency’s executive director, who is appointed by the governor with the advice and consent of theIllinois Senate, is responsible for the direction and administration of ICJIA staff. The executive director determines staff priorities and administers resources and programs needed to meet agency goals. The executive director also serves as liaison to the governor,General Assembly, ICJIA members, and state and national criminal justice officials and organizations.",
+     "created_at": "2021-05-04T13:36:07.816Z",
+     "updated_at": "2021-08-09T20:09:02.553Z",
+     "body": "The agency’s executive director, who is appointed by the governor with the advice and consent of theIllinois Senate, is responsible for the direction and administration of ICJIA staff. The executive director determines staff priorities and administers resources and programs needed to meet agency goals. The executive director also serves as liaison to the governor,General Assembly, ICJIA members, and state and national criminal justice officials and organizations."
+    },
+    {
+     "id": "12",
+     "title": "Research & Analysis Unit",
+     "shortName": "R&A",
+     "url": "/researchhub/",
+     "summary": "The Research & Analysis Unit serves as Illinois’ Statistical Analysis Center (SAC). State SACs provide objective analysis of criminal justice data for informing statewide policy and practice. The Illinois SAC is affiliated with and supported by the Justice Research and Statistics Association, a national nonprofit organization that promotes collaboration and exchange of information among state SACs, and acts as a liaison between state agencies and the U.S. Department of Justice.\n\n",
+     "created_at": "2021-05-04T13:36:07.826Z",
+     "updated_at": "2021-08-29T19:52:18.294Z",
+     "body": "The Research and Analysis Unit collects, analyzes, and disseminates information on the extent and nature of crime and crime trends and the causes and prevention of crime. The unit also conducts evaluations of criminal justice programs. The Research & Analysis Unit has taken a leadership role in convening policymakers and practitioners to coordinate and improve system response to crime and to promote the use of evidence-based and promising practices at the state and local level.\n\nThe unit staffs statutorily created criminal justice initiatives. It also develops statistical methodologies and provides statistical advice and interpretation to support criminal justice decision-making and information needs."
+    },
+    {
+     "id": "13",
+     "title": "Innovation and Digital Services",
+     "shortName": "IDS",
+     "url": "/innovation-and-digital-services/",
+     "summary": "The Innovation and Digital Services Unit (IDS) develops and manages ICJIA’s computerized information systems and databases, including the Computerized Lab Reporting Information System and InfoNet. The unit is responsible for website and software development systems operations, as well as technical support. IDS also provides technical support for in-house systems and computer users.",
+     "created_at": "2022-12-03T16:25:57.579Z",
+     "updated_at": "2022-12-03T16:25:59.464Z",
+     "body": "The Innovation and Digital Services Unit (IDS) develops and manages ICJIA’s computerized information systems and databases, including the Computerized Lab Reporting Information System and InfoNet. The unit is responsible for website and software development systems operations, as well as technical support. IDS also provides technical support for in-house systems and computer users."
+    }
+   ]
+  }
+ }
+}

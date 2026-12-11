@@ -1,0 +1,90 @@
+{
+ "request": "POST https://agency.icjia-api.cloud/graphql",
+ "body": "{\"query\":\"\\n  query Events($eventsWhere: JSON, $meetingsWhere: JSON, $jobsWhere: JSON, $grantsWhere: JSON) {\\n    events(sort: \\\"start:asc\\\", where: $eventsWhere) {\\n      id\\n      created_at\\n      updated_at\\n      published_at\\n      name\\n      start\\n      end\\n      timed\\n      summary\\n      category\\n      slug\\n      details\\n      meetings {\\n        title\\n        slug\\n      }\\n      posts {\\n        title\\n        slug\\n      }\\n      tags {\\n        title\\n        slug\\n      }\\n    }\\n    meetings(sort: \\\"start:asc\\\", where: $meetingsWhere) {\\n      id\\n      name: title\\n      summary\\n      slug\\n      isCancelled\\n      start\\n      end\\n      category\\n      created_at\\n      updated_at\\n      published_at\\n      tags {\\n        title\\n        slug\\n      }\\n    }\\n    jobs(sort: \\\"start:asc\\\", where: $jobsWhere) {\\n      id\\n      title\\n      summary\\n      slug\\n      start\\n      end\\n      category\\n      created_at\\n      updated_at\\n      published_at\\n      tags {\\n        title\\n        slug\\n      }\\n    }\\n\\n    grants(sort: \\\"start:asc\\\", where: $grantsWhere) {\\n      id\\n      name: title\\n      slug\\n      summary\\n      start\\n      category\\n      end\\n      created_at\\n      updated_at\\n      published_at\\n      tags(sort: \\\"title:asc\\\") {\\n        title\\n        slug\\n      }\\n    }\\n  }\\n\",\"variables\":{\"eventsWhere\":{\"end_gte\":\"2026-12-10\"},\"meetingsWhere\":{\"addToEventCalendar\":true,\"end_gte\":\"2026-12-10\"},\"jobsWhere\":{\"end_gte\":\"2026-12-10\"},\"grantsWhere\":{\"end_gte\":\"2026-12-10\"}}}",
+ "data": {
+  "data": {
+   "events": [],
+   "meetings": [
+    {
+     "id": "331",
+     "name": "Budget Committee Meeting December 10, 2026",
+     "summary": "Illinois Criminal Justice Information Authority Budget Committee Meeting\n\nThursday, December 10, 2026\n10:00 a.m. to 12:00 p.m.\n\nTwo Locations:\n\n1.  Michael A. Bilandic Building\n160 N. LaSalle Street, Room N-505\nChicago, Illinois 60601 \n\n2.  ICJIA Offices\n524 South 2nd Street, Suite 220\nSpringfield, Illinois 62706",
+     "slug": "budget-committee-meeting-december-10-2026",
+     "isCancelled": false,
+     "start": "2026-12-10T16:00:00.000Z",
+     "end": "2026-12-10T18:00:00.000Z",
+     "category": "budget",
+     "created_at": "2026-12-04T21:46:07.173Z",
+     "updated_at": "2026-12-10T22:55:23.340Z",
+     "published_at": "2026-12-04T21:46:13.565Z",
+     "tags": [
+      {
+       "title": "Funding",
+       "slug": "funding"
+      },
+      {
+       "title": "Community",
+       "slug": "community"
+      },
+      {
+       "title": "Meeting",
+       "slug": "meeting"
+      },
+      {
+       "title": "Violence Prevention",
+       "slug": "violence-prevention"
+      }
+     ]
+    },
+    {
+     "id": "333",
+     "name": "Missing and Murdered Chicago Women and Girls Task Force: Dec 14, 2026",
+     "summary": "Illinois Criminal Justice Information Authority\nMissing and Murdered Chicago Women and Girls Task Force\nPublic notice is hereby given that the Missing and Murdered Chicago Women and Girls Task Force will conduct a public meeting on December 14th, 2026, at 12 PM to 1:30 PM on Webex. All interested parties are invited to attend and will be given the opportunity for public comment.\nDate: December 14th, 2026\nTime: 12 PM to 1:30 PM\nLocation: WebEx Meeting Link ",
+     "slug": "missing-and-murdered-chicago-women-and-girls-task-force-dec-14-2026",
+     "isCancelled": false,
+     "start": "2026-12-14T18:00:00.000Z",
+     "end": "2026-12-14T19:30:00.000Z",
+     "category": "special",
+     "created_at": "2026-12-07T20:49:58.028Z",
+     "updated_at": "2026-12-07T20:51:03.809Z",
+     "published_at": "2026-12-07T20:49:59.672Z",
+     "tags": []
+    }
+   ],
+   "jobs": [],
+   "grants": [
+    {
+     "id": "369",
+     "name": "COMMUNITY PARTNERSHIP FOR DEFLECTION AND SUBSTANCE USE DISORDER TREATMENT PROGRAM NOFO # 1705-1102",
+     "slug": "cp-deflection-and-substance-use-disorder-treatment-program-nofo-1705-1102",
+     "summary": "The Illinois Criminal Justice Information Authority (ICJIA) is seeking proposals for its Community Partnership for Deflection and Substance Use Disorder Treatment program. Awards will be funded with State Fiscal Year 2027(SFY28) funds. A total of $1,000,000.00 is available through this solicitation to support projects for up to a 12-month period.",
+     "start": "2026-11-02",
+     "category": "nofo",
+     "end": "2026-12-15",
+     "created_at": "2026-11-02T22:18:58.805Z",
+     "updated_at": "2026-11-20T15:54:55.051Z",
+     "published_at": "2026-11-02T22:20:42.491Z",
+     "tags": [
+      {
+       "title": "Funding",
+       "slug": "funding"
+      }
+     ]
+    },
+    {
+     "id": "370",
+     "name": "Victims of Crime Act Consolidated Victim Services Programs: LEGAL ASSISTANCE, CASA, AND TRAUMA RECOVERY CENTERS INSTRUCTIONS: Dec 7. 2026",
+     "slug": "victims-of-crime-act-consolidated-victim-services-programs-legal-assistance-casa-and-trauma-recovery-centers-instructions-dec-7-2026",
+     "summary": "Victims of Crime Act Consolidated Victim Services Programs:\nLEGAL ASSISTANCE, CASA, AND TRAUMA RECOVERY CENTERS INSTRUCTIONS\nNOFO Number: 1745-1226\n",
+     "start": "2026-12-07",
+     "category": "nofo",
+     "end": "2027-01-06",
+     "created_at": "2026-12-07T19:40:18.992Z",
+     "updated_at": "2026-12-08T17:14:46.507Z",
+     "published_at": "2026-12-07T19:40:30.179Z",
+     "tags": []
+    }
+   ]
+  }
+ }
+}

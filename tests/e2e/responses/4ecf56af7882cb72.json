@@ -1,0 +1,2901 @@
+{
+ "request": "POST https://agency.icjia-api.cloud/graphql",
+ "body": "{\"query\":\"\\n  query allBiographies {\\n    biographies(sort: \\\"sortField:asc\\\") {\\n      fullName\\n      firstName\\n      lastName\\n      title\\n      body: bio\\n      unit {\\n        title\\n        shortName\\n        slug\\n        url\\n      }\\n      slug\\n      updated_at\\n      published_at\\n\\n      affiliation\\n      sortField\\n      sortModifier\\n      headshot {\\n        url\\n        formats\\n      }\\n    }\\n  }\\n\",\"variables\":{}}",
+ "data": {
+  "data": {
+   "biographies": [
+    {
+     "fullName": "Sharyn Adams",
+     "firstName": "Sharyn",
+     "lastName": "Adams",
+     "title": "Research Analyst",
+     "body": "Sharyn Adams is with ICJIA as a research analyst in the Center for Justice Research and Evaluation.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "sharyn-adams",
+     "updated_at": "2021-05-04T14:40:30.136Z",
+     "published_at": "2021-05-04T14:40:30.063Z",
+     "affiliation": "staff",
+     "sortField": "Adams",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Delrice Adams",
+     "firstName": "Delrice",
+     "lastName": "Adams",
+     "title": "Executive Director",
+     "body": "Delrice Adams is a justice warrior with over 25 years of directing social service and public health reform efforts. On January 4, 2021, Illinois Governor J.B. Pritzker appointed Delrice to lead the Illinois Criminal Justice Information Authority (ICJIA). ICJIA spearheads and informs on public safety policies, research, and best practices. In this role, Executive Director Adams leverages her expertise in criminal justice, violence prevention, and racial equity to support the agency’s work. Her expertise informs and enhances public safety priorities, equity grant administration, and evidence-based solutions to violence prevention.  \n\nExecutive Director Adams institutes a transparent and straightforward approach to the work. Equity, fairness, and opportunity are the priorities of every grant program and policy administered by ICJIA.\n\nA visionary leader trained in trauma-informed approaches, Executive Director Adams co-chairs a first-of-its-kind cross-governmental violence prevention advisory group with county and city officials. She also chairs or administers various state boards and commissions, such as the Ad Hoc Victim Service and Prevention committee, Domestic Violence Pretrial Working Group, and Violent Crime Reduction Taskforce. Nationally, she is the Chair of the National Criminal Justice Association’s Board of Directors Equity in Criminal Justice Funding and Budget Committee.    \n\nPreviously, Executive Director Adams held progressive leadership roles at the Cook County Justice Advisory Council and the City of Chicago's Department of Public Health Office of Violence Prevention and Behavioral Health. She was responsible for the restorative justice and violence prevention initiatives in these roles. A trained peace circle keeper, Executive Director Adams’ successes are grounded in her love for and strong ties with the community.  \n\nIn  July 2022, Executive Director Adams was selected into the highly competitive National Criminal Justice Association Leadership Academy for Executives where she represented the great state of Illinois. She received a bachelor's degree in psychology from the University of California at Berkeley and holds a master's degree in social service administration from the University of Chicago. \n\n\n",
+     "unit": {
+      "title": "Office of the Executive Director",
+      "shortName": "OED",
+      "slug": "office-of-the-executive-director",
+      "url": null
+     },
+     "slug": "delrice-adams",
+     "updated_at": "2025-05-19T21:41:55.425Z",
+     "published_at": "2021-05-04T14:40:32.826Z",
+     "affiliation": "staff",
+     "sortField": "Adams",
+     "sortModifier": 1,
+     "headshot": {
+      "url": "/uploads/D_Irector_Adams_Close_Up_7db52f6491.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_DIrector Adams Close Up.jpg",
+        "hash": "thumbnail_D_Irector_Adams_Close_Up_7db52f6491",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 125,
+        "height": 156,
+        "size": 4.9,
+        "path": null,
+        "url": "/uploads/thumbnail_D_Irector_Adams_Close_Up_7db52f6491.jpg"
+       },
+       "large": {
+        "name": "large_DIrector Adams Close Up.jpg",
+        "hash": "large_D_Irector_Adams_Close_Up_7db52f6491",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 800,
+        "height": 1000,
+        "size": 113.39,
+        "path": null,
+        "url": "/uploads/large_D_Irector_Adams_Close_Up_7db52f6491.jpg"
+       },
+       "medium": {
+        "name": "medium_DIrector Adams Close Up.jpg",
+        "hash": "medium_D_Irector_Adams_Close_Up_7db52f6491",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 600,
+        "height": 750,
+        "size": 63.06,
+        "path": null,
+        "url": "/uploads/medium_D_Irector_Adams_Close_Up_7db52f6491.jpg"
+       },
+       "small": {
+        "name": "small_DIrector Adams Close Up.jpg",
+        "hash": "small_D_Irector_Adams_Close_Up_7db52f6491",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 400,
+        "height": 500,
+        "size": 30.47,
+        "path": null,
+        "url": "/uploads/small_D_Irector_Adams_Close_Up_7db52f6491.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Candice Adams",
+     "firstName": "Candice",
+     "lastName": "Adams",
+     "title": "ICJIA Board",
+     "body": "Candice Adams currently serves as 18th Judicial Circuit Court Clerk of DuPage County, a position she has held since her election in 2020. Prior to being elected, she was a practicing attorney for over 10 years, specializing in personal injury and workers’ compensation cases with Ankin Law and Grotefeld Hoffman. Adams received a bachelor's degree from Miami University and a juris doctor from John Marshall Law School.",
+     "unit": null,
+     "slug": "candice-adams",
+     "updated_at": "2022-11-03T14:16:53.168Z",
+     "published_at": "2022-11-02T20:23:36.114Z",
+     "affiliation": "board",
+     "sortField": "Adams",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Candice_Adams_996f4af2a6.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Candice Adams.jpg",
+        "hash": "thumbnail_Candice_Adams_996f4af2a6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 122,
+        "height": 156,
+        "size": 4.87,
+        "path": null,
+        "url": "/uploads/thumbnail_Candice_Adams_996f4af2a6.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Susan Alrifai",
+     "firstName": "Susan",
+     "lastName": "Alrifai",
+     "title": "Research Fellow with the Center for Justice Research and Evaluation",
+     "body": "Susan Alrifai is a Research Fellow with the Center for Justice Research and Evaluation, where she is conducting a program evaluation on police-led deflection initiatives. She has research experience in public policy analysis and program evaluation, focusing on developing solutions to improve systems that impact community safety, social equity, and public well-being. She received her BS in Behavioral and Cognitive Neuroscience and Psychology from Loyola University Chicago and her master's degree in Public Policy and Administration from Northwestern University.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "susan-alrifai",
+     "updated_at": "2025-03-10T14:48:14.921Z",
+     "published_at": "2025-03-10T13:23:16.281Z",
+     "affiliation": "staff",
+     "sortField": "Alrifai",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Susan_d5ae61d4c6.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Susan.jpg",
+        "hash": "thumbnail_Susan_d5ae61d4c6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 156,
+        "height": 156,
+        "size": 3.21,
+        "path": null,
+        "url": "/uploads/thumbnail_Susan_d5ae61d4c6.jpg"
+       },
+       "small": {
+        "name": "small_Susan.jpg",
+        "hash": "small_Susan_d5ae61d4c6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 500,
+        "size": 21.07,
+        "path": null,
+        "url": "/uploads/small_Susan_d5ae61d4c6.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Kimberly Atkins",
+     "firstName": "Kimberly",
+     "lastName": "Atkins",
+     "title": "Federal & State Grants Unit | Strategic Project Administrator",
+     "body": "Kimberly Atkins is a strategic project administrator in the Federal & State Grants Unit. Kimberly has 10 years of project management experience working on federally mandated projects. Projects have included developing critical infrastructure and overseeing systems planning and implementation to meet federal compliance measures. Kimberly earned a bachelor’s degree in biology and applied psychology from Loyola University of Chicago and a master’s degree in human relations and organizational management. Kimberly is pursuing a juris doctorate with career plans to focus on legal compliance, enterprise risk management, and privacy law.",
+     "unit": null,
+     "slug": "kimberly-atkins",
+     "updated_at": "2022-11-17T18:12:44.084Z",
+     "published_at": "2022-11-17T18:12:43.929Z",
+     "affiliation": "staff",
+     "sortField": "Atkins",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Caroline Bailey",
+     "firstName": "Caroline",
+     "lastName": "Bailey",
+     "title": "InfoNet Research Scientist",
+     "body": "Caroline Bailey is a Research Scientist in the Center for Victim Studies and will conduct InfoNet-related research and provide technical assistance. Caroline received their PhD in Community and Prevention Research from the University of Illinois Chicago and their master’s in social work from Boston College. Caroline brings ten years of experience working in and with system responses to survivors of gender-based violence, including roles as a researcher and evaluator, counselor, educator, and community organizer. Their work centers on community-based research and evaluation that improves how systems respond to people impacted by violence.",
+     "unit": null,
+     "slug": "caroline-bailey",
+     "updated_at": "2026-03-17T13:37:24.807Z",
+     "published_at": "2026-03-17T13:37:24.765Z",
+     "affiliation": "staff",
+     "sortField": "Bailey",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Jaimelee Behrendt-Mihalski",
+     "firstName": "Jaimelee",
+     "lastName": "Behrendt-Mihalski",
+     "title": "Research Scientist",
+     "body": "Jaimelee Behrendt-Mihalski is a Research Scientist in the Center for Violence Prevention & Intervention Research. In this role, she conducts research and supports the R3 program. In particular, Jaimelee enjoys working with direct service organizations to build capacity and strengthen data collection efforts. \n\nJaimelee has a PhD in Community Psychology from the University of North Carolina at Charlotte and completed her BA in Psychology at DePaul University. Before joining ICJIA, Jaimelee completed a post-doctoral fellowship at National Louis University managing a National Science Foundation-funded grant exploring public perceptions of barriers to equity within Illinois public safety legislation. Prior to that, she worked as a policy advocate for a children’s rights organization in North Carolina.\n",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "jaimelee-behrendt-mihalski",
+     "updated_at": "2024-01-22T17:50:57.458Z",
+     "published_at": "2024-01-22T17:50:16.027Z",
+     "affiliation": "staff",
+     "sortField": "Behrendt-Mihalski",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Jessica Blake",
+     "firstName": "Jessica",
+     "lastName": "Blake",
+     "title": "Criminal Justice Specialist ",
+     "body": "Jessica Blake is a criminal justice specialist working on the American Rescue Plan Act program. Prior to joining ICJIA, Jessica worked with women who were incarcerated and children at a drug and alcohol rehabilitation facility. She was later employed at a group home for teen moms in Illinois Department of Children and Family Services custody. She later served as a social services career trainee for the State of Illinois and was later promoted to human services caseworker. Jessica graduated from Aurora University with a bachelor’s degree in criminal justice and minor in psychology. She later studied forensic psychology and received a master’s degree from The Chicago School of Professional Psychology.",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "jessica-blake",
+     "updated_at": "2023-05-15T18:52:56.490Z",
+     "published_at": "2023-05-15T18:52:56.444Z",
+     "affiliation": "staff",
+     "sortField": "Blake",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Nichole Broadhacker",
+     "firstName": "Nichole",
+     "lastName": "Broadhacker",
+     "title": "Criminal Justice Specialist",
+     "body": "Nichole Broadhacker is a criminal justice specialist. Prior to joining ICJIA, she worked as a probation officer in Macon County. She also worked as a grant program manager with the Tennessee Department of Transportation and as the grants administrator for the Regional Transportation Authority of Middle Tennessee. \n\nIn addition to her work with ICJIA, Nichole is an emergency medical technician with the Mt. Zion Fire Department and a teacher with Richland Community College’s Emergency Medical Services Program. Nichole holds a master’s degree in public administration with a certificate in emergency preparedness and homeland security from University of Illinois at Springfield and a bachelor’s degree in psychology and minor in biology and sociology from Millikin University. ",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "nichole-broadhacker",
+     "updated_at": "2023-05-15T19:01:46.103Z",
+     "published_at": "2023-05-15T19:01:46.069Z",
+     "affiliation": "staff",
+     "sortField": "Broadhacker",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Eileen O’Neill Burke",
+     "firstName": "Eileen ",
+     "lastName": "Burke",
+     "title": "ICJIA Board",
+     "body": "Eileen O’Neill Burke was elected Cook County State’s Attorney in 2024. Eileen’s deep and diverse experience working on the front lines of the justice system began when she served as a Cook County Assistant State’s Attorney in 1991. After a decade as a prosecutor, Eileen worked as a criminal defense attorney, which gave her a balanced view of the justice system.\nIn 2008, Eileen was elected to the Circuit Court of Cook County, where she served for eight years, presiding over both criminal and civil litigation. In 2016, Justice Burke was elected to the First District Appellate Court in Cook County. During her time there, she authored over 800 written decisions in both civil and criminal cases and reviewed over 1,800 trial court decisions.\nJustice Burke has a special passion for training the newest judges and taught Civil Procedure to every new judge in Illinois for 12 years, beginning in 2012, as part of the Judicial Education Faculty. Justice Burke also served as the President of the Illinois Judges Association until June of 2023 and led that organization’s classroom education efforts.\nA fourth generation Chicagoan, Eileen was born and raised on the Northwest side and graduated from the University of Illinois in Champaign-Urbana and Chicago-Kent College of Law.",
+     "unit": null,
+     "slug": "eileen-o-neill-burke",
+     "updated_at": "2025-02-27T15:17:24.791Z",
+     "published_at": "2025-02-27T14:38:40.400Z",
+     "affiliation": "board",
+     "sortField": "Burke",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Eileen_Burke_5c04a97f21.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Eileen Burke.jpg",
+        "hash": "thumbnail_Eileen_Burke_5c04a97f21",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 147,
+        "height": 156,
+        "size": 4.97,
+        "path": null,
+        "url": "/uploads/thumbnail_Eileen_Burke_5c04a97f21.jpg"
+       },
+       "large": {
+        "name": "large_Eileen Burke.jpg",
+        "hash": "large_Eileen_Burke_5c04a97f21",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 939,
+        "height": 1000,
+        "size": 116.11,
+        "path": null,
+        "url": "/uploads/large_Eileen_Burke_5c04a97f21.jpg"
+       },
+       "medium": {
+        "name": "medium_Eileen Burke.jpg",
+        "hash": "medium_Eileen_Burke_5c04a97f21",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 705,
+        "height": 750,
+        "size": 64.5,
+        "path": null,
+        "url": "/uploads/medium_Eileen_Burke_5c04a97f21.jpg"
+       },
+       "small": {
+        "name": "small_Eileen Burke.jpg",
+        "hash": "small_Eileen_Burke_5c04a97f21",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 470,
+        "height": 500,
+        "size": 31.12,
+        "path": null,
+        "url": "/uploads/small_Eileen_Burke_5c04a97f21.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Keith Calloway",
+     "firstName": "Keith",
+     "lastName": "Calloway",
+     "title": "ICJIA Board",
+     "body": "Keith Calloway is director of the Illinois Law Enforcement Training and Standards Board. In this role, Mr. Calloway serves as a liaison to training academies, entities, and the Board and travels to agencies and academies across Illinois to monitor compliance with Board policies and procedures in conjunction with state and federal laws. Mr. Calloway is a 32-year veteran of Chicago Police Department (CPD), where he served in numerous roles and retired as the chief of CPD’s Bureau of Internal Affairs. Mr. Calloway completed his undergraduate studies at Northern Illinois and Chicago State Universities. He also earned a master of public administration degree from the Illinois Institute of Technology and is a graduate of the Northwestern University’s School of Police Staff and Command and the Police Executive Research Forum Senior Management Institute for Police.  ",
+     "unit": null,
+     "slug": "keith-calloway",
+     "updated_at": "2024-04-25T15:42:25.209Z",
+     "published_at": "2022-02-09T21:42:06.328Z",
+     "affiliation": "board",
+     "sortField": "Calloway",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Calloway_Pic_Nov2020_96f5af0c42.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Calloway Pic Nov2020.jpg",
+        "hash": "thumbnail_Calloway_Pic_Nov2020_96f5af0c42",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 146,
+        "height": 156,
+        "size": 5.25,
+        "path": null,
+        "url": "/uploads/thumbnail_Calloway_Pic_Nov2020_96f5af0c42.jpg"
+       },
+       "large": {
+        "name": "large_Calloway Pic Nov2020.jpg",
+        "hash": "large_Calloway_Pic_Nov2020_96f5af0c42",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 936,
+        "height": 1000,
+        "size": 89.9,
+        "path": null,
+        "url": "/uploads/large_Calloway_Pic_Nov2020_96f5af0c42.jpg"
+       },
+       "medium": {
+        "name": "medium_Calloway Pic Nov2020.jpg",
+        "hash": "medium_Calloway_Pic_Nov2020_96f5af0c42",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 702,
+        "height": 750,
+        "size": 54.95,
+        "path": null,
+        "url": "/uploads/medium_Calloway_Pic_Nov2020_96f5af0c42.jpg"
+       },
+       "small": {
+        "name": "small_Calloway Pic Nov2020.jpg",
+        "hash": "small_Calloway_Pic_Nov2020_96f5af0c42",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 468,
+        "height": 500,
+        "size": 29.21,
+        "path": null,
+        "url": "/uploads/small_Calloway_Pic_Nov2020_96f5af0c42.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Dustin Cantrell",
+     "firstName": "Dustin",
+     "lastName": "Cantrell",
+     "title": null,
+     "body": "Dr. Wm. Dustin Cantrell, Ph.D., serves as the Director of Evaluation and Quality for the WestCare Great Lakes Region. With an extensive background in corrections work, Dr. Cantrell ensures that WestCare’s clients are receiving the highest quality services. He is valued for his work designing, and implementing process and outcome evaluations; conducting staff training, and participating on local and national committees to enhance services. Dr. Cantrell is an experienced evaluator and has worked in conjunction with multiple stakeholders to conduct research and evaluation regarding programming for incarcerated and community-based populations. Dr. Cantrell has presented at a number of professional conferences and published several articles surrounding corrections issues. His most recent article entitled, \"Prison Meditation Movements and Mass Incarceration.\" published in International Journal of Offender Therapy and Comparative Criminology in 2015.  <br>  <br>Dr. Cantrell was awarded a Ph.D. in Education Leadership and Policy Studies from Indiana University in 2012. He also holds a MSEd. in International and Comparative Education from Indiana University and a M.A. and B.S. in Anthropology from Ball State University.",
+     "unit": null,
+     "slug": "dustin-cantrell",
+     "updated_at": "2021-06-30T20:29:42.591Z",
+     "published_at": "2021-05-04T14:40:31.696Z",
+     "affiliation": "external",
+     "sortField": "Cantrell",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "James E. Chadd",
+     "firstName": "James",
+     "lastName": "Chadd",
+     "title": "ICJIA Board",
+     "body": "James E. Chadd was appointed director of the Office of the State Appellate Defender in January 2018. Mr. Chadd has spent his entire legal career with the Office of the State Appellate Defender beginning as an assistant appellate defender in Springfield in 1984. He moved to the Chicago office in 1989, became a supervisor in 2002, an assistant deputy in 2010, and the deputy state appellate defender in 2014. In 2011, Mr. Chadd received the James B. Haddad Award in recognition of a career marked by extraordinary legal work and dedication to representing indigent clients. Mr. Chadd holds a bachelor’s degree in history and English literature from the University of Oregon and a juris doctor degree from the University of Illinois College of Law.",
+     "unit": null,
+     "slug": "james-e-chadd",
+     "updated_at": "2022-02-08T16:36:35.787Z",
+     "published_at": "2021-05-04T14:40:32.735Z",
+     "affiliation": "board",
+     "sortField": "Chadd",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Chadd_James_1_d70a80cc9f.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Chadd_James (1).jpg",
+        "hash": "thumbnail_Chadd_James_1_d70a80cc9f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 117,
+        "height": 156,
+        "size": 3.62,
+        "path": null,
+        "url": "/uploads/thumbnail_Chadd_James_1_d70a80cc9f.jpg"
+       },
+       "large": {
+        "name": "large_Chadd_James (1).jpg",
+        "hash": "large_Chadd_James_1_d70a80cc9f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 1000,
+        "size": 64.29,
+        "path": null,
+        "url": "/uploads/large_Chadd_James_1_d70a80cc9f.jpg"
+       },
+       "medium": {
+        "name": "medium_Chadd_James (1).jpg",
+        "hash": "medium_Chadd_James_1_d70a80cc9f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 563,
+        "height": 750,
+        "size": 38.65,
+        "path": null,
+        "url": "/uploads/medium_Chadd_James_1_d70a80cc9f.jpg"
+       },
+       "small": {
+        "name": "small_Chadd_James (1).jpg",
+        "hash": "small_Chadd_James_1_d70a80cc9f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 375,
+        "height": 500,
+        "size": 20.17,
+        "path": null,
+        "url": "/uploads/small_Chadd_James_1_d70a80cc9f.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Jac Charlier",
+     "firstName": "Jac",
+     "lastName": "Charlier",
+     "title": "Jac Charlier, National Director for Justice Initiatives for the Center for Health and Justice at TASC",
+     "body": "Jac Charlier is the National Director for Justice Initiatives for the Center for Health and Justice (CHJ) at TASC. He specializes in solutions to reduce crime and drug use by successfully bridging the criminal justice and behavioral health systems from police to prosecutors to courts to probation to parole. Jac is a nationally recognized expert in pre-arrest police diversion and is the co-founder of the Police, Treatment and Community (PTAC) Collaborative. The mission of PTAC is to strategically widen community behavioral health and social service options available through law enforcement - including probation and parole - diversion. Jac is a leader in our nation’s battle against opioids. He has developed opioid overdose (OD) prevention and post-OD response strategies. Jac served as Deputy Chief in the Illinois State Parole Division. He earned his master’s degree in public policy from The Ohio State University. Jac is a father of three (mostly) great kids. Jac is an accomplished civic and community leader in his home city of Chicago. He is a military veteran, recipient of the Outstanding Eagle Scout Medal, and played rugby for far too long.",
+     "unit": null,
+     "slug": "jac-charlier",
+     "updated_at": "2021-06-30T20:29:20.237Z",
+     "published_at": "2021-05-04T14:40:32.298Z",
+     "affiliation": "external",
+     "sortField": "Charlier",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Vickii Coffey",
+     "firstName": "Vickii",
+     "lastName": "Coffey",
+     "title": "ICJIA Board",
+     "body": "Vickii Coffey, Ph.D., is an associate professor in the Governors State University Social Work Department. Prior to joining Governors State, Dr. Coffey was assistant director of Student Activities, manager of the University of Illinois at Chicago (UIC) Pavilion, and an instructor and graduate teaching assistant in the UIC Department of Criminology, Law & Justice. Dr. Coffey has worked as executive director of the Chicago Abused Women Coalition, Chicago Metropolitan Battered Women’s Network, and Goodwill Industries of Metropolitan Chicago. She has served on numerous boards and committees at Governors State University and within the Chicago community and is a member of the Academic Consortium on Criminal Justice Health. Dr. Coffey earned a bachelor’s degree at UIC, a master of social work administration at the University of Chicago, and a doctorate in criminology, law and justice at UIC.",
+     "unit": null,
+     "slug": "vickii-coffey",
+     "updated_at": "2023-09-15T14:24:04.937Z",
+     "published_at": "2022-07-12T16:16:28.649Z",
+     "affiliation": "board",
+     "sortField": "Coffey",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/1920_vcoffey_a9adeda8a2.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_1920_vcoffey.jpg",
+        "hash": "thumbnail_1920_vcoffey_a9adeda8a2",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 146,
+        "height": 156,
+        "size": 4.71,
+        "path": null,
+        "url": "/uploads/thumbnail_1920_vcoffey_a9adeda8a2.jpg"
+       },
+       "large": {
+        "name": "large_1920_vcoffey.jpg",
+        "hash": "large_1920_vcoffey_a9adeda8a2",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 934,
+        "height": 1000,
+        "size": 87.58,
+        "path": null,
+        "url": "/uploads/large_1920_vcoffey_a9adeda8a2.jpg"
+       },
+       "medium": {
+        "name": "medium_1920_vcoffey.jpg",
+        "hash": "medium_1920_vcoffey_a9adeda8a2",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 701,
+        "height": 750,
+        "size": 50.24,
+        "path": null,
+        "url": "/uploads/medium_1920_vcoffey_a9adeda8a2.jpg"
+       },
+       "small": {
+        "name": "small_1920_vcoffey.jpg",
+        "hash": "small_1920_vcoffey_a9adeda8a2",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 467,
+        "height": 500,
+        "size": 25.13,
+        "path": null,
+        "url": "/uploads/small_1920_vcoffey_a9adeda8a2.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Malea Conro",
+     "firstName": "Malea",
+     "lastName": "Conro",
+     "title": "Grant Specialist",
+     "body": "",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "malea-conro",
+     "updated_at": "2021-05-04T14:40:30.434Z",
+     "published_at": "2021-05-04T14:40:30.349Z",
+     "affiliation": "staff",
+     "sortField": "Conro",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Karen S. Crawford",
+     "firstName": "Karen",
+     "lastName": "Crawford",
+     "title": "Chief Grantee Auditor",
+     "body": "Karen S. Crawford is a grantee auditor in ICJIA’s Office of Fiscal Management. Karen joined ICJIA in 2018 with over 30 years of experience in various accounting leadership positions across public and private industry. Karen served as acting chief financial officer for ICJIA from October 2019 through March 2021, is a certified public accountant, and holds a Project Management Professional license. \n\nKaren holds a master’s degree in management from National-Louis University of Chicago and a bachelor’s degree in accounting from Xavier University of Louisiana.",
+     "unit": {
+      "title": "Office of Fiscal Management",
+      "shortName": "OFM",
+      "slug": "office-of-fiscal-management",
+      "url": null
+     },
+     "slug": "karen-s-crawford",
+     "updated_at": "2021-10-25T17:25:40.675Z",
+     "published_at": "2021-05-04T14:40:32.861Z",
+     "affiliation": "staff",
+     "sortField": "Crawford",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Tom Dart",
+     "firstName": "Tom",
+     "lastName": "Dart",
+     "title": "ICJIA Board",
+     "body": "Tom Dart was first sworn in as the 52nd Cook County Sheriff in 2006. Mr. Dart began his career in public service as an assistant state’s attorney in Cook County. In 1992, Mr. Dart won a seat in the Illinois House, where he sponsored Mayor Daley’s Safe Neighborhoods Act and authored several state laws designed to crack down on child sex offenders, including a statute that targeted child predators that lure young victims online. Mr. Dart also wrote the Sexually Violent Predators Commitment Act, enabling judges to detain sexual predators in state mental health facilities if they believe the offender is likely to commit new sex crimes. Mr. Dart joined the Cook County Sheriff’s Office in 2003, where he served as chief of staff to former Cook County Sheriff Michael F. Sheahan.",
+     "unit": null,
+     "slug": "tom-dart",
+     "updated_at": "2022-02-08T16:36:53.802Z",
+     "published_at": "2021-05-04T14:40:32.754Z",
+     "affiliation": "board",
+     "sortField": "Dart",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/tom_dart_8dc45e55e5.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_tom dart.jpg",
+        "hash": "thumbnail_tom_dart_8dc45e55e5",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 112,
+        "height": 156,
+        "size": 3.27,
+        "path": null,
+        "url": "/uploads/thumbnail_tom_dart_8dc45e55e5.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Jerry Davis",
+     "firstName": "Jerry",
+     "lastName": "Davis",
+     "title": "ICJIA Board",
+     "body": "Jerry Davis serves as the executive director of GRO Community in Illinois and Ohio, where he oversees the day-to-day operations and implements programmatic and administrative policies. Mr. Davis has been a champion for social justice for more than 10 years, with a passion for incorporating holistic approaches to address the needs of historically marginalized communities in the Chicagoland area. Prior to becoming executive director, Mr. Davis was the Gro Community  director of clinical counseling services and was part of the Becoming a Man Training Academy. Mr. He been recognized with numerous awards, including the Governors State University’s Distinguished Alumni Award and the Illinois Student Laureate Award for Civic Engagement and Excellence. Mr. Davis earned a bachelor's and master of social work degree from Governors State University. ",
+     "unit": null,
+     "slug": "jerry-davis",
+     "updated_at": "2024-05-08T13:44:32.202Z",
+     "published_at": "2024-05-08T13:44:32.127Z",
+     "affiliation": "board",
+     "sortField": "Davis",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Samantha DeLuna",
+     "firstName": "Samantha",
+     "lastName": "DeLuna",
+     "title": "Criminal Justice Specialist",
+     "body": "Samantha DeLuna is a criminal justice specialist with the R3 program. Prior to joining ICJIA, she worked at non-profit organizations as case manager and youth violence prevention coordinator, serving at-risk youth. Samantha earned a bachelor’s degree in psychology with a focus on criminal justice at Roosevelt University. ",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "samantha-de-luna",
+     "updated_at": "2023-05-15T18:57:01.672Z",
+     "published_at": "2023-05-15T18:56:19.807Z",
+     "affiliation": "staff",
+     "sortField": "DeLuna",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Patrick Delfino",
+     "firstName": "Patrick",
+     "lastName": "Delfino",
+     "title": "ICJIA Board",
+     "body": "Patrick Delfino was appointed director of the Office of the State’s Attorneys Appellate Prosecutor in December 2008. Mr. Delfino is a graduate of the University of Notre Dame Law School and is an experienced trial and appellate attorney. Before joining the appellate prosecutor’s office as assistant director, Mr. Delfino served as a drug attorney and court specialist with the Illinois Law Enforcement Commission and as the Cook County State’s Attorney’s Office Director of Planning and Special Projects.\n\nMr. Delfino has taught both at college and law school and is a member of the Sex Offender Management Board and the Department of Children and Family Services Children’s Task Force. Mr. Delfino also serves as executive director of the Illinois State’s Attorneys Association. He is a past president of the Illinois Academy of Criminology and a member of the Chicago Bar Association, Illinois State Bar Association, and the National District Attorneys Association.",
+     "unit": null,
+     "slug": "patrick-delfino",
+     "updated_at": "2024-04-25T15:58:23.447Z",
+     "published_at": "2021-10-12T15:40:11.734Z",
+     "affiliation": "board",
+     "sortField": "Delfino",
+     "sortModifier": 99,
+     "headshot": {
+      "url": "/uploads/delfino_cad22185d4.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_delfino.jpg",
+        "hash": "thumbnail_delfino_cad22185d4",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 120,
+        "height": 156,
+        "size": 4.27,
+        "path": null,
+        "url": "/uploads/thumbnail_delfino_cad22185d4.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Ahmadou Dramé",
+     "firstName": "Ahmadou ",
+     "lastName": "Dramé",
+     "title": "ICJIA Board | Budget Committee Chair",
+     "body": "Ahmadou Dramé is Illinois Justice Project director, a position he took on after serving as program director for two years. Throughout his career, Mr. Dramé has used his advocacy skills to empower communities impacted by mass incarceration, call attention to the injustices of the criminal legal system, and advance initiatives that eliminate permanent punishments and reduce society’s reliance on the criminal legal system as a response to socioeconomic and racial disparities. He was an instrumental member of the award-winning Just Housing Coalition, which eliminates barriers to housing for returning residents in Cook County by securing the passage of the Just Housing Ordinance. He directed a program that provided “Know Your Rights” training to people who are incarcerated in state prisons. Mr. Dramé was co-chair of the Chicago Mayor’s Reentry Working Group, which created the city’s first director of reentry position and secured more than $50 million for housing and services. During the COVID-19 pandemic, he directed a reentry housing pilot program that served 120 households. Mr. Dramé is a 2023 Leadership Greater Chicago Fellow. He earned his bachelor's degree in political science and master of public administration degree at DePaul University.",
+     "unit": null,
+     "slug": "ahmadou-drame",
+     "updated_at": "2024-04-25T15:58:09.382Z",
+     "published_at": "2023-08-11T15:54:34.049Z",
+     "affiliation": "board",
+     "sortField": "Dramé",
+     "sortModifier": 10,
+     "headshot": {
+      "url": "/uploads/Drame_67da2479cc.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Dramé.jpg",
+        "hash": "thumbnail_Drame_67da2479cc",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 156,
+        "height": 156,
+        "size": 4.13,
+        "path": null,
+        "url": "/uploads/thumbnail_Drame_67da2479cc.jpg"
+       },
+       "large": {
+        "name": "large_Dramé.jpg",
+        "hash": "large_Drame_67da2479cc",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 1000,
+        "height": 1000,
+        "size": 114.41,
+        "path": null,
+        "url": "/uploads/large_Drame_67da2479cc.jpg"
+       },
+       "medium": {
+        "name": "medium_Dramé.jpg",
+        "hash": "medium_Drame_67da2479cc",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 750,
+        "size": 61.85,
+        "path": null,
+        "url": "/uploads/medium_Drame_67da2479cc.jpg"
+       },
+       "small": {
+        "name": "small_Dramé.jpg",
+        "hash": "small_Drame_67da2479cc",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 500,
+        "size": 27.33,
+        "path": null,
+        "url": "/uploads/small_Drame_67da2479cc.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Mary Ann Dyar",
+     "firstName": "Mary Ann",
+     "lastName": "Dyar",
+     "title": "Program Director",
+     "body": "",
+     "unit": {
+      "title": "Office of the Executive Director",
+      "shortName": "OED",
+      "slug": "office-of-the-executive-director",
+      "url": null
+     },
+     "slug": "mary-ann-dyar",
+     "updated_at": "2022-09-09T15:31:44.337Z",
+     "published_at": "2021-05-04T14:40:30.986Z",
+     "affiliation": "staff",
+     "sortField": "Dyar",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Eric Echevarria",
+     "firstName": "Eric",
+     "lastName": "Echevarria",
+     "title": "ICJIA Board",
+     "body": "Eric Echevarria is chief of the Peoria Police Department. Mr. Echecarria has over 30 years of military and law enforcement experience. He is involved with the International Association of Chiefs of Police, the Illinois Association of Chiefs of Police, and the Police Executive Research Forum. Mr. Echevarria also served as a corporal for the United States Marine Corps. He is a former commander of the Elgin Police Department and has extensive experience as a resident officer, working in major investigations, juvenile investigations, gang, drug, and technical investigations units, recruitment, and more. Mr. Echevarria received an associate's degree from Benedictine University, a bachelor's degree from Northeastern Illinois University, and a Master's of public administration from Northern Illinois University.",
+     "unit": null,
+     "slug": "eric-echevarria",
+     "updated_at": "2024-04-25T15:51:40.057Z",
+     "published_at": "2024-04-25T15:51:39.995Z",
+     "affiliation": "board",
+     "sortField": "Echevarria",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Document_07775f1a89.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Document.jpg",
+        "hash": "thumbnail_Document_07775f1a89",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 104,
+        "height": 156,
+        "size": 3.04,
+        "path": null,
+        "url": "/uploads/thumbnail_Document_07775f1a89.jpg"
+       },
+       "large": {
+        "name": "large_Document.jpg",
+        "hash": "large_Document_07775f1a89",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 666,
+        "height": 1000,
+        "size": 56.81,
+        "path": null,
+        "url": "/uploads/large_Document_07775f1a89.jpg"
+       },
+       "medium": {
+        "name": "medium_Document.jpg",
+        "hash": "medium_Document_07775f1a89",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 499,
+        "height": 750,
+        "size": 33.72,
+        "path": null,
+        "url": "/uploads/medium_Document_07775f1a89.jpg"
+       },
+       "small": {
+        "name": "small_Document.jpg",
+        "hash": "small_Document_07775f1a89",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 333,
+        "height": 500,
+        "size": 16.27,
+        "path": null,
+        "url": "/uploads/small_Document_07775f1a89.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Dawn English",
+     "firstName": "Dawn",
+     "lastName": "English",
+     "title": "Associate General Counsel",
+     "body": "Dawn English is an associate general counsel with ICJIA. Prior to joining ICJIA, Dawn was an administrative law judge at the Illinois Department of Human Services. She has a dual master of public administration/juris doctor degree from Illinois Institute of Technology, a master’s degree in education from DePaul University, and a bachelor’s degree in political science from Arizona State University. Dawn’s areas of interest include public law, employment law, and family law.",
+     "unit": {
+      "title": "Office of General Counsel",
+      "shortName": "OGC",
+      "slug": "office-of-general-counsel",
+      "url": null
+     },
+     "slug": "dawn-english",
+     "updated_at": "2021-05-04T14:43:17.653Z",
+     "published_at": "2021-05-04T14:40:32.839Z",
+     "affiliation": "staff",
+     "sortField": "English",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Rise Evans",
+     "firstName": "Rise",
+     "lastName": "Evans",
+     "title": "Director",
+     "body": "",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "rise-evans",
+     "updated_at": "2025-01-08T22:49:32.489Z",
+     "published_at": "2021-05-04T14:40:30.356Z",
+     "affiliation": "staff",
+     "sortField": "Evans",
+     "sortModifier": 1,
+     "headshot": null
+    },
+    {
+     "fullName": "Cristin Evans",
+     "firstName": "Cristin",
+     "lastName": "Evans",
+     "title": "Public Information Officer",
+     "body": "",
+     "unit": {
+      "title": "Office of Public Information",
+      "shortName": "OPI",
+      "slug": "office-of-public-information",
+      "url": null
+     },
+     "slug": "cristin-evans",
+     "updated_at": "2022-08-23T12:19:29.665Z",
+     "published_at": "2021-05-04T14:40:30.485Z",
+     "affiliation": "staff",
+     "sortField": "Evans",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Lily Fahrenwald",
+     "firstName": "Lily",
+     "lastName": "Fahrenwald",
+     "title": "Research Scientist",
+     "body": "Lily Fahrenwald is a Research Scientist in the Center for Victim Studies. Lily earned her MPH specializing in epidemiology from Louisiana State University's School of Public Health. Her research experience includes COVID-19, monkey pox, HIV/STIs, mortality epidemiology, and applying infectious disease modelling to assess patterns of violence. Her internship was with the New Orleans Police Department, and her work experience includes the Jefferson Parish Sheriff's Office, the Chicago Department of Public Health, and Howard Brown Health.  ",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "lily-fahrenwald",
+     "updated_at": "2024-08-23T18:03:09.627Z",
+     "published_at": "2024-08-23T18:03:09.581Z",
+     "affiliation": "staff",
+     "sortField": "Fahrenwald",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Amy Farrell",
+     "firstName": "Amy",
+     "lastName": "Farrell",
+     "title": null,
+     "body": "Amy Farrell, Ph.D. is an Associate Professor of Criminology and Criminal Justice at Northeastern University. Her research focuses on the identification of human trafficking and enforcement of federal and state human trafficking laws.",
+     "unit": null,
+     "slug": "amy-farrell",
+     "updated_at": "2021-07-22T15:36:04.584Z",
+     "published_at": "2021-05-04T14:40:31.741Z",
+     "affiliation": "external",
+     "sortField": "Farrell",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Jin Fong",
+     "firstName": "Jin",
+     "lastName": "Fong",
+     "title": "Programmer Analyst",
+     "body": "",
+     "unit": {
+      "title": "Innovation and Digital Services",
+      "shortName": "IDS",
+      "slug": "innovation-and-digital-services",
+      "url": "/innovation-and-digital-services/"
+     },
+     "slug": "jin-fong",
+     "updated_at": "2022-12-03T17:37:32.684Z",
+     "published_at": "2021-05-04T14:40:30.914Z",
+     "affiliation": "staff",
+     "sortField": "Fong",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Doresah Ford-Bey",
+     "firstName": "Doresah",
+     "lastName": "Ford-Bey",
+     "title": "Office of the Executive Director | Chief Communications & Programs Officer",
+     "body": "Doresah Ford-Bey is ICJIA Chief Communications & Programs Officer. Prior to joining ICJIA, Doresah was the assistant chief of staff to Lt. Gov. Juliana Stratton. In that role, Doresah was responsible for leading the office’s strategic initiatives, communications, and external affairs.  Doresah is a dynamic thought leader with over 25 years of experience in the public, private, and nonprofit sectors, with various roles that include administrative staff, education executive, brand marketer, security analyst, and master facilitator. Doresah earned a graduate degree in business administration with an emphasis in marketing and corporate finance and a bachelor's degree in business administration with a concentration in finance at Clark Atlanta University.  ",
+     "unit": null,
+     "slug": "doresah-ford-bey",
+     "updated_at": "2022-09-09T16:11:00.398Z",
+     "published_at": "2022-09-09T15:43:28.334Z",
+     "affiliation": "staff",
+     "sortField": "Ford-Bey",
+     "sortModifier": 10,
+     "headshot": {
+      "url": "/uploads/Doresah2_1c26b6ab93.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Doresah2.jpg",
+        "hash": "thumbnail_Doresah2_1c26b6ab93",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 135,
+        "height": 156,
+        "size": 6.68,
+        "path": null,
+        "url": "/uploads/thumbnail_Doresah2_1c26b6ab93.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Crystal Freeman",
+     "firstName": "Crystal",
+     "lastName": "Freeman",
+     "title": "Criminal Justice Specialist Trainee",
+     "body": "Crystal Freeman is a criminal justice specialist trainee. Prior to joining ICJIA, Crystal Freeman was the Illinois Department of Corrections Program Director and managed the Adult Male Reentry program. Crystal Freeman received a bachelor's degree in criminal justice with a minor in corrective services from Jackson State University and has 24 years of corrections experience working in both the private and public sectors with emphases on recidivism reduction and substance abuse treatment.  ",
+     "unit": null,
+     "slug": "crystal-freeman",
+     "updated_at": "2022-07-12T16:05:13.217Z",
+     "published_at": "2022-07-12T16:04:12.099Z",
+     "affiliation": "staff",
+     "sortField": "Freeman",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Alysson Gatens",
+     "firstName": "Alysson",
+     "lastName": "Gatens",
+     "title": "Research Scientist",
+     "body": "Alysson Gatens is a research scientist in the Center for Violence Prevention and Intervention Research. Alysson earned her MA in Criminology and Criminal Justice from the University of Missouri – St. Louis, with a Certificate in Policy and Program Evaluation, and BA in Criminology and Sociology from the University of South Carolina. Prior to joining the Authority, Alysson worked in law enforcement planning and research for the City of St. Louis.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "alysson-gatens",
+     "updated_at": "2024-12-12T15:09:16.784Z",
+     "published_at": "2021-05-04T14:40:31.800Z",
+     "affiliation": "staff",
+     "sortField": "Gatens",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Sara Gonzales",
+     "firstName": "Sara",
+     "lastName": "Gonzales",
+     "title": null,
+     "body": "",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "sara-gonzales",
+     "updated_at": "2021-06-30T20:30:26.904Z",
+     "published_at": "2021-05-04T14:40:31.429Z",
+     "affiliation": "staff",
+     "sortField": "Gonzales",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Fernanda Gonzalez",
+     "firstName": "Fernanda",
+     "lastName": "Gonzalez",
+     "title": "Research Analyst",
+     "body": "Fernanda Gonzalez joined ICJIA as a research analyst on the Safe from the Start program in January 2021. Prior to joining ICJIA, Fernanda worked as a research assistant on a systems evaluation for the Southwest Organizing Project. The project brought together mental health, healthcare, and social service providers to Southside Chicago communities. Fernanda’s areas of interest include early childhood program development, migration research, and continuous quality improvement in social services. She earned a master’s degree in social work administration at the University of Chicago and a bachelor’s degree in social work from the University of Loyola Chicago.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "fernanda-gonzalez",
+     "updated_at": "2021-05-04T14:44:43.026Z",
+     "published_at": "2021-05-04T14:40:32.819Z",
+     "affiliation": "staff",
+     "sortField": "Gonzalez",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Keith Grant",
+     "firstName": "Keith",
+     "lastName": "Grant",
+     "title": "ICJIA Board",
+     "body": "Keith Grant is president of the Illinois Public Defender Association, where he is serving his fifth two-year term. He is the senior supervising attorney for the Lake County Public Defender’s Office, where he has held various other positions including chief of the Special Defense, Professional Development, and Guardian Ad Litem divisions. He also was a member of the Illinois Supreme Court Commission on Pre-trail Practices. Prior to joining the Lake County Public Defender's Office, Mr. Grant served in the U.S. Army and was honorably discharged as a captain in 1992. Mr. Grant earned a bachelor's degree at Ripon College and juris doctorate at the Northern Illinois University College of Law.  ",
+     "unit": null,
+     "slug": "keith-grant",
+     "updated_at": "2024-04-25T15:40:10.292Z",
+     "published_at": "2023-04-05T14:44:31.599Z",
+     "affiliation": "board",
+     "sortField": "Grant",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/grant_keith_gdm4011_3bf3298d30.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_grant,_keith_gdm4011.jpg",
+        "hash": "thumbnail_grant_keith_gdm4011_3bf3298d30",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 125,
+        "height": 156,
+        "size": 4.16,
+        "path": null,
+        "url": "/uploads/thumbnail_grant_keith_gdm4011_3bf3298d30.jpg"
+       },
+       "small": {
+        "name": "small_grant,_keith_gdm4011.jpg",
+        "hash": "small_grant_keith_gdm4011_3bf3298d30",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 400,
+        "height": 500,
+        "size": 27,
+        "path": null,
+        "url": "/uploads/small_grant_keith_gdm4011_3bf3298d30.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Emilee Green",
+     "firstName": "Emilee",
+     "lastName": "Green",
+     "title": "Research Analyst",
+     "body": "Emilee received her master’s degree in Criminal Justice Sciences and bachelor’s degree in Psychology from Illinois State University. Before joining the ICJIA, she was a graduate research assistant, where she worked in conjunction with the Illinois State University Police Department on a project to reduce property crime on campus. Recently, she published a paper in the International Journal of Police Science and Management on crime analysts’ perceptions of role clarity and job satisfaction. Her research interests include crime prevention and intelligence analysis.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "emilee-green",
+     "updated_at": "2021-05-04T14:40:33.030Z",
+     "published_at": "2021-05-04T14:40:32.497Z",
+     "affiliation": "staff",
+     "sortField": "Green",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Javon Gregoire",
+     "firstName": "Javon",
+     "lastName": "Gregoire",
+     "title": "Office of the Executive Director | Chief of Staff/Deputy Director",
+     "body": "Javon Gregoire is ICJIA Chief of Staff/Deputy Director. Prior to joining ICJIA, Javon served as a strategic advisor for state and private organizational leaders on lifting critical societal issues that hinder equitable treatment and creating systems that help individuals live healthy and safe lives. She also served as senior policy advisor for the IDHS Office of Firearm Violence Prevention and was deputy director of READI Chicago, a program within Heartland Alliance. During her time at READI, she was responsible for strategic leadership and planning to achieve program goals, creating business operating models that allowed for service expansion, and managing community and government relations. Additionally, Javon served as project lead for implementing Illinois’ statewide eligibility system until she was promoted to IDHS Division of Family and Community Services chief of Staff. In that role, she counseled the division director on effective operational planning for agencies within the division to enhance program policies and service delivery models for maximum community impact. Javon holds a master's degree in professional counseling.  ",
+     "unit": null,
+     "slug": "javon-gregoire",
+     "updated_at": "2022-09-09T16:09:28.550Z",
+     "published_at": "2022-09-09T15:10:25.112Z",
+     "affiliation": "staff",
+     "sortField": "Gregoire",
+     "sortModifier": 10,
+     "headshot": {
+      "url": "/uploads/Javon_3_b42ccf727d.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Javon 3.jpg",
+        "hash": "thumbnail_Javon_3_b42ccf727d",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 120,
+        "height": 156,
+        "size": 5.04,
+        "path": null,
+        "url": "/uploads/thumbnail_Javon_3_b42ccf727d.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Tracy Hahn",
+     "firstName": "Tracy",
+     "lastName": "Hahn",
+     "title": "Manager of the Center for Sponsored Research & Program Development",
+     "body": "Tracy Hahn manages criminal justice research that is sponsored by ICJIA. She has overseen research and program evaluations conducted by experts in the field and has worked with the Authority’s Federal and State Grants Unit to develop program performance measures, identify evidence-based practices and document program effectiveness. Prior to her work with the Authority, she assisted in program development under the Cook County State’s Attorney’s Office. Ms. Hahn earned a Master of Public Administration and a Bachelor degree in Legal Studies from Southern Illinois University at Carbondale.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "tracy-hahn",
+     "updated_at": "2021-05-04T14:40:30.152Z",
+     "published_at": "2021-05-04T14:40:30.094Z",
+     "affiliation": "staff",
+     "sortField": "Hahn",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Shataun Hailey",
+     "firstName": "Shataun",
+     "lastName": "Hailey",
+     "title": "Victim Services Manager",
+     "body": "",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "shataun-hailey",
+     "updated_at": "2021-05-04T14:40:30.502Z",
+     "published_at": "2021-05-04T14:40:30.390Z",
+     "affiliation": "staff",
+     "sortField": "Hailey",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Nicole Hansel",
+     "firstName": "Nicole",
+     "lastName": "Hansel",
+     "title": "Research Fellow, Center for Justice Research and Education",
+     "body": "Nicole Hansel is a Research Fellow in the Center for Justice Research and Evaluation. Before joining ICJIA, she worked on various research projects examining topics such as racial diversity in jury selection, predictors of suspicion and guilt in 911 calls, and chronic illnesses. She received her B.A. in Psychology from the University of Iowa and her M.S. in Forensic Psychology from Arizona State University.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "nicole-hansel",
+     "updated_at": "2025-01-27T14:40:14.575Z",
+     "published_at": "2025-01-27T14:39:38.100Z",
+     "affiliation": "staff",
+     "sortField": "Hansel",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Hansel_Headshot_ba40e68ba6.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Hansel-Headshot.jpg",
+        "hash": "thumbnail_Hansel_Headshot_ba40e68ba6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 149,
+        "height": 156,
+        "size": 4.38,
+        "path": null,
+        "url": "/uploads/thumbnail_Hansel_Headshot_ba40e68ba6.jpg"
+       },
+       "large": {
+        "name": "large_Hansel-Headshot.jpg",
+        "hash": "large_Hansel_Headshot_ba40e68ba6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 957,
+        "height": 1000,
+        "size": 83.48,
+        "path": null,
+        "url": "/uploads/large_Hansel_Headshot_ba40e68ba6.jpg"
+       },
+       "medium": {
+        "name": "medium_Hansel-Headshot.jpg",
+        "hash": "medium_Hansel_Headshot_ba40e68ba6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 718,
+        "height": 750,
+        "size": 50.48,
+        "path": null,
+        "url": "/uploads/medium_Hansel_Headshot_ba40e68ba6.jpg"
+       },
+       "small": {
+        "name": "small_Hansel-Headshot.jpg",
+        "hash": "small_Hansel_Headshot_ba40e68ba6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 478,
+        "height": 500,
+        "size": 26.07,
+        "path": null,
+        "url": "/uploads/small_Hansel_Headshot_ba40e68ba6.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Angela Hawken",
+     "firstName": "Angela",
+     "lastName": "Hawken",
+     "title": null,
+     "body": "Angela Hawken, Ph.D., is a Professor of Public Policy at the NYU Marron Institute of Urban Management and director of the Litmus program. She is the founder and director of BetaGov, a resource center for practitioner-led trials that provides tools to develop and conduct experimental tests of practices and policies in order to increase the pace of innovation in criminal-justice and other policy areas. She is also the founder and director of Segregation Solutions, which supports stakeholder-led innovation and research in reducing the use of solitary confinement. Additionally, she is the principal investigator of several studies that test “Swift Certain Fair” (SCF) strategies to reduce recidivism and incarceration; she led the advisory teams to the Washington State Department of Corrections (WADOC) in its statewide rollout of Swift and Certain and to the New York State Department of Corrections and Community Supervision (DOCCS) in its RESET parole-reform effort. She works with agencies in 14 states that are implementing and evaluating SCF in community corrections and in custody. Dr. Hawken completed a bachelor’s degree, an honors degree, and graduate coursework in economics at the University of the Witwatersrand, as well as a Ph.D. in policy analysis at the RAND Graduate School.",
+     "unit": null,
+     "slug": "angela-hawken",
+     "updated_at": "2021-08-12T16:48:42.586Z",
+     "published_at": "2021-05-04T14:40:32.449Z",
+     "affiliation": "external",
+     "sortField": "Hawken",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Jacqueline Hawkins",
+     "firstName": "Jacqueline",
+     "lastName": "Hawkins",
+     "title": "Criminal Justice Specialist",
+     "body": "Jacqueline Hawkins is a criminal justice specialist with the R3 program. Prior to joining ICJIA, Jacqueline worked in community and workforce development, serving in various client-facing and executive-level capacities. She earned a bachelor’s degree in business management at Chicago State University. ",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "jacqueline-hawkins",
+     "updated_at": "2023-05-15T18:58:09.875Z",
+     "published_at": "2023-05-15T18:58:09.839Z",
+     "affiliation": "staff",
+     "sortField": "Hawkins",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Maureen Hillhouse",
+     "firstName": "Maureen",
+     "lastName": "Hillhouse",
+     "title": null,
+     "body": "Maureen Hillhouse, Ph.D., is a Senior Research Scholar in the Litmus program at NYU’s Marron Institute. Dr. Hillhouse manages BetaGov, working with criminal-justice, health, education, and social-service agencies to plan and implement randomized controlled trials aimed at making improvements in process and outcomes. She is an advisor to the SCF Resource Center and Segregation Solutions. She was a research psychologist at the UCLA Drug Abuse Research Center and its successor, the Integrated Substance Abuse Programs. She received NIDA funding to investigate addiction treatments, which included clinical trials of behavioral interventions and pharmacotherapies. She was also an investigator in the NIDA Clinical Trials Network and a committee member for the UCLA Institutional Review Board. Dr. Hillhouse has a bachelor’s degree in psychology from California State University, Northridge, as well as a master’s degree and a Ph.D. in psychology from UCLA.",
+     "unit": null,
+     "slug": "maureen-hillhouse",
+     "updated_at": "2021-07-22T15:37:43.361Z",
+     "published_at": "2021-05-04T14:40:32.454Z",
+     "affiliation": "external",
+     "sortField": "Hillhouse",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Jennifer Hiselman",
+     "firstName": "Jennifer",
+     "lastName": "Hiselman",
+     "title": "Infonet Manager",
+     "body": "Jennifer Hiselman manages ICJIA’s InfoNet System, a web-based data collection and reporting system used by over 100 victim service providers statewide. Jennifer joined ICJIA in 1996 as a researcher focusing on victimization, victim services, and interpersonal violence. She worked closely with ICJIA’s Federal & State Grants Unit to inform victim services planning, lead an evaluation of Illinois’ Sexual Assault Nurse Examiner (SANE) programs, and managed the state’s first crime victimization survey. As InfoNet Manager, Jennifer oversees InfoNet’s operation, provides training and assistance to users, hosts user forums to identify new data collection needs, and works with various stakeholders using InfoNet’s data for strategic planning. Most recently, Jennifer led efforts to rebuild InfoNet on a new technology platform for increased performance, utility, and sustainability. InfoNet 2.0 was deployed in April 2018. Outside of ICJIA, Jennifer volunteers for a domestic violence service provider in her community.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "jennifer-hiselman",
+     "updated_at": "2021-07-29T20:47:40.548Z",
+     "published_at": "2021-05-04T14:40:30.009Z",
+     "affiliation": "staff",
+     "sortField": "Hiselman",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/hiselman_1dbe561fda.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_hiselman.jpg",
+        "hash": "thumbnail_hiselman_1dbe561fda",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 119,
+        "height": 156,
+        "size": 4.02,
+        "path": null,
+        "url": "/uploads/thumbnail_hiselman_1dbe561fda.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Katie Holihen",
+     "firstName": "Katie",
+     "lastName": "Holihen",
+     "title": null,
+     "body": "Program Coordinator, Center for Public Safety and Justice at the University of Illinois at Chicago",
+     "unit": null,
+     "slug": "katie-holihen",
+     "updated_at": "2021-06-30T20:31:22.916Z",
+     "published_at": "2021-05-04T14:40:32.308Z",
+     "affiliation": "external",
+     "sortField": "Holihen",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Kyle Hucke",
+     "firstName": "Kyle",
+     "lastName": "Hucke",
+     "title": "Research Scientist",
+     "body": "Kyle Hucke is trained in Developmental Psychology with an emphasis on adolescent development. He has over 10 years of research experience evaluating programs focused on improving health outcomes, education achievement, youth development, and violence prevention in both Louisiana and Illinois. Kyle joined the Center for Violence Prevention and Intervention Research in 2022 and supports research and evaluation for programs such as the Restore Reinvest and Renew (R3) program. ",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "kyle-hucke",
+     "updated_at": "2024-01-18T21:24:13.395Z",
+     "published_at": "2024-01-18T21:24:13.308Z",
+     "affiliation": "staff",
+     "sortField": "Hucke",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Latoya Hughes",
+     "firstName": "Latoya",
+     "lastName": "Hughes",
+     "title": "ICJIA Board",
+     "body": "Latoya Hughes is acting director of the Illinois Department of Corrections (IDOC).  Ms. Hughes is a graduate of the University of Illinois College of Law and is an experienced trial attorney. Prior to serving as acting director, Ms. Hughes served as IDOC Chief of Staff and Chief Inspector. Before joining IDOC, Ms. Hughes served for 15 years as an assistant state’s attorney in the Cook County State’s Attorney’s Office (CCSAO). While there, she supervised the CCSAO Community Justice Centers. Ms. Hughes also served as a guardian ad litem in the Cook County Public Guardian’s Office.  \n",
+     "unit": null,
+     "slug": "latoya-hughes",
+     "updated_at": "2024-04-25T15:36:15.633Z",
+     "published_at": "2023-09-05T20:46:13.104Z",
+     "affiliation": "board",
+     "sortField": "Hughes",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/M8_A1472_pp_b89f0b69e7.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail__M8A1472_pp.jpg",
+        "hash": "thumbnail_M8_A1472_pp_b89f0b69e7",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 121,
+        "height": 156,
+        "size": 3.91,
+        "path": null,
+        "url": "/uploads/thumbnail_M8_A1472_pp_b89f0b69e7.jpg"
+       },
+       "large": {
+        "name": "large__M8A1472_pp.jpg",
+        "hash": "large_M8_A1472_pp_b89f0b69e7",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 779,
+        "height": 1000,
+        "size": 73.17,
+        "path": null,
+        "url": "/uploads/large_M8_A1472_pp_b89f0b69e7.jpg"
+       },
+       "medium": {
+        "name": "medium__M8A1472_pp.jpg",
+        "hash": "medium_M8_A1472_pp_b89f0b69e7",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 584,
+        "height": 750,
+        "size": 42.62,
+        "path": null,
+        "url": "/uploads/medium_M8_A1472_pp_b89f0b69e7.jpg"
+       },
+       "small": {
+        "name": "small__M8A1472_pp.jpg",
+        "hash": "small_M8_A1472_pp_b89f0b69e7",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 389,
+        "height": 500,
+        "size": 21.51,
+        "path": null,
+        "url": "/uploads/small_M8_A1472_pp_b89f0b69e7.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Anthony Jenkins",
+     "firstName": "Anthony",
+     "lastName": "Jenkins",
+     "title": "Deputy Director of the Information Systems Unit",
+     "body": "Tony Jenkins is the deputy director of the Information Systems Unit. He has nearly 30 years of experience in computer information technology, having worked as the ICJIA operations director for IPSAN and in other ICJIA capacities during most of his career.",
+     "unit": {
+      "title": "Innovation and Digital Services",
+      "shortName": "IDS",
+      "slug": "innovation-and-digital-services",
+      "url": "/innovation-and-digital-services/"
+     },
+     "slug": "anthony-jenkins",
+     "updated_at": "2022-12-03T17:36:21.908Z",
+     "published_at": "2021-09-30T15:19:21.402Z",
+     "affiliation": "staff",
+     "sortField": "Jenkins",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Thomas Johnson",
+     "firstName": "Thomas",
+     "lastName": "Johnson",
+     "title": "Manager of the Center for Violence Prevention and Intervention Research",
+     "body": "Thomas Johnson is a Criminologist and manager of the Center for Violence Prevention and Intervention Research. His research interests include interpersonal violence, prison programming, and the effects of emerging technologies on justice involvement, especially artificial intelligence.\n\nThomas earned his bachelor’s degree in Computer Science from DePauw University. He earned his master’s degree in Criminal Justice Data Analytics and an additional master’s degree in Data Science from Marquette University, where he teaches a course on spatial analysis of crime and the use of algorithms by law enforcement and legal practitioners.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "thomas-johnson",
+     "updated_at": "2024-08-21T20:58:17.448Z",
+     "published_at": "2024-08-21T20:56:09.562Z",
+     "affiliation": "staff",
+     "sortField": "Johnson",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/thomas_Johnson_Headshot_f02379e462.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_thomasJohnsonHeadshot.jpg",
+        "hash": "thumbnail_thomas_Johnson_Headshot_f02379e462",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 193,
+        "height": 156,
+        "size": 5.12,
+        "path": null,
+        "url": "/uploads/thumbnail_thomas_Johnson_Headshot_f02379e462.jpg"
+       },
+       "large": {
+        "name": "large_thomasJohnsonHeadshot.jpg",
+        "hash": "large_thomas_Johnson_Headshot_f02379e462",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 1000,
+        "height": 806,
+        "size": 66.05,
+        "path": null,
+        "url": "/uploads/large_thomas_Johnson_Headshot_f02379e462.jpg"
+       },
+       "medium": {
+        "name": "medium_thomasJohnsonHeadshot.jpg",
+        "hash": "medium_thomas_Johnson_Headshot_f02379e462",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 605,
+        "size": 39.81,
+        "path": null,
+        "url": "/uploads/medium_thomas_Johnson_Headshot_f02379e462.jpg"
+       },
+       "small": {
+        "name": "small_thomasJohnsonHeadshot.jpg",
+        "hash": "small_thomas_Johnson_Headshot_f02379e462",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 403,
+        "size": 21.33,
+        "path": null,
+        "url": "/uploads/small_thomas_Johnson_Headshot_f02379e462.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Bethany Judson",
+     "firstName": "Bethany",
+     "lastName": "Judson",
+     "title": "Research & Analysis Unit | Research Fellow",
+     "body": "Bethany Judson is a research fellow with ICJIA’s Center for Community Corrections Research, where she focuses on Adult Redeploy Illinois (ARI) program. Bethany is a licensed social worker and substance use counselor dedicated to supporting individuals caught at the intersection of substance use and incarceration. Her project employs machine learning to predict the likelihood of recidivism among ARI participants. Bethany earned master’s degrees in social work and public policy at the University of Chicago. ",
+     "unit": null,
+     "slug": "bethany-judson",
+     "updated_at": "2022-11-17T18:19:42.058Z",
+     "published_at": "2022-11-17T18:19:41.999Z",
+     "affiliation": "staff",
+     "sortField": "Judson",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Brendan Kelly",
+     "firstName": "Brendan",
+     "lastName": "Kelly",
+     "title": "ICJIA Board",
+     "body": "Brendan Kelly is Director of Illinois State Police. \n\nPrior to joining ISP, Mr. Kelly served as St. Clair County State’s Attorney. During his military service as an officer in the U.S. Navy, Mr. Kelly conducted research on Israeli-Palestinian joint police patrols in the Middle East. As an assistant state’s attorney, he served on the Illinois State Bar Association Criminal Justice Section Council. He was a member of the Illinois Juvenile Justice Commission, the Illinois Criminal Justice and Sentencing Reform Commission, and the Attorney General’s Sexual Assault Task Force.\n\nMr. Kelly received a juris doctor from the St. Louis University School of Law and a bachelor’s degree in government and international relations from the University of Notre Dame.",
+     "unit": null,
+     "slug": "brendan-kelly",
+     "updated_at": "2023-09-05T20:42:54.194Z",
+     "published_at": "2021-05-04T14:40:32.466Z",
+     "affiliation": "board",
+     "sortField": "Kelly",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/brandon_kelly_865c647864.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_brandon kelly.jpg",
+        "hash": "thumbnail_brandon_kelly_865c647864",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 104,
+        "height": 156,
+        "size": 4.56,
+        "path": null,
+        "url": "/uploads/thumbnail_brandon_kelly_865c647864.jpg"
+       },
+       "small": {
+        "name": "small_brandon kelly.jpg",
+        "hash": "small_brandon_kelly_865c647864",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 334,
+        "height": 500,
+        "size": 26.03,
+        "path": null,
+        "url": "/uploads/small_brandon_kelly_865c647864.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Barbara King",
+     "firstName": "Barbara",
+     "lastName": "King",
+     "title": "Grantee Auditor",
+     "body": "",
+     "unit": {
+      "title": "Office of Fiscal Management",
+      "shortName": "OFM",
+      "slug": "office-of-fiscal-management",
+      "url": null
+     },
+     "slug": "barbara-king",
+     "updated_at": "2021-05-04T14:40:31.446Z",
+     "published_at": "2021-05-04T14:40:31.244Z",
+     "affiliation": "staff",
+     "sortField": "King",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "John Klaer",
+     "firstName": "John",
+     "lastName": "Klaer",
+     "title": "Business Manager",
+     "body": "John Klaer is a business manager overseeing ICJIA operations within the Office of Administrative Services. John serves many vital agency roles including agency procurement officer, telecom officer, inventory manager, vehicle fleet coordinator, emergency response team leader, and others. Prior to joining ICJIA, John worked as an inventory control manager at an M&M Mars distribution center and as an aeronautical parts salesman at an aviation and fastener wholesaler. His interests include aerospace, cosmology, quantum physics, finance, outdoor activity, travel, history, and sports. He also has a private pilot’s license. John earned a master’s in business administration focusing on finance and information systems at Dominican University and a bachelor’s degree in business and aviation administration at St. Louis University.",
+     "unit": {
+      "title": "Office of Administrative Services",
+      "shortName": "OAS",
+      "slug": "office-of-administrative-services",
+      "url": null
+     },
+     "slug": "john-klaer",
+     "updated_at": "2021-05-04T14:40:31.334Z",
+     "published_at": "2021-05-04T14:40:30.988Z",
+     "affiliation": "staff",
+     "sortField": "Klaer",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Dr. Amanda Klonsky",
+     "firstName": "Amanda",
+     "lastName": "Klonsky",
+     "title": "Director, Community Engaged Research and Evaluation",
+     "body": "Dr. Amanda Klonsky is the Director, Community Engaged Research and Evaluation, at the Illinois Criminal Justice Information Authority. Her work focuses on incarceration, public health, education, and racial inequity, with an emphasis on community-engaged and mixed-method research.\n\nPrior to joining ICJIA, Dr. Klonsky served as a Research and Policy Fellow with the UCLA Law COVID Behind Bars Data Project, where she examined conditions in jails and prisons during the COVID-19 pandemic. Her previous research at the Harvard Graduate School of Education focused on racialized exclusion in Chicago’s education system and the experiences of young people returning to school after detention.\n\nDr. Klonsky has taught at the University of Chicago Crown Family School of Social Work, Policy, and Practice. She holds a master’s degree from the University of Chicago and a doctorate from Harvard University.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "amanda-klonsky",
+     "updated_at": "2026-05-31T17:04:07.439Z",
+     "published_at": "2024-08-19T15:31:28.234Z",
+     "affiliation": "staff",
+     "sortField": "Klonsky",
+     "sortModifier": 10,
+     "headshot": null
+    },
+    {
+     "fullName": "Alda Leavy-Skinner",
+     "firstName": "Alda",
+     "lastName": "Leavy-Skinner",
+     "title": "Federal & State Grants Unit | Strategic Project Administrator",
+     "body": "Alda Leavy-Skinner is a strategic project administrator in the Federal & State Grants Unit. Prior to joining ICJIA, Alda was a paralegal with the Illinois Department of Children and Family Services. Her career in public service spans 20 years at state and county levels and in the nonprofit and private sectors with a focus on at-risk populations within the juvenile justice, criminal justice, child welfare and school systems. She is also a U.S. veteran. Alda has served as village official and as an adjunct professor at Governor State University. Alda has prior experience working in grant management for Children Home and Aid, where she managed community school grant funding that addressed academic decline, ISAT scores, and parental engagement. Alda holds a doctorate in public safety leadership with a specialization in criminal justice from Capella University, a post-graduate certificate in adult continuing education from National Louis University, a master’s degree in public administration from Roosevelt University, and a bachelor’s degree from Alabama State University completing at Chicago State University. ",
+     "unit": null,
+     "slug": "alda-leavy-skinner",
+     "updated_at": "2022-11-17T18:25:19.217Z",
+     "published_at": "2022-11-17T18:08:07.842Z",
+     "affiliation": "staff",
+     "sortField": "Leavy-Skinner",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Jude Lemrow",
+     "firstName": "Jude",
+     "lastName": "Lemrow",
+     "title": "Administrative Assistant",
+     "body": "",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "jude-lemrow",
+     "updated_at": "2021-05-04T14:40:30.368Z",
+     "published_at": "2021-05-04T14:40:30.280Z",
+     "affiliation": "staff",
+     "sortField": "Lemrow",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Millicent Lewis-McCoy",
+     "firstName": "Millicent",
+     "lastName": "Lewis-McCoy",
+     "title": "Office of the Executive Director | Assistant Deputy Director",
+     "body": "Dr. Millicent Lewis-McCoy is ICJIA Assistant Deputy Director. Millicent has over 20 years of proven leadership experience in the re-entry and criminal justice space. Utilizing data to drive strategic and operational decisions, Millicent has devoted her professional life to bringing equity and balanced justice to individuals, organizations, and systems. Prior to joining ICJIA, Millicent was director of TASC Corrections Transition Programs, where she developed, coordinated, and evaluated services for thousands of clients annually, in collaboration with state partners and a network of community service providers, to restore lives, improve health, reduce recidivism, and ensure accountability. In addition, Millicent served as the deputy executive director of the Cook County Juvenile Temporary Detention Center and the assistant superintendent of the Illinois Department of Juvenile Justice Illinois Youth Center in Joliet. Millicent began her career in the field of criminal justice as a re-entry coordinator under contract with the Illinois Department of Corrections. Millicent earned a bachelor's degree in law enforcement administration at Western Illinois University, a master's degree in criminal justice at Chicago State University, and a doctorate of philosophy in business psychology at The Chicago School of Professional Psychology. ",
+     "unit": null,
+     "slug": "millicent-lewis-mc-coy",
+     "updated_at": "2022-09-09T21:49:52.487Z",
+     "published_at": "2022-09-09T15:23:59.714Z",
+     "affiliation": "staff",
+     "sortField": "Lewis-McCoy",
+     "sortModifier": 10,
+     "headshot": {
+      "url": "/uploads/Millicent_2_42820c0ad6.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Millicent 2.jpg",
+        "hash": "thumbnail_Millicent_2_42820c0ad6",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 129,
+        "height": 156,
+        "size": 5.35,
+        "path": null,
+        "url": "/uploads/thumbnail_Millicent_2_42820c0ad6.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Juan Lyle",
+     "firstName": "Juan",
+     "lastName": "Lyle",
+     "title": "Chief Information Officer (Director of IDS)",
+     "body": "Juan Lyle, our new Chief Information Officer (Director of IDS)! With over a decade of experience in technology leadership, Juan brings a wealth of expertise in bridging technical operations with strategic administration.\n\nHolding a Master of Public Administration and multiple industry certifications, including ITIL v3 and Lean Six Sigma Green Belt, Juan has successfully optimized IT infrastructures across higher education, public administration, and human services. His passion for digital transformation, cybersecurity, and data-driven innovation will be instrumental in advancing our organization’s technological capabilities.\n",
+     "unit": {
+      "title": "Innovation and Digital Services",
+      "shortName": "IDS",
+      "slug": "innovation-and-digital-services",
+      "url": "/innovation-and-digital-services/"
+     },
+     "slug": "juan-lyle",
+     "updated_at": "2025-08-28T19:31:30.351Z",
+     "published_at": "2025-08-21T19:16:54.145Z",
+     "affiliation": "staff",
+     "sortField": "Lyle",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Juan_Lyle_eb25e2714f.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Juan Lyle.jpg",
+        "hash": "thumbnail_Juan_Lyle_eb25e2714f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 143,
+        "height": 156,
+        "size": 4.54,
+        "path": null,
+        "url": "/uploads/thumbnail_Juan_Lyle_eb25e2714f.jpg"
+       },
+       "large": {
+        "name": "large_Juan Lyle.jpg",
+        "hash": "large_Juan_Lyle_eb25e2714f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 915,
+        "height": 1000,
+        "size": 84.53,
+        "path": null,
+        "url": "/uploads/large_Juan_Lyle_eb25e2714f.jpg"
+       },
+       "medium": {
+        "name": "medium_Juan Lyle.jpg",
+        "hash": "medium_Juan_Lyle_eb25e2714f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 686,
+        "height": 750,
+        "size": 51.93,
+        "path": null,
+        "url": "/uploads/medium_Juan_Lyle_eb25e2714f.jpg"
+       },
+       "small": {
+        "name": "small_Juan Lyle.jpg",
+        "hash": "small_Juan_Lyle_eb25e2714f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 457,
+        "height": 500,
+        "size": 27.26,
+        "path": null,
+        "url": "/uploads/small_Juan_Lyle_eb25e2714f.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Michael Lynch",
+     "firstName": "Michael",
+     "lastName": "Lynch",
+     "title": "Strategic Project Administrator",
+     "body": "Michael Lynch is a strategic project administrator with ICJIA. Prior to joining the agency, Michael was a senior government services consultant at Bronner Group, a Chicago-based public sector-focused consulting firm. At Bronner Group, Michael managed projects for public sector clients to help solve their operational and programmatic challenges. Projects included designing, administering, and managing large public and non-profit sector programs, including an R3 collaborative assessment and planning process for Will County, the City of Joliet, and other partners. Michael also oversaw a grants management assessment for Shedd Aquarium, which included reviewing the grants management function, developing a series of observations and recommendations, creating and codifying new policies, and training staff. Michael also was an independent grant evaluator for the Rochester City School District, which included developing evaluation logic models, evaluating grant implementation fidelity and progress toward objectives, and recommending improvements.\n\nPrior to Bronner Group, Michael worked at World Business Chicago. There, he helped administer the Blackstone Inclusive Entrepreneurship Challenge, which provided grants to innovative community organizations that effectively recruited and supported entrepreneurs in underserved communities and scaled startups in Chicago. Michael earned a master’s degree in public administration at DePaul University School of Public Service and a bachelor’s degree at the University of Wisconsin-Madison. ",
+     "unit": null,
+     "slug": "michael-lynch",
+     "updated_at": "2023-01-19T15:05:41.011Z",
+     "published_at": "2023-01-19T15:05:40.969Z",
+     "affiliation": "staff",
+     "sortField": "Lynch",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Sharone Mitchell",
+     "firstName": "Sharone",
+     "lastName": "Mitchell",
+     "title": "ICJIA Board",
+     "body": "Sharone Mitchell was sworn in as Cook County Public Defender in April 2021. Mr. Mitchell began his legal career in the Office of the Cook County Public Defender, first as a clerk in law school and later as an assistant public defender with assignments in the Civil, First Municipal, and Felony trial divisions.\n\nIn 2016, Mr. Mitchell joined the Illinois Justice Project, a policy reform organization dedicated to supporting people, programs, and policies that can reduce inappropriate incarceration, improve community safety outcomes, reduce recidivism and increase justice in the legal system. He became Illinois Justice Project director in 2019.\n\nMr. Mitchell has received several professional awards, including the Safer Foundation Visionary Award in 2020 and the Barbara Jordan Award for Excellence in Judicial Advocacy and Education from Judicial Accountability PAC in 2019. Mr. Mitchell also is a member of the Associate's Board of Chicago Debates, St. Leonard's Ministries, and the Board of Live Free Chicago, the local chapter of a national faith-based organization created to organize people of color against mass incarceration and violence.\n\nMr. Mitchell has a bachelor's degree in political science from the University of Illinois at Urbana-Champaign and a law degree from DePaul University College of Law. ",
+     "unit": null,
+     "slug": "sharone-mitchell",
+     "updated_at": "2022-02-08T16:36:24.363Z",
+     "published_at": "2021-07-26T19:47:46.806Z",
+     "affiliation": "board",
+     "sortField": "Mitchell",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Sharone_PD_pic_335e713177.jfif",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Sharone PD pic.jfif",
+        "hash": "thumbnail_Sharone_PD_pic_335e713177",
+        "ext": ".jfif",
+        "mime": "image/jpeg",
+        "width": 104,
+        "height": 156,
+        "size": 5.04,
+        "path": null,
+        "url": "/uploads/thumbnail_Sharone_PD_pic_335e713177.jfif"
+       },
+       "large": {
+        "name": "large_Sharone PD pic.jfif",
+        "hash": "large_Sharone_PD_pic_335e713177",
+        "ext": ".jfif",
+        "mime": "image/jpeg",
+        "width": 667,
+        "height": 1000,
+        "size": 87.78,
+        "path": null,
+        "url": "/uploads/large_Sharone_PD_pic_335e713177.jfif"
+       },
+       "medium": {
+        "name": "medium_Sharone PD pic.jfif",
+        "hash": "medium_Sharone_PD_pic_335e713177",
+        "ext": ".jfif",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 750,
+        "size": 54.48,
+        "path": null,
+        "url": "/uploads/medium_Sharone_PD_pic_335e713177.jfif"
+       },
+       "small": {
+        "name": "small_Sharone PD pic.jfif",
+        "hash": "small_Sharone_PD_pic_335e713177",
+        "ext": ".jfif",
+        "mime": "image/jpeg",
+        "width": 333,
+        "height": 500,
+        "size": 28.65,
+        "path": null,
+        "url": "/uploads/small_Sharone_PD_pic_335e713177.jfif"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Vanessa Morris",
+     "firstName": "Vanessa",
+     "lastName": "Morris",
+     "title": "Administrative Assistant",
+     "body": "Vanessa M. Morris is an Authority Administrative Assistant for the Federal and State Grants Unit and Office of the Executive Director.",
+     "unit": {
+      "title": "Office of the Executive Director",
+      "shortName": "OED",
+      "slug": "office-of-the-executive-director",
+      "url": null
+     },
+     "slug": "vanessa-morris",
+     "updated_at": "2021-05-04T14:40:32.971Z",
+     "published_at": "2021-05-04T14:40:32.464Z",
+     "affiliation": "staff",
+     "sortField": "Morris",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Yolanda Mosley",
+     "firstName": "Yolanda",
+     "lastName": "Mosley",
+     "title": "IT Systems Administrator",
+     "body": "",
+     "unit": {
+      "title": "Innovation and Digital Services",
+      "shortName": "IDS",
+      "slug": "innovation-and-digital-services",
+      "url": "/innovation-and-digital-services/"
+     },
+     "slug": "yolanda-mosley",
+     "updated_at": "2022-12-03T17:37:55.363Z",
+     "published_at": "2021-05-04T14:40:31.249Z",
+     "affiliation": "staff",
+     "sortField": "Mosley",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Lajuana Murphy",
+     "firstName": "Lajuana",
+     "lastName": "Murphy",
+     "title": "Grant Specialist II",
+     "body": "LaJuana Murphy serves as the ICJIA State Appropriation Public Service Administrator. In this role, she oversees state-funded grant programs, provides leadership in grant administration and compliance, and works collaboratively with community organizations and stakeholders to support public safety and violence prevention initiatives throughout Illinois. With more than 24 years of state service and extensive experience in grant management, program oversight, and policy implementation, LaJuana is committed to ensuring public funds are managed responsibly and effectively to achieve meaningful outcomes for communities across Illinois.\n \n",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "lajuana-murphy",
+     "updated_at": "2026-06-11T18:26:37.533Z",
+     "published_at": "2021-05-04T14:40:30.611Z",
+     "affiliation": "staff",
+     "sortField": "Murphy",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Marvin Nesbitt",
+     "firstName": "Marvin",
+     "lastName": "Nesbitt",
+     "title": "Criminal Justice Specialist",
+     "body": "Marvin Nesbitt is a criminal justice specialist working on the American Rescue Plan Act program. Prior to joining ICJIA, Marvin worked as a community coordinator for Chicago Public Schools. He also worked as an adult transition center shift supervisor at the Illinois Department of Corrections.  Marvin has a bachelor’s degree in criminal justice and a criminal justice communication certification. ",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "marvin-nesbitt",
+     "updated_at": "2023-05-15T18:54:42.475Z",
+     "published_at": "2023-05-15T18:54:42.448Z",
+     "affiliation": "staff",
+     "sortField": "Nesbitt",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Michelle Nowicki",
+     "firstName": "Michelle",
+     "lastName": "Nowicki",
+     "title": "Project Manager",
+     "body": "Michelle Nowicki is a Project Manager with ICJIA’s Research and Analysis unit. She received her B.S. in Psychology with a Minor in Law, Justice & Public Policy from Michigan State University, and her M.S. in Psychology from Arizona State University. Her primary research interests include juvenile justice, developmental psychology, and intersectional philosophy. Prior to joining ICJIA, Michelle worked as a Project Coordinator at DePaul University, overseeing several NIH-funded research grants for post-viral illnesses and public health.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "michelle-nowicki",
+     "updated_at": "2024-05-31T16:24:22.716Z",
+     "published_at": "2024-05-31T16:24:22.664Z",
+     "affiliation": "staff",
+     "sortField": "Nowicki",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "David Olson",
+     "firstName": "David",
+     "lastName": "Olson",
+     "title": "Chair | ICJIA Board",
+     "body": "David Olson, Ph.D., is a professor at Loyola University Chicago in the Criminal Justice and Criminology Department and co-director of Loyola’s interdisciplinary Center for Criminal Justice Research. Dr. Olson also is a 20-year veteran of ICJIA, where he served as director of Illinois’ Statewide Drug and Violent Crime Control Strategy Impact Evaluation Program and was responsible for overseeing the evaluation and monitoring of federally funded drug control efforts in Illinois.\n\nWith more than 30 years of experience in criminal justice, Dr. Olson has worked with a variety of federal, state, and local agencies to develop and evaluate programs and policies, particularly in community and institutional corrections.\n\nDr. Olson received a bachelor’s degree in criminal justice from Loyola University Chicago, a master’s degree in criminal justice from the University of Illinois at Chicago, and a doctorate in political science/public policy analysis from the University of Illinois at Chicago, where he also was the recipient of the Assistant United States Attorney General’s Graduate Research Fellowship.\n",
+     "unit": null,
+     "slug": "david-olson",
+     "updated_at": "2023-11-15T16:12:39.847Z",
+     "published_at": "2021-05-04T14:40:32.711Z",
+     "affiliation": "board",
+     "sortField": "Olson",
+     "sortModifier": 1,
+     "headshot": {
+      "url": "/uploads/160205_David_Olson_c674ad6a1f.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_160205_David_Olson.jpg",
+        "hash": "thumbnail_160205_David_Olson_c674ad6a1f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 242,
+        "height": 156,
+        "size": 4.54,
+        "path": null,
+        "url": "/uploads/thumbnail_160205_David_Olson_c674ad6a1f.jpg"
+       },
+       "large": {
+        "name": "large_160205_David_Olson.jpg",
+        "hash": "large_160205_David_Olson_c674ad6a1f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 1000,
+        "height": 646,
+        "size": 37.08,
+        "path": null,
+        "url": "/uploads/large_160205_David_Olson_c674ad6a1f.jpg"
+       },
+       "medium": {
+        "name": "medium_160205_David_Olson.jpg",
+        "hash": "medium_160205_David_Olson_c674ad6a1f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 484,
+        "size": 23.23,
+        "path": null,
+        "url": "/uploads/medium_160205_David_Olson_c674ad6a1f.jpg"
+       },
+       "small": {
+        "name": "small_160205_David_Olson.jpg",
+        "hash": "small_160205_David_Olson_c674ad6a1f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 323,
+        "size": 12.16,
+        "path": null,
+        "url": "/uploads/small_160205_David_Olson_c674ad6a1f.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Wanda Painter",
+     "firstName": "Wanda",
+     "lastName": "Painter",
+     "title": "IT Systems Administrator",
+     "body": "",
+     "unit": {
+      "title": "Innovation and Digital Services",
+      "shortName": "IDS",
+      "slug": "innovation-and-digital-services",
+      "url": "/innovation-and-digital-services/"
+     },
+     "slug": "wanda-painter",
+     "updated_at": "2022-12-03T17:37:43.764Z",
+     "published_at": "2021-05-04T14:40:30.950Z",
+     "affiliation": "staff",
+     "sortField": "Painter",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Kendal Parker",
+     "firstName": "Kendal",
+     "lastName": "Parker",
+     "title": "ICJIA Board",
+     "body": "Kendal Parker is senior director of Inclusive Engagement for UIC Advancement at the University of Illinois Chicago. He works with internal and external constituencies to maximize philanthropic capacity and support for the university’s diversity, equity, and inclusion initiatives. Mr. Parker previously served as the director of the UIC CHANCE Program and has more than 20 years of experience developing and cultivating relationships resulting in initiatives that help to advance equitable outcomes in academic and community settings. He serves on the Illinois Legislative Black Caucus Foundation Board of Directors and is a member of the 100 Black Men of Chicago, Inc, Kappa Alpha Psi Fraternity, Inc, and the Chicagoland Chamber of Commerce- Emerging Leaders. Parker received a bachelor's degree in finance from Illinois State University and a master's degree in Instructional Leadership from the University of Illinois Chicago. ",
+     "unit": null,
+     "slug": "kendal-parker",
+     "updated_at": "2024-04-25T15:56:58.098Z",
+     "published_at": "2024-04-25T15:56:31.528Z",
+     "affiliation": "board",
+     "sortField": "Parker",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Kendal_Parker_headshot_157x180_878f410be2.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Kendal-Parker-headshot-157x180.jpg",
+        "hash": "thumbnail_Kendal_Parker_headshot_157x180_878f410be2",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 136,
+        "height": 156,
+        "size": 4.27,
+        "path": null,
+        "url": "/uploads/thumbnail_Kendal_Parker_headshot_157x180_878f410be2.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Kelly Pasholk",
+     "firstName": "Kelly",
+     "lastName": "Pasholk",
+     "title": "Associate General Counsel",
+     "body": "",
+     "unit": {
+      "title": "Office of General Counsel",
+      "shortName": "OGC",
+      "slug": "office-of-general-counsel",
+      "url": null
+     },
+     "slug": "kelly-pasholk",
+     "updated_at": "2021-05-04T14:40:32.950Z",
+     "published_at": "2021-05-04T14:40:32.459Z",
+     "affiliation": "staff",
+     "sortField": "Pasholk",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Quierra Phillips",
+     "firstName": "Quierra",
+     "lastName": "Phillips",
+     "title": "Human Resources Specialist",
+     "body": "Quierra Phillips is the human resources specialist in ICJIA’s Office of Human Resources. Quierra has more than 10 years of human resources experience. Prior to joining ICJIA, she worked in the Illinois Department of Human Services, Department of Juvenile Justice, and Department of Corrections human resources departments and background investigations units. Quierra earned a bachelor’s degree in biomedical science at Western Michigan University, where she graduated with honors.",
+     "unit": {
+      "title": "Office of Human Resources",
+      "shortName": "HR",
+      "slug": "office-of-human-resources",
+      "url": null
+     },
+     "slug": "quierra-phillips",
+     "updated_at": "2021-05-04T14:40:33.563Z",
+     "published_at": "2021-05-04T14:40:32.873Z",
+     "affiliation": "staff",
+     "sortField": "Phillips",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Lacey Pollock",
+     "firstName": "Lacey",
+     "lastName": "Pollock",
+     "title": "Grant Specialist - Illinois   Family Violence Coordinating Council",
+     "body": "",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "lacey-pollock",
+     "updated_at": "2021-05-04T14:40:32.587Z",
+     "published_at": "2021-05-04T14:40:32.327Z",
+     "affiliation": "staff",
+     "sortField": "Pollock",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Toni Preckwinkle",
+     "firstName": "Toni",
+     "lastName": "Preckwinkle",
+     "title": "ICJIA Board",
+     "body": "Toni Preckwinkle was first elected Cook County Board President in 2010. Prior to joining the Cook County Board, Ms. Preckwinkle served as alderman of Chicago’s 4th Ward for 19 years. In that time, Ms. Preckwinkle built a professional and responsive ward organization that met the diverse needs of her constituents. She sponsored the living wage and affordable housing ordinance, and was a lead plaintiff in a lawsuit to institute a more racially equitable map of Chicago’s ward boundaries.<br><br>Prior to joining Chicago City Council, Ms. Preckwinkle taught high school history in Chicago for 10 years. During that time, she ran a non-profit organization aimed at neighborhood improvement. Ms. Preckwinkle was recipient of the IVI-IPO Best Alderman Award in 1993, 1995, 1997, 1999, 2005 and 2008. She also received the 1997 and 2009 Leon Despres Awards. She holds a bachelor’s degree and a master’s degree from the University of Chicago.",
+     "unit": null,
+     "slug": "toni-preckwinkle",
+     "updated_at": "2022-02-08T16:37:18.646Z",
+     "published_at": "2021-05-04T14:40:32.761Z",
+     "affiliation": "board",
+     "sortField": "Preckwinkle",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/preckwinkle_8616_pp_df52abd8ac.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_preckwinkle_8616_pp.jpg",
+        "hash": "thumbnail_preckwinkle_8616_pp_df52abd8ac",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 125,
+        "height": 156,
+        "size": 5.75,
+        "path": null,
+        "url": "/uploads/thumbnail_preckwinkle_8616_pp_df52abd8ac.jpg"
+       },
+       "medium": {
+        "name": "medium_preckwinkle_8616_pp.jpg",
+        "hash": "medium_preckwinkle_8616_pp_df52abd8ac",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 600,
+        "height": 750,
+        "size": 54.21,
+        "path": null,
+        "url": "/uploads/medium_preckwinkle_8616_pp_df52abd8ac.jpg"
+       },
+       "small": {
+        "name": "small_preckwinkle_8616_pp.jpg",
+        "hash": "small_preckwinkle_8616_pp_df52abd8ac",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 400,
+        "height": 500,
+        "size": 29.8,
+        "path": null,
+        "url": "/uploads/small_preckwinkle_8616_pp_df52abd8ac.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "James Radcliffe",
+     "firstName": "James",
+     "lastName": "Radcliffe",
+     "title": "Technical Assistance Provider",
+     "body": "",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "james-radcliffe",
+     "updated_at": "2021-05-04T14:40:32.556Z",
+     "published_at": "2021-05-04T14:40:32.318Z",
+     "affiliation": "staff",
+     "sortField": "Radcliffe",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Trevor W. Ramsey",
+     "firstName": "Trevor",
+     "lastName": "Ramsey",
+     "title": "Grant Specialist Trainee",
+     "body": "Trevor Ramsey is a Grant Specialist Trainee. Prior to joining ICJIA, Trevor worked for five years as a caseworker with the Illinois Department of Human Services. Before joining state government, Trevor was employed in the private sector in customer service/sales management and radio broadcasting.",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "trevor-w-ramsey",
+     "updated_at": "2021-05-04T14:40:32.905Z",
+     "published_at": "2021-05-04T14:40:32.451Z",
+     "affiliation": "staff",
+     "sortField": "Ramsey",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Kwame Raoul",
+     "firstName": "Kwame",
+     "lastName": "Raoul",
+     "title": "ICJIA Board",
+     "body": "Kwame Raoul was sworn in as the 42nd Attorney General of Illinois in January 2019. He began his legal career as a prosecutor in the Cook County State’s Attorney’s Office handling matters at the trial and appellate level in the criminal, civil, and juvenile divisions of the office. He subsequently served as a senior staff attorney for the City Colleges of Chicago, handling primarily labor and employment matters. Mr. Raoul also has been a partner at two national law firms, serving in the health care and labor and employment practice groups.<br><br>In 2004, Mr. Raoul was appointed to serve as the state senator representing the 13th Legislative District, where he was subsequently re-elected on multiple occasions to represent the district. As a senator, Mr. Raoul led negotiations and sponsored legislation that eliminated the death penalty, required background checks on private gun transfers, and promoted law enforcement and criminal justice reform.<br><br>Mr. Raoul has been recognized for his work on behalf of survivors of sexual assault and domestic violence, which includes passage of the Safe Homes Act and the Sexual Assault Survivors’ Bill of Rights. He earned a bachelor’s degree from DePaul University and a juris doctorate from Chicago-Kent College of Law.",
+     "unit": null,
+     "slug": "kwame-raoul",
+     "updated_at": "2022-02-08T16:37:13.041Z",
+     "published_at": "2021-05-04T14:40:33.024Z",
+     "affiliation": "board",
+     "sortField": "Raoul",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Kwame_Raoul_362a666c70.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Kwame Raoul.jpg",
+        "hash": "thumbnail_Kwame_Raoul_362a666c70",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 125,
+        "height": 156,
+        "size": 6.06,
+        "path": null,
+        "url": "/uploads/thumbnail_Kwame_Raoul_362a666c70.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Jessica Reichert",
+     "firstName": "Jessica",
+     "lastName": "Reichert",
+     "title": "Manager, Center for Justice Research and Evaluation",
+     "body": "Jessica Reichert is a highly accomplished and experienced researcher in criminology. With over two decades of experience, she had made significant contributions through her work at the Illinois Criminal Justice Information Authority, where she serves as a Senior Research Scientist and Manager of the Center for Justice Research and Evaluation. Her research interests span a range of topics, including policing; deflection/diversion programs; behavioral and public health; probation and court services; corrections; and reentry. She have published extensively on those subjects, authoring well over 150 technical reports and peer-reviewed articles. Her work has garnered recognition, and she has been a 4-time recipient of the Justice Information Research Network's National Research Publication Award. She taught crime analytics, research methods, and juvenile justice courses as an adjunct professor at Loyola University Chicago. She earned her master’s degree in criminal justice from the University of Wisconsin-Milwaukee and bachelor’s degree from Bradley University.\n\n",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "jessica-reichert",
+     "updated_at": "2025-03-31T13:00:23.229Z",
+     "published_at": "2021-05-04T14:40:30.053Z",
+     "affiliation": "staff",
+     "sortField": "Reichert",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Jessica_Reichert_headshot2_a78fd5b1a7.jpeg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Jessica Reichert headshot2.jpeg",
+        "hash": "thumbnail_Jessica_Reichert_headshot2_a78fd5b1a7",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "width": 171,
+        "height": 156,
+        "size": 4.78,
+        "path": null,
+        "url": "/uploads/thumbnail_Jessica_Reichert_headshot2_a78fd5b1a7.jpeg"
+       },
+       "small": {
+        "name": "small_Jessica Reichert headshot2.jpeg",
+        "hash": "small_Jessica_Reichert_headshot2_a78fd5b1a7",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 457,
+        "size": 29.71,
+        "path": null,
+        "url": "/uploads/small_Jessica_Reichert_headshot2_a78fd5b1a7.jpeg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": " Eric Rinehart",
+     "firstName": "Eric",
+     "lastName": "Rinehart",
+     "title": "ICJIA Board",
+     "body": "Eric Rinehart is the Lake County state’s attorney, serving as chief administrator for the prosecutor’s office. Prior to becoming Lake County state's attorney, Mr. Rinehart was the principal assistant for the Lake County Public Defender’s Office, where he represented approximately 100 defendants in felony cases and served as the lead attorney in 30 jury trials. He also trained assistant public defenders on trial and litigation tactics. Mr. Rinehart was the lead appellate counsel in successful oral arguments before the U.S. Seventh Circuit Court of Appeals as a Schopf & Weiss litigation associate. He is a member of the Lake County Bar Association & Criminal Law Committee, Illinois Public Defender Association, Lake County Coalition to Reduce Recidivism, and the North Suburban Legal Aid & Illinois Domestic Violence Coalition. Mr. Rinehart earned a bachelor's degree in political science at Knox College and a juris doctorate at the University of Chicago Law School.",
+     "unit": null,
+     "slug": "eric-rinehart",
+     "updated_at": "2023-04-05T15:34:23.380Z",
+     "published_at": "2023-04-05T14:55:27.208Z",
+     "affiliation": "board",
+     "sortField": "Rinehart",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/rinehart_920525794f.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_rinehart.jpg",
+        "hash": "thumbnail_rinehart_920525794f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 156,
+        "height": 156,
+        "size": 3.95,
+        "path": null,
+        "url": "/uploads/thumbnail_rinehart_920525794f.jpg"
+       },
+       "small": {
+        "name": "small_rinehart.jpg",
+        "hash": "small_rinehart_920525794f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 500,
+        "size": 23.13,
+        "path": null,
+        "url": "/uploads/small_rinehart_920525794f.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Scott Risolute",
+     "firstName": "Scott",
+     "lastName": "Risolute",
+     "title": "Acting Deputy General Counsel",
+     "body": "",
+     "unit": {
+      "title": "Office of General Counsel",
+      "shortName": "OGC",
+      "slug": "office-of-general-counsel",
+      "url": null
+     },
+     "slug": "scott-risolute",
+     "updated_at": "2021-05-04T14:40:32.716Z",
+     "published_at": "2021-05-04T14:40:32.361Z",
+     "affiliation": "staff",
+     "sortField": "Risolute",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Anna Lucia Rizzo ",
+     "firstName": "Anna Lucia",
+     "lastName": "Rizzo ",
+     "title": "R&A’s Center for Justice Research and Evaluation",
+     "body": "**Anna Lucia Rizzo** is a Research Fellow working on the evaluation of police co-responder programs. She is originally from Los Angeles, California. She received her BA in Criminology from DePaul University and a master’s degree from UC Irvine in Legal and Forensic Psychology. She has work and research experience in reentry, violence prevention, and behavioral health. She is a former intern for ICJIA’s Center for Violence Prevention and Intervention Research. ",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "anna-lucia-rizzo",
+     "updated_at": "2024-05-20T13:43:29.635Z",
+     "published_at": "2024-05-20T13:43:29.588Z",
+     "affiliation": "staff",
+     "sortField": "Rizzo ",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Headshot_Anna_3ac3cf040b.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Headshot_Anna.jpg",
+        "hash": "thumbnail_Headshot_Anna_3ac3cf040b",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 132,
+        "height": 156,
+        "size": 4.75,
+        "path": null,
+        "url": "/uploads/thumbnail_Headshot_Anna_3ac3cf040b.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Dawn Ruzich",
+     "firstName": "Dawn",
+     "lastName": "Ruzich",
+     "title": null,
+     "body": "Dawn Ruzich is the Executive Director of Business Development for Gateway Foundation’s Corrections Division. Prior to joining Gateway at the end of 2015, she served as the Director of Evaluation & Quality for the WestCare Foundation for eight years. She co-authored Community reentry after prison drug treatment: Learning from Sheridan Therapeutic Community Program participants (2011) and The Prevalence of Probable Post-Traumatic Stress Disorder and Psychiatric Problems in a Sample of Urban Jail Detainees (2013). Dawn holds a Master of Public Policy from The University of Chicago, where she graduated with honors.",
+     "unit": null,
+     "slug": "dawn-ruzich",
+     "updated_at": "2022-03-20T12:07:51.341Z",
+     "published_at": "2021-05-04T14:40:31.252Z",
+     "affiliation": "external",
+     "sortField": "Ruzich",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Luisa Salazar",
+     "firstName": "Luisa",
+     "lastName": "Salazar",
+     "title": "Grant Specialist",
+     "body": "",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "luisa-salazar",
+     "updated_at": "2021-05-04T14:40:30.898Z",
+     "published_at": "2021-05-04T14:40:30.729Z",
+     "affiliation": "staff",
+     "sortField": "Salazar",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Elizabeth Salisbury Afshar",
+     "firstName": "Elizabeth",
+     "lastName": "Afshar",
+     "title": null,
+     "body": "Elizabeth Salisbury-Afshar, MD, MPH is a physician certified in family medicine, addiction medicine and preventive medicine (public health). She is an expert in the opioid-related epidemiology, policy, public health intervention, and treatment. Past roles including serving as Medical Director Director of Behavioral Health Systems Baltimore and Medical Director of Behavioral Health at the Chicago Department of Public Health. Elizabeth’s main focus is supporting data-driven decision-making and disseminating evidence-based practice. Elizabeth currently serves as the Director of the Center for Multi-System Solutions to the Opioid Epidemic at American Institutes for Research (AIR). Elizabeth continues to see patients on a part-time basis and provides primary care and addiction treatment services at Heartland Alliance Health, a healthcare for the homeless provider.",
+     "unit": null,
+     "slug": "elizabeth-salisbury-afshar",
+     "updated_at": "2021-07-22T15:35:18.132Z",
+     "published_at": "2021-05-04T14:40:31.764Z",
+     "affiliation": "external",
+     "sortField": "Salisbury Afshar",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Janis Sayer",
+     "firstName": "Janis",
+     "lastName": "Sayer",
+     "title": "Research Fellow in the Center for justice Research and Evaluation",
+     "body": "Janis Sayer is a Research Fellow in the Center for justice Research and Evaluation working on the Chicago Youth Intervention Pathways evaluation. Janis has over 10 years of research and evaluation experience focusing primarily on behavioral health and public health topics. Previously, Janis held roles in policy and planning at the Chicago Department of Public Health and worked as a psychiatric social worker. Janis has a PhD in social work from University of Illinois at Chicago and a Master of Social Work from University of Pittsburgh. ",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "janis-sayer",
+     "updated_at": "2025-03-10T14:49:48.835Z",
+     "published_at": "2025-03-10T13:55:01.739Z",
+     "affiliation": "staff",
+     "sortField": "Sayer",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Janis_Sayer_4ea81fec22.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Janis Sayer.jpg",
+        "hash": "thumbnail_Janis_Sayer_4ea81fec22",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 195,
+        "height": 156,
+        "size": 6.15,
+        "path": null,
+        "url": "/uploads/thumbnail_Janis_Sayer_4ea81fec22.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Kyle Schlegel",
+     "firstName": "Kyle",
+     "lastName": "Schlegel",
+     "title": "Grant Specialist",
+     "body": "",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "kyle-schlegel",
+     "updated_at": "2021-05-04T14:40:32.692Z",
+     "published_at": "2021-05-04T14:40:32.345Z",
+     "affiliation": "staff",
+     "sortField": "Schlegel",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Christopher Schweda",
+     "firstName": "Christopher",
+     "lastName": "Schweda",
+     "title": "Web Developer",
+     "body": "",
+     "unit": {
+      "title": "Innovation and Digital Services",
+      "shortName": "IDS",
+      "slug": "innovation-and-digital-services",
+      "url": "/innovation-and-digital-services/"
+     },
+     "slug": "christopher-schweda",
+     "updated_at": "2022-12-03T17:36:59.319Z",
+     "published_at": "2021-05-04T14:40:30.476Z",
+     "affiliation": "staff",
+     "sortField": "Schweda",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Dennis Shaw",
+     "firstName": "Dennis",
+     "lastName": "Shaw",
+     "title": "Accountant",
+     "body": "",
+     "unit": {
+      "title": "Office of Fiscal Management",
+      "shortName": "OFM",
+      "slug": "office-of-fiscal-management",
+      "url": null
+     },
+     "slug": "dennis-shaw",
+     "updated_at": "2021-05-04T14:40:32.627Z",
+     "published_at": "2021-05-04T14:40:32.332Z",
+     "affiliation": "staff",
+     "sortField": "Shaw",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Annamaria Sirugo",
+     "firstName": "Annamaria",
+     "lastName": "Sirugo",
+     "title": "SFS Research Fellow",
+     "body": "Anna Sirugo is a Research Fellow with ICJIA’s Center for Victim Studies, where she works on the Safe from the Start program. Prior to joining ICJIA, Anna worked on the research team at City Year, a national education nonprofit, and as a Research Specialist with the Maternal and Child Health Epidemiology Unit at the Texas Department of State Health Services. She received a master’s degree in public health with a concentration in maternal and child health from the University of North Carolina at Chapel Hill.",
+     "unit": null,
+     "slug": "annamaria-sirugo",
+     "updated_at": "2026-03-17T13:33:46.930Z",
+     "published_at": "2026-03-17T13:33:46.878Z",
+     "affiliation": "staff",
+     "sortField": "Sirugo",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Erinne Smith",
+     "firstName": "Erinne",
+     "lastName": "Smith",
+     "title": "Research Assistant",
+     "body": "Erinne Smith is a research assistant in ICJIA Research & Analysis Unit’s Center for Victim Studies, working on the [IL HEALS program](https://ilheals.com/). Erinne has a bachelor's degree in sociology from Cornell College and a master's degree in sociology from Middle Tennessee State University. Her research interests include human trafficking, reproductive rights, social justice, data analysis, and sociological theory and she has a strong background in qualitative and quantitative analysis. Erinne’s prior research experience includes working with professors on topics such as reproductive rights and women serving life sentences.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "erinne-smith",
+     "updated_at": "2021-05-04T14:40:33.370Z",
+     "published_at": "2021-05-04T14:40:32.824Z",
+     "affiliation": "staff",
+     "sortField": "Smith",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Thomas E. Smith, Sr.",
+     "firstName": "Thomas",
+     "lastName": "Smith, Sr.",
+     "title": "Federal & State Grants Unit | Special Project Administrator",
+     "body": "Thomas E. Smith, Sr., is a strategic project administrator in the Federal & State Grants Unit. Prior to joining ICJIA, Thomas was vice president of the Proviso Lynden Council of Community Action Children and Family Service Division. Thomas has more than 20 years of experience working in the education, child welfare, and mental health communities serving in various roles from direct service provider to administrator. Thomas has experience in grant writing, program development, budgeting, and system management. Under system management and development, Thomas worked with the YMCA of Metropolitan Chicago to develop community-based grassroot programs and events. He also has worked in the mental health field as a service provider in the capacities of social worker and therapist and in program development in both non-profit and private sectors. \n",
+     "unit": null,
+     "slug": "thomas-e-smith-sr",
+     "updated_at": "2022-11-17T18:15:53.066Z",
+     "published_at": "2022-11-17T18:15:52.986Z",
+     "affiliation": "staff",
+     "sortField": "Smith, Sr. ",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Jaesok Son",
+     "firstName": "Jaesok",
+     "lastName": "Son",
+     "title": "Research Scientist",
+     "body": "Jaesok Son is a Research Scientist in the Center for Violence Prevention & Intervention Research. His research interests include the relation between the government and civil society and their cooperation in providing services such as crime prevention and welfare programs. Before joining ICJIA, he worked for the General Social Survey project. He received a Ph.D. in sociology from the University of Chicago.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "jaesok-son",
+     "updated_at": "2024-03-01T21:04:48.982Z",
+     "published_at": "2024-03-01T21:04:48.960Z",
+     "affiliation": "staff",
+     "sortField": "Son",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Mariyana T. Spyropoulos",
+     "firstName": "Mariyana ",
+     "lastName": "Spyropoulos",
+     "title": "ICJIA Board",
+     "body": "The Clerk of the Circuit Court is the front door to the criminal justice system, and Clerk Mariyana Spyropoulos has pledged to keep that door open to all by ensuring the office’s services are transparent, accountable and accessible. \n\nUpon taking office in December of 2024, Clerk Spyropoulos began her work to increase access to every community, to institute the highest ethical and professional standards and to improve service by expanding technology. As the daughter of immigrants, Clerk Spyropoulos strongly believes in supporting diverse and underserved populations navigating the justice system. \n\nClerk Spyropoulos grew up on Chicago's South Side, attended Chicago Public School and took an early interest in public service. She earned a law degree at the University of Illinois at Chicago and a Master of Business Administration from Loyola University Chicago. She is a former Cook County assistant state's attorney. \n\nClerk Spyropoulos’ passion for reforming government led her to win the election in 2010 as a commissioner of the Metropolitan Water Reclamation District of Greater Chicago, a $1.7-billion-dollar agency responsible for protecting our water environment through the collection and treatment of waste and stormwater throughout the region. She was first elected in 2010 and re-elected in 2016 and 2022. She served as board president from 2015 to 2019.\n\nWhile overseeing the district, Clerk Spyropoulos advanced cutting edge green technologies, transparency and fiscal responsibility. She was also a strong supporter of labor and veterans’ initiatives. \n\nClerk Spyropoulos maintained the district’s impressive AAA bond rating and introduced independent inspector general oversight while live-streaming board meetings to the public. Her work was recognized in 2017 with the Illinois Water Environment Association Public Official Award, in 2021 with the Public Service Award from the Water Environment Federation and in 2022 with the Alumni Public Service Award from the University of Illinois School of Law. \n",
+     "unit": null,
+     "slug": "mariyana-t-spyropoulos",
+     "updated_at": "2025-02-27T14:43:25.352Z",
+     "published_at": "2025-02-27T14:43:25.306Z",
+     "affiliation": "board",
+     "sortField": "Spyropoulos",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/Clerk_Mariyana_T_Spyropoulos_2a4eea418c.jpeg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Clerk Mariyana T. Spyropoulos.jpeg",
+        "hash": "thumbnail_Clerk_Mariyana_T_Spyropoulos_2a4eea418c",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "width": 125,
+        "height": 156,
+        "size": 5.87,
+        "path": null,
+        "url": "/uploads/thumbnail_Clerk_Mariyana_T_Spyropoulos_2a4eea418c.jpeg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Nancy Sullivan",
+     "firstName": "Nancy",
+     "lastName": "Sullivan",
+     "title": "Research Fellow",
+     "body": "Nancy Sullivan is an ICJIA research fellow. She will work exclusively on police-led deflection research. Prior to joining ICJIA, Nancy was a field coordinator at Treatment Alternatives for Safe Communities working on a juvenile justice program evaluation. She also worked for a background investigation and consulting company as a project manager and served as a research intern at the Loyola University Chicago Center for Criminal Justice. Nancy earned a master’s degree in criminology at Loyola University Chicago with a graduate certificate in public affairs and management.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "nancy-sullivan",
+     "updated_at": "2024-03-01T21:05:08.900Z",
+     "published_at": "2023-01-19T15:14:08.134Z",
+     "affiliation": "staff",
+     "sortField": "Sullivan",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Thomas Sumner",
+     "firstName": "Thomas",
+     "lastName": "Sumner",
+     "title": "Technical Assistance Provider",
+     "body": "",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "thomas-sumner",
+     "updated_at": "2021-05-04T14:40:32.570Z",
+     "published_at": "2021-05-04T14:40:32.323Z",
+     "affiliation": "staff",
+     "sortField": "Sumner",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Linda Taylor",
+     "firstName": "Linda",
+     "lastName": "Taylor",
+     "title": "Award Specialist",
+     "body": "",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "linda-taylor",
+     "updated_at": "2021-05-04T14:40:30.799Z",
+     "published_at": "2021-05-04T14:40:30.623Z",
+     "affiliation": "staff",
+     "sortField": "Taylor",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "University of Chicago Crime Lab",
+     "firstName": "University",
+     "lastName": "Lab",
+     "title": null,
+     "body": "The University of Chicago Crime Lab was launched in 2008 to use insights from basic science to help government agencies and non-profit organizations develop innovative new approaches to reducing violence, and work with them to test new innovations using randomized trials. The [University of Chicago Crime Lab is part of the University of Chicago Urban Labs](https://urbanlabs.uchicago.edu/).",
+     "unit": null,
+     "slug": "university-of-chicago-crime-lab",
+     "updated_at": "2021-06-30T20:33:45.224Z",
+     "published_at": "2021-05-04T14:40:31.685Z",
+     "affiliation": "external",
+     "sortField": "University",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Amanda L. Vasquez",
+     "firstName": "Amanda",
+     "lastName": "Vasquez",
+     "title": "Manager of the Center for Victim Studies",
+     "body": "Amanda L. Vasquez manages ICJIA’s Center for Victim Studies. She received her master’s degree in criminology, law, and justice, and a bachelor’s degree in applied psychology and criminal justice from the University of Illinois at Chicago (UIC). Amanda has over 15 years of research experience and has conducted research on victimization, with a focus on gender-based violence, victim service programming, and violence prevention. She is particularly interested in research approaches that involve partnering with communities and social service agencies to conduct program evaluations; other areas of interest include gender-based violence, underserved victim populations, and vicarious trauma.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "amanda-l-vasquez",
+     "updated_at": "2024-08-23T18:04:46.436Z",
+     "published_at": "2021-05-04T14:40:31.688Z",
+     "affiliation": "staff",
+     "sortField": "Vasquez",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Sameer Vohra",
+     "firstName": "Sameer",
+     "lastName": "Vohra",
+     "title": "ICJIA Board",
+     "body": "Sameer Vohra is the director of the Illinois Department of Public Health. He is a general pediatrician and cross-disciplinary leader in state and national health policy formulation. His recent focus has been on improving health outcomes in central and southern Illinois. An associate professor of Pediatrics, Public Health, Medical Humanities, and Law at the Southern Illinois University School of Medicine (SIU SOM), Dr. Vohra also serves as interim chair of the Children’s Mental Health Partnership.\n\nDr. Vohra serves on the IDPH Illinois State Board of Health, the Illinois Medicaid Advisory Committee, and the Governor’s Rural Affairs Council, and recently completed a term on the Illinois COVID-19 Response Fund Steering Committee. He previously served on national committees for the American Academy of Pediatrics, Association of American Medical Colleges, and American Medical Association, and on the Illinois State Medical Society and Chicago Medical Society Board of Trustees.  In 2020, Dr. Vohra was named a Presidential Leadership Scholar, selected by the George W. Bush Presidential Center, the Clinton Presidential Center, the George and Barbara Bush Foundation, and the LBJ Foundation. \n\nDr. Vohra completed a residency in pediatrics at the University of Chicago and earned a master’s degree in public policy from the University of Chicago. He holds a medical doctorate from SIU SOM, a juris doctorate from SIU School of Law, and a bachelor’s degree in political science and science in human culture from Northwestern University.\n\n  \n",
+     "unit": null,
+     "slug": "sameer-vohra",
+     "updated_at": "2023-04-05T15:33:46.701Z",
+     "published_at": "2023-04-05T15:33:46.669Z",
+     "affiliation": "board",
+     "sortField": "Vohra",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/download_6c1b0d6c84.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_download.jpg",
+        "hash": "thumbnail_download_6c1b0d6c84",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 156,
+        "height": 156,
+        "size": 4.85,
+        "path": null,
+        "url": "/uploads/thumbnail_download_6c1b0d6c84.jpg"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Jing Wang",
+     "firstName": "Jing",
+     "lastName": "Wang",
+     "title": "Senior Research Scientist",
+     "body": "Jing Wang is a Senior Research Scientist at the Center of Justice Research & Evaluation. Prior to her role at ICJIA, Jing served as a Policy Analyst at the City of Chicago, a Clinical Assistant Professor at the University of Illinois Chicago, and an Assistant Professor at California State Polytechnic University, Pomona. Additionally, Jing has fulfilled teaching and research responsibilities at Loyola University of Chicago and Arizona State University. Jing has more than 15 years of research experience in statistical analysis for public policy, public management, and program evaluation. Her work has resulted in the publication of research reports and academic journal articles in these fields. Jing received her Ph.D. in Public Administration & Policy from Arizona State University. ",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "jing-wang",
+     "updated_at": "2023-09-14T13:43:26.636Z",
+     "published_at": "2023-09-13T14:34:41.971Z",
+     "affiliation": "staff",
+     "sortField": "Wang",
+     "sortModifier": 100,
+     "headshot": {
+      "url": "/uploads/J_Wang_36144c661d.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_JWang.png",
+        "hash": "thumbnail_J_Wang_36144c661d",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 116,
+        "height": 156,
+        "size": 56.05,
+        "path": null,
+        "url": "/uploads/thumbnail_J_Wang_36144c661d.png"
+       }
+      }
+     }
+    },
+    {
+     "fullName": "Lauren Weisner",
+     "firstName": "Lauren",
+     "lastName": "Weisner",
+     "title": "Research Scientist",
+     "body": "Lauren Weisner is a Research Scientist in ICJIA’s Center for Violence Prevention and Intervention Research. Lauren has worked on a variety of projects, including an evaluation of the Pathway to Enterprise for Returning Citizens program and a statewide survey of police chiefs on naloxone administration. Her current work focuses on evaluation of the Restore, Reinvest, and Renew (R3) program. Prior to joining ICJIA, Lauren worked as a research assistant in Loyola University Chicago’s Center for Criminal Justice Research, Policy, and Practice. Lauren obtained a Master of Arts in criminal justice and criminology from Loyola University Chicago and a Bachelor of Science in psychology as well as criminal justice from Grand Valley State University. Her interests include applied criminal justice research, criminal justice policy, and program evaluation.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "lauren-weisner",
+     "updated_at": "2025-05-06T18:29:48.511Z",
+     "published_at": "2021-05-04T14:40:32.875Z",
+     "affiliation": "staff",
+     "sortField": "Weisner",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Cydney Wessel",
+     "firstName": "Cydney",
+     "lastName": "Wessel",
+     "title": "American Rescue Plan Act/Violence Prevention Program Manager",
+     "body": "Cydney Wessel is ICJIA's American Rescue Plan Act and Violence Prevention Program manager. Prior to joining ICJIA, Ms. Wessel  was the DeKalb County Youth Service Bureau, Inc., executive director. Ms. Wessel spent 25 years working for the Healthy Families America (HFA) program, an internationally recognized, evidence-based, in-home family support program. She was instrumental in ensuring HFA was designated as a proven and effective model by the U.S. Department of Health and Human Services leading to a nationwide expansion of services through the federal Maternal, Infant and Early Childhood Home Visiting Program.  Ms. Wessel earned a master of social work with a focus on child and family therapy and administration at the University of Wisconsin Helen Bader School of Social Work and a master of business administration at Florida Gulf Coast University.\n\n",
+     "unit": null,
+     "slug": "cydney-wessel",
+     "updated_at": "2022-07-12T16:00:40.307Z",
+     "published_at": "2022-07-12T16:00:40.284Z",
+     "affiliation": "staff",
+     "sortField": "Wessel",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Katherine Wilson McCoy",
+     "firstName": "Katherine",
+     "lastName": "Wilson McCoy",
+     "title": "Research Fellow, Center for Justice Research and Evaluation",
+     "body": "Katherine Wilson McCoy is a Research Fellow in the Center for Justice Research and Evaluation. She has research experience in areas such as racial disparities in the death penalty, evidence-based policing practices, and public-private partnerships in emergency management.  Katherine has been awarded the 2024 Academy of Criminal Justice Sciences Doctoral Summit Fellowship and the Association for Public Policy Analysis and Management Equity and Inclusion Fellowship. She earned an M.S. in Criminology and Criminal Justice from Florida Atlantic University, B.A. in Criminology from the University of South Florida. She is a doctoral candidate in Public Affairs at the University of Central Florida, focusing on criminology, social equity, and police-citizen interactions.",
+     "unit": {
+      "title": "Research & Analysis Unit",
+      "shortName": "R&A",
+      "slug": "research-and-analysis-unit",
+      "url": "/researchhub/"
+     },
+     "slug": "katherine-wilson-mc-coy",
+     "updated_at": "2025-03-10T14:04:26.388Z",
+     "published_at": "2025-01-27T14:43:32.986Z",
+     "affiliation": "staff",
+     "sortField": "Wilson",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Stacey Woods",
+     "firstName": "Stacey",
+     "lastName": "Woods",
+     "title": "Grant Specialist",
+     "body": "",
+     "unit": {
+      "title": "Federal and State Grants Unit",
+      "shortName": "FSGU",
+      "slug": "federal-and-state-grants-unit",
+      "url": "/grants/"
+     },
+     "slug": "stacey-woods",
+     "updated_at": "2021-05-04T14:40:32.260Z",
+     "published_at": "2021-05-04T14:40:31.811Z",
+     "affiliation": "staff",
+     "sortField": "Woods",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "Ming Xie",
+     "firstName": "Ming",
+     "lastName": "Xie",
+     "title": "Programmer Analyst",
+     "body": "",
+     "unit": {
+      "title": "Innovation and Digital Services",
+      "shortName": "IDS",
+      "slug": "innovation-and-digital-services",
+      "url": "/innovation-and-digital-services/"
+     },
+     "slug": "ming-xie",
+     "updated_at": "2022-12-03T17:37:20.999Z",
+     "published_at": "2021-05-04T14:40:30.912Z",
+     "affiliation": "staff",
+     "sortField": "Xie",
+     "sortModifier": 100,
+     "headshot": null
+    },
+    {
+     "fullName": "James Yuan",
+     "firstName": "James",
+     "lastName": "Yuan",
+     "title": "Programmer Analyst",
+     "body": "",
+     "unit": {
+      "title": "Innovation and Digital Services",
+      "shortName": "IDS",
+      "slug": "innovation-and-digital-services",
+      "url": "/innovation-and-digital-services/"
+     },
+     "slug": "james-yuan",
+     "updated_at": "2022-12-03T17:36:49.708Z",
+     "published_at": "2021-05-04T14:40:30.909Z",
+     "affiliation": "staff",
+     "sortField": "Yuan",
+     "sortModifier": 100,
+     "headshot": null
+    }
+   ]
+  }
+ }
+}

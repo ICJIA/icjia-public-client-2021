@@ -1,0 +1,140 @@
+{
+ "request": "POST https://researchhub.icjia-api.cloud/graphql",
+ "body": "{\"query\":\"{\\n      articles (sort: \\\"date:desc\\\", limit: 5, where: {status: \\\"published\\\", hideFromBanner_ne: true}) {\\n        id\\n        title\\n        status\\n       slug\\n        thumbnail\\n        hideFromBanner\\n       splash\\n       createdAt\\n        abstract\\n        authors \\n        slug\\n        date\\n        createdAt\\n      }\\n    }\"}",
+ "data": {
+  "data": {
+   "articles": [
+    {
+     "id": "6ab3fe3f9bc2f4082863a1bc",
+     "title": "Perspectives of Employers of Illinois Prison Work Release Participants: An Exploratory Study",
+     "status": "published",
+     "slug": "perspectives-of-employers-of-illinois-prison-work-release-participants-an-exploratory-study",
+     "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+     "hideFromBanner": null,
+     "splash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+     "createdAt": "2026-09-23T16:28:47.530Z",
+     "abstract": "Prison work release programs allow those nearing the end of their sentences to work in private businesses in the community to improve reintegration, earn wages, and reduce recidivism. However, little is known about the experiences and perspectives of employers who manage work release program participants. We conducted a small, qualitative study with seven employers of Illinois work release participants to explore their perspectives on Illinois’s work release program and to gather information to guide future evaluation efforts. We asked interviewees about their views on relationships with program participants, motivations for collaboration or partnership, and other procedural or program-level practices. Our exploratory research revealed a need for different methods and sample groups to understand employment matching and placement, participant screening, communication strategies, and general policies or procedures at both the site-specific and program-wide levels. Although limited by its small sample size and recruitment methods, our study presents a collection of valuable and under-explored perspectives from employers of Illinois work release participants. ",
+     "authors": [
+      {
+       "title": "Ryan Maranville",
+       "description": "Ryan Maranville is a Research Scientist in the Center for Justice Research and Evaluation"
+      },
+      {
+       "title": "Ellie Borgstrom",
+       "description": "Ellie Borstrom is a Research Scientist in the Center for Justice Research and Evaluation"
+      },
+      {
+       "title": "Jessica Reichert",
+       "description": "Jessica Reichert is a Senior Research Scientist and Manager of the Center for Justice Research and Evaluation"
+      }
+     ],
+     "date": "2026-10-30T00:00:00.000Z"
+    },
+    {
+     "id": "6a569fd89bc2f4082863a1a8",
+     "title": "A Summary of Findings From an Evaluation of a Post-Overdose Outreach and Linkage to Care Program in Illinois",
+     "status": "published",
+     "slug": "a-summary-of-findings-from-an-evaluation-of-a-post-overdose-outreach-and-linkage-to-care-program-in-illinois",
+     "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+     "hideFromBanner": null,
+     "splash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+     "createdAt": "2026-07-14T20:45:12.501Z",
+     "abstract": "Post-overdose programs provide harm reduction services and linkages to substance use disorder treatment for individuals who have experienced a non-fatal drug overdose. We conducted a process evaluation of a post-overdose program implemented by a nonprofit in southern Illinois that served 45 participants over the 2-year study period. We used a mixed-methods approach, including a field visit with observations; group discussions with staff; interviews with program staff (n= 3), stakeholders (n = 4), and participants (n = 5); and an analysis of program data. This evaluation assessed program implementation, participant experiences, and service delivery. Some staff reported program challenges, including staffing issues and limited collaboration with stakeholders. However, participants reported strong connections with program staff, who were able to refer them to multiple services. ",
+     "authors": [
+      {
+       "title": "Gabriella DeMartinis",
+       "description": "Gabriella DeMartinis is a former Research Fellow in the Center for Justice Research and Evaluation."
+      },
+      {
+       "title": "Jessica Reichert",
+       "description": "Jessica Reichert is the Manager of the Center for Justice Research and Evaluation."
+      },
+      {
+       "title": "Ryan Maranville",
+       "description": "Ryan Maranville is a Research Scientist in the Center for Justice Research and Evaluation."
+      },
+      {
+       "title": "Emilee Green",
+       "description": "Emilee Green is a Research Analyst in the Center for Justice Research and Evaluation."
+      }
+     ],
+     "date": "2026-08-21T00:00:00.000Z"
+    },
+    {
+     "id": "69b07ba3035ff60e84b7d864",
+     "title": "Police Officers' Attitudes Toward People Who Use Drugs and Support for Deflection Programs",
+     "status": "published",
+     "slug": "police-officers-stigmatizing-attitudes-toward-people-who-use-drugs--implications-for-support-of-deflection",
+     "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+     "hideFromBanner": null,
+     "splash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+     "createdAt": "2026-03-10T20:14:27.190Z",
+     "abstract": "Police deflection programs represent a promising public health strategy for addressing substance use disorders (SUDs) and diverting people who use drugs (PWUD) from the criminal legal system. These programs offer support to individuals frequently encountered by law enforcement, connecting them with treatment and resources. This exploratory study investigated the relationship between police officers' stigma towards PWUD and their support for the principles of deflection programs. We surveyed 248 officers from Illinois police departments, measuring stigma using established constructs of blame, distrust, fear, and shame. We examined the association between these stigmatizing attitudes and officer support for key deflection principles: access to treatment, utilization of medications for SUDs, and the potential for resource-saving solutions for law enforcement. Our findings around the relationship between stigma and support for deflection programs were mixed. While officers holding more stigmatizing views based on fear and shame were less likely to endorse addressing drug-related crime through treatment and support, officers exhibiting blame and certain aspects of distrust were more likely to support deflection. These nuanced results underscore the critical need for further research into the multifaceted relationship between stigmatizing attitudes of police officers and their willingness to embrace deflection strategies. Understanding these dynamics can help effectively implement and optimize deflection programs, which have been shown to enhance public safety and improve public health outcomes.",
+     "authors": [
+      {
+       "title": "Jessica Reichert",
+       "description": "Jessica Reichert is a Senior Research Scientist and Manager of the Center for Justice Research and Evaluation at ICJIA."
+      },
+      {
+       "title": "Kaitlin Martins",
+       "description": "Kaitlin Martins was a Research Project Coordinator at Rhode Island Hospital."
+      },
+      {
+       "title": "Bruce Taylor",
+       "description": "Bruce Taylor is a Senior Fellow with NORC's Public Health Department at the University of Chicago."
+      },
+      {
+       "title": "Brandon del Pozo",
+       "description": "Brandon del Pozo is a Research Scientist at Rhode Island Hospital and Assistant Professor at The Warren Alpert Medical School of Brown University."
+      },
+      {
+       "title": "Jing Wang",
+       "description": "Jing Wang is a Senior Research Scientist in the Center for Justice Research and Evaluation at ICJIA."
+      }
+     ],
+     "date": "2026-08-14T00:00:00.000Z"
+    },
+    {
+     "id": "6a3c105a9bc2f4082863a19a",
+     "title": "Criminal History Record Checks in Federally Assisted Housing Applications: 2025 Report",
+     "status": "published",
+     "slug": "criminal-history-record-checks-in-federally-assisted-housing-applications-2025-report",
+     "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+     "hideFromBanner": null,
+     "splash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+     "createdAt": "2026-06-24T17:14:02.089Z",
+     "abstract": "Section 8.10a of the Housing Authorities Act requires all Illinois public housing programs to collect and report to the Illinois Criminal Justice Information Authority (ICJIA) data on an annual basis (310 ILCS 10/8.10a). This report covers the 2025 calendar year and presents information provided to ICJIA by public housing authorities.",
+     "authors": [
+      {
+       "title": "Ryan Maranville",
+       "description": "Ryan Maranville is a Research Scientist in the Center for Justice Research and Evaluation."
+      },
+      {
+       "title": "Jessica Reichert",
+       "description": "Jessica Reichert is a Senior Research Scientist and Manager of the Center for Justice Research and Evaluation."
+      }
+     ],
+     "date": "2026-07-16T00:00:00.000Z"
+    },
+    {
+     "id": "6a43db139bc2f4082863a19d",
+     "title": "Firearm Prohibitors and Records Improvement Task Force 2026 Report",
+     "status": "published",
+     "slug": "firearm-prohibitors-and-records-improvement-task-force-2026-report",
+     "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+     "hideFromBanner": null,
+     "splash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+     "createdAt": "2026-06-30T15:04:51.174Z",
+     "abstract": "The Illinois Criminal Justice Information Act, 20 ILCS 3930/7.9, created the Firearm Prohibitors and Records Improvement Task Force. The Task Force is charged with identifying, reviewing, and addressing gaps in firearm prohibitor reporting. An annual report is to be submitted to the Illinois General Assembly until 2027.",
+     "authors": [
+      {
+       "title": "Firearm Prohibitors and Records Improvement Task Force",
+       "description": "The Firearm Prohibitors and Records Improvement Task Force is comprised of state leaders mandated through 20 ILCS 3930/7.9."
+      }
+     ],
+     "date": "2026-06-30T00:00:00.000Z"
+    }
+   ]
+  }
+ }
+}

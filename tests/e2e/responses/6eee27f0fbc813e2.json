@@ -1,0 +1,84 @@
+{
+ "request": "POST https://agency.icjia-api.cloud/graphql",
+ "body": "{\"query\":\"\\n  query post($slug: String!) {\\n    posts(where: { slug: $slug }) {\\n      id\\n      title\\n      slug\\n      summary\\n      showTOC\\n      body\\n      dateOverride\\n      created_at\\n      updated_at\\n      hideSplash\\n      category\\n      published_at\\n      attachmentLabel\\n      attachments {\\n        updated_at\\n        created_at\\n        size\\n        name\\n        ext\\n        url\\n      }\\n      meetings {\\n        title\\n        slug\\n      }\\n      grants {\\n        title\\n        slug\\n      }\\n      programs {\\n        title\\n        slug\\n      }\\n      posts {\\n        title\\n        slug\\n      }\\n      biographies {\\n        title: fullName\\n        slug\\n      }\\n      events {\\n        title: name\\n        slug\\n      }\\n      tags(sort: \\\"title:asc\\\") {\\n        title\\n        slug\\n      }\\n      splash {\\n        caption\\n        alternativeText\\n        url\\n        formats\\n      }\\n    }\\n  }\\n\",\"variables\":{\"slug\":\"grant-opportunity-apply-now-for-victims-of-crime-act-funding\"}}",
+ "data": {
+  "data": {
+   "posts": [
+    {
+     "id": "239",
+     "title": "Victims of Crime Act Funding Opportunity - Apply now",
+     "slug": "grant-opportunity-apply-now-for-victims-of-crime-act-funding",
+     "summary": "Apply now for grants to support victim-centered legal assistance, court-appointed special advocates, and trauma recovery centers.\n",
+     "showTOC": false,
+     "body": "Apply now for grants to provide victim services in three areas. Almost $11 million in Victims of Crime Act Funding is available to support organizations providing: \n\n-Legal Assistance for Victims of Crime\n\n-Court-Appointed Special Advocates\n\n-Trauma Recovery Center services.\n\nThis opportunity is designed to improve access to essential victim services, strengthen coordinated service delivery, and promote the safety, stability, and recovery of individuals impacted by crime.\n\nApply by 5 p.m. on January 6, 2027.\n\n[View the Notice of Funding Opportunity >>](https://icjia.illinois.gov/grants/funding/)\n\n",
+     "dateOverride": "2026-12-07",
+     "created_at": "2026-12-07T22:05:13.886Z",
+     "updated_at": "2026-12-07T22:13:42.243Z",
+     "hideSplash": false,
+     "category": "news",
+     "published_at": "2026-12-07T22:13:26.877Z",
+     "attachmentLabel": "Attachments",
+     "attachments": [],
+     "meetings": [],
+     "grants": [],
+     "programs": [],
+     "posts": [],
+     "biographies": [],
+     "events": [],
+     "tags": [],
+     "splash": {
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/VOCA_NOFO_Website_1_b1c80c9855.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_VOCA NOFO (Website) (1).png",
+        "hash": "thumbnail_VOCA_NOFO_Website_1_b1c80c9855",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 26.9,
+        "path": null,
+        "url": "/uploads/thumbnail_VOCA_NOFO_Website_1_b1c80c9855.png"
+       },
+       "large": {
+        "name": "large_VOCA NOFO (Website) (1).png",
+        "hash": "large_VOCA_NOFO_Website_1_b1c80c9855",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 161.45,
+        "path": null,
+        "url": "/uploads/large_VOCA_NOFO_Website_1_b1c80c9855.png"
+       },
+       "medium": {
+        "name": "medium_VOCA NOFO (Website) (1).png",
+        "hash": "medium_VOCA_NOFO_Website_1_b1c80c9855",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 111.64,
+        "path": null,
+        "url": "/uploads/medium_VOCA_NOFO_Website_1_b1c80c9855.png"
+       },
+       "small": {
+        "name": "small_VOCA NOFO (Website) (1).png",
+        "hash": "small_VOCA_NOFO_Website_1_b1c80c9855",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 65.47,
+        "path": null,
+        "url": "/uploads/small_VOCA_NOFO_Website_1_b1c80c9855.png"
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}
