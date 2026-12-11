@@ -92,7 +92,7 @@ const PICKS = {
 // Meeting notices carry Webex passwords. They are public on the site, but
 // secret scanners flag them, and the tests do not need them.
 const redact = (text) =>
-  text && text.replace(/(Password:\s*)\S+/gi, "$1REDACTED");
+  text && text.replace(/(Password:\s*|password is\s+)[^\s)]+/gi, "$1REDACTED");
 
 const getJson = async (url) => {
   const res = await fetch(url);

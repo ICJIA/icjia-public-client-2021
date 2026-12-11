@@ -91,3 +91,6 @@ test_*.mjs
 
 # agent / tooling scratch (screenshots, lighthouse reports, probe scripts)
 scripts/output/
+
+# Playwright test build (npm run e2e:build)
+tests/e2e/.dist/

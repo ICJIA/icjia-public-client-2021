@@ -1,0 +1,1286 @@
+{
+ "request": "POST https://agency.icjia-api.cloud/graphql",
+ "body": "{\"query\":\"\\n  query Home(\\n    # $now: String!\\n    # $eventLimit: Int!\\n    $postLimit: Int!\\n    $meetingLimit: Int!\\n    $fundingLimit: Int!\\n    $employmentLimit: Int!\\n  ) {\\n    home {\\n      homeBanner {\\n        id\\n        bannerText\\n        bannerColor\\n        whiteText\\n        dismissable\\n      }\\n      homeCarousel {\\n        title\\n        slide {\\n          title\\n          teaser\\n          grayscale\\n          tint\\n          opacity\\n          image {\\n            formats\\n            url\\n          }\\n        }\\n      }\\n\\n      clickThroughBoxes {\\n        title\\n        url\\n        teaser\\n        icon\\n        datePosted\\n      }\\n    }\\n\\n    # fundingEvents: grants(\\n    #   limit: $eventLimit\\n    #   where: { end_gte: $now }\\n    #   sort: \\\"start:asc\\\"\\n    # ) {\\n    #   id\\n    #   published_at\\n    #   title\\n    #   start\\n    #   end\\n    #   summary\\n    #   slug\\n    #   category\\n    # }\\n\\n    # meetingEvents: meetings(\\n    #   limit: $eventLimit\\n    #   where: { end_gte: $now }\\n    #   sort: \\\"start:asc\\\"\\n    # ) {\\n    #   id\\n    #   published_at\\n    #   title\\n    #   start\\n    #   end\\n    #   summary\\n    #   slug\\n    #   category\\n    # }\\n\\n    # communityEvents: events(\\n    #   limit: $eventLimit\\n    #   where: { category: \\\"community\\\", end_gte: $now }\\n    #   sort: \\\"start:asc\\\"\\n    # ) {\\n    #   name\\n    #   slug\\n    #   summary\\n    #   start\\n    #   category\\n    #   end\\n    #   published_at\\n    # }\\n\\n    # trainingEvents: events(\\n    #   limit: $eventLimit\\n    #   where: { category: \\\"training\\\", end_gte: $now }\\n    #   sort: \\\"start:asc\\\"\\n    # ) {\\n    #   name\\n    #   slug\\n    #   summary\\n    #   start\\n    #   category\\n    #   end\\n    #   published_at\\n    # }\\n\\n    featured: posts(\\n      sort: \\\"published_at:desc\\\"\\n      limit: 3\\n      where: { isFeatured: true }\\n    ) {\\n      id\\n      title\\n      slug\\n      summary\\n      created_at\\n      updated_at\\n      published_at\\n      dateOverride\\n      isFeatured\\n      splash {\\n        url\\n        formats\\n      }\\n    }\\n\\n    posts(sort: \\\"published_at:desc\\\", limit: $postLimit) {\\n      id\\n      title\\n      slug\\n      summary\\n      created_at\\n      updated_at\\n      published_at\\n      dateOverride\\n      category\\n      tags(sort: \\\"title:asc\\\") {\\n        title\\n        slug\\n      }\\n      splash {\\n        url\\n        formats\\n      }\\n    }\\n\\n    meetings(sort: \\\"end:desc\\\", limit: $meetingLimit) {\\n      id\\n      title\\n      summary\\n      isCancelled\\n      slug\\n      start\\n      end\\n      created_at\\n      updated_at\\n      published_at\\n    }\\n\\n    jobs(sort: \\\"published_at:desc\\\", limit: $employmentLimit) {\\n      title\\n      slug\\n      start\\n      end\\n      category\\n      summary\\n      published_at\\n    }\\n\\n    grants(sort: \\\"start:desc\\\", limit: $fundingLimit) {\\n      id\\n      title\\n      slug\\n      summary\\n      start\\n      category\\n      published_at\\n      end\\n      tags(sort: \\\"title:asc\\\") {\\n        title\\n        slug\\n      }\\n    }\\n  }\\n\",\"variables\":{\"now\":\"2026-12-10T18:00:00.086Z\",\"eventLimit\":3,\"postLimit\":15,\"fundingLimit\":5,\"meetingLimit\":5,\"employmentLimit\":3}}",
+ "data": {
+  "data": {
+   "home": {
+    "homeBanner": null,
+    "homeCarousel": {
+     "title": "Illinois Criminal Justice Information Authority",
+     "slide": [
+      {
+       "title": "Illinois Criminal Justice Information Authority ",
+       "teaser": "Created in 1983, the Illinois Criminal Justice Information Authority (ICJIA) is a state agency dedicated to improving the administration of criminal justice. ICJIA works to ensure the criminal justice system in Illinois is efficient, effective, and equitable.",
+       "grayscale": true,
+       "tint": "blue lighten-3",
+       "opacity": 0.3,
+       "image": {
+        "formats": {
+         "thumbnail": {
+          "name": "thumbnail_chicago-splash-alternate.jpg",
+          "hash": "thumbnail_chicago_splash_alternate_558ab4b6fc",
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "width": 234,
+          "height": 156,
+          "size": 13.79,
+          "path": null,
+          "url": "/uploads/thumbnail_chicago_splash_alternate_558ab4b6fc.jpg"
+         },
+         "large": {
+          "name": "large_chicago-splash-alternate.jpg",
+          "hash": "large_chicago_splash_alternate_558ab4b6fc",
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "width": 1000,
+          "height": 667,
+          "size": 154.17,
+          "path": null,
+          "url": "/uploads/large_chicago_splash_alternate_558ab4b6fc.jpg"
+         },
+         "medium": {
+          "name": "medium_chicago-splash-alternate.jpg",
+          "hash": "medium_chicago_splash_alternate_558ab4b6fc",
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "width": 750,
+          "height": 500,
+          "size": 97.53,
+          "path": null,
+          "url": "/uploads/medium_chicago_splash_alternate_558ab4b6fc.jpg"
+         },
+         "small": {
+          "name": "small_chicago-splash-alternate.jpg",
+          "hash": "small_chicago_splash_alternate_558ab4b6fc",
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "width": 500,
+          "height": 333,
+          "size": 49.02,
+          "path": null,
+          "url": "/uploads/small_chicago_splash_alternate_558ab4b6fc.jpg"
+         }
+        },
+        "url": "/uploads/chicago_splash_alternate_558ab4b6fc.jpg"
+       }
+      },
+      {
+       "title": "Illinois Criminal Justice Information Authority",
+       "teaser": "Created in 1983, the Illinois Criminal Justice Information Authority (ICJIA) is a state agency dedicated to improving the administration of criminal justice. ICJIA works to ensure the criminal justice system in Illinois is efficient, effective, and equitable.",
+       "grayscale": true,
+       "tint": "blue lighten-3",
+       "opacity": 0.3,
+       "image": {
+        "formats": {
+         "thumbnail": {
+          "name": "thumbnail_chicago-03-min.jpg",
+          "hash": "thumbnail_chicago_03_min_1e3b12dc06",
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "width": 195,
+          "height": 156,
+          "size": 6.87,
+          "path": null,
+          "url": "/uploads/thumbnail_chicago_03_min_1e3b12dc06.jpg"
+         },
+         "large": {
+          "name": "large_chicago-03-min.jpg",
+          "hash": "large_chicago_03_min_1e3b12dc06",
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "width": 1000,
+          "height": 800,
+          "size": 134.69,
+          "path": null,
+          "url": "/uploads/large_chicago_03_min_1e3b12dc06.jpg"
+         },
+         "medium": {
+          "name": "medium_chicago-03-min.jpg",
+          "hash": "medium_chicago_03_min_1e3b12dc06",
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "width": 750,
+          "height": 600,
+          "size": 80.73,
+          "path": null,
+          "url": "/uploads/medium_chicago_03_min_1e3b12dc06.jpg"
+         },
+         "small": {
+          "name": "small_chicago-03-min.jpg",
+          "hash": "small_chicago_03_min_1e3b12dc06",
+          "ext": ".jpg",
+          "mime": "image/jpeg",
+          "width": 500,
+          "height": 400,
+          "size": 39.56,
+          "path": null,
+          "url": "/uploads/small_chicago_03_min_1e3b12dc06.jpg"
+         }
+        },
+        "url": "/uploads/chicago_03_min_1e3b12dc06.jpg"
+       }
+      }
+     ]
+    },
+    "clickThroughBoxes": [
+     {
+      "title": "Request Grant Status",
+      "url": "/forms/grant-status/",
+      "teaser": "Request the status of your grant here.",
+      "icon": "mdi-people",
+      "datePosted": "2023-11-29"
+     },
+     {
+      "title": "Subscribe",
+      "url": "https://visitor.r20.constantcontact.com/manage/optin?v=001MqUcqqvjwLCJXlLMSWbTe3zHHmEQgFeBuHvBcJWTbwgrxFbDSGx4HSUPpI6DJWMUPgbljtLxffqIcGFTgCnr-auak88ybvRxpoJlTMGPtZs%3D",
+      "teaser": "Subscribe to the CJ Dispatch to get the latest Illinois Criminal Justice Information Authority research, grant opportunities, and other news delivered to your inbox!",
+      "icon": "mdi-pending-actions",
+      "datePosted": "2021-08-31"
+     },
+     {
+      "title": "Technical Assistance",
+      "url": "/grants/technical-assistance/",
+      "teaser": "Find out how to apply for ICJIA funding.",
+      "icon": "mdi-account-balance",
+      "datePosted": "2021-10-06"
+     }
+    ]
+   },
+   "featured": [
+    {
+     "id": "199",
+     "title": "Assessing the Quality and Completeness of InfoNet System Victim Service Data",
+     "slug": "assessing-the-quality-and-completeness-of-info-net-system-victim-service-data",
+     "summary": "While complete data is vital for funding and policy decisions, the sensitive nature of victim support makes data entry a unique challenge for providers.",
+     "created_at": "2026-02-17T21:57:57.238Z",
+     "updated_at": "2026-10-29T17:32:37.536Z",
+     "published_at": "2026-10-29T17:32:37.460Z",
+     "dateOverride": "2026-10-29",
+     "isFeatured": true,
+     "splash": {
+      "url": "/uploads/Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Copy of Copy of CC Police deflection (Website) (3).png",
+        "hash": "thumbnail_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 33.69,
+        "path": null,
+        "url": "/uploads/thumbnail_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1.png"
+       },
+       "large": {
+        "name": "large_Copy of Copy of CC Police deflection (Website) (3).png",
+        "hash": "large_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 309.2,
+        "path": null,
+        "url": "/uploads/large_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1.png"
+       },
+       "medium": {
+        "name": "medium_Copy of Copy of CC Police deflection (Website) (3).png",
+        "hash": "medium_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 200.19,
+        "path": null,
+        "url": "/uploads/medium_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1.png"
+       },
+       "small": {
+        "name": "small_Copy of Copy of CC Police deflection (Website) (3).png",
+        "hash": "small_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 107.5,
+        "path": null,
+        "url": "/uploads/small_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1.png"
+       }
+      }
+     }
+    }
+   ],
+   "posts": [
+    {
+     "id": "239",
+     "title": "Victims of Crime Act Funding Opportunity - Apply now",
+     "slug": "grant-opportunity-apply-now-for-victims-of-crime-act-funding",
+     "summary": "Apply now for grants to support victim-centered legal assistance, court-appointed special advocates, and trauma recovery centers.\n",
+     "created_at": "2026-12-07T22:05:13.886Z",
+     "updated_at": "2026-12-07T22:13:42.243Z",
+     "published_at": "2026-12-07T22:13:26.877Z",
+     "dateOverride": "2026-12-07",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/VOCA_NOFO_Website_1_b1c80c9855.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_VOCA NOFO (Website) (1).png",
+        "hash": "thumbnail_VOCA_NOFO_Website_1_b1c80c9855",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 26.9,
+        "path": null,
+        "url": "/uploads/thumbnail_VOCA_NOFO_Website_1_b1c80c9855.png"
+       },
+       "large": {
+        "name": "large_VOCA NOFO (Website) (1).png",
+        "hash": "large_VOCA_NOFO_Website_1_b1c80c9855",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 161.45,
+        "path": null,
+        "url": "/uploads/large_VOCA_NOFO_Website_1_b1c80c9855.png"
+       },
+       "medium": {
+        "name": "medium_VOCA NOFO (Website) (1).png",
+        "hash": "medium_VOCA_NOFO_Website_1_b1c80c9855",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 111.64,
+        "path": null,
+        "url": "/uploads/medium_VOCA_NOFO_Website_1_b1c80c9855.png"
+       },
+       "small": {
+        "name": "small_VOCA NOFO (Website) (1).png",
+        "hash": "small_VOCA_NOFO_Website_1_b1c80c9855",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 65.47,
+        "path": null,
+        "url": "/uploads/small_VOCA_NOFO_Website_1_b1c80c9855.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "237",
+     "title": "Restore, Reinvest, and Renew (R3) Cohort One Scale and Reach Report",
+     "slug": "restore-reinvest-and-renew-r3-cohort-one-scale-and-reach-report",
+     "summary": "R3 funds community organizations to deliver civil legal aid, economic development, reentry, violence prevention, and youth development services. ",
+     "created_at": "2026-11-20T20:12:17.872Z",
+     "updated_at": "2026-11-23T18:21:32.806Z",
+     "published_at": "2026-11-23T18:21:32.623Z",
+     "dateOverride": "2026-11-23",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/R3_web_3cc307a66f.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_R3 web.png",
+        "hash": "thumbnail_R3_web_3cc307a66f",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 57.42,
+        "path": null,
+        "url": "/uploads/thumbnail_R3_web_3cc307a66f.png"
+       },
+       "large": {
+        "name": "large_R3 web.png",
+        "hash": "large_R3_web_3cc307a66f",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 705.07,
+        "path": null,
+        "url": "/uploads/large_R3_web_3cc307a66f.png"
+       },
+       "medium": {
+        "name": "medium_R3 web.png",
+        "hash": "medium_R3_web_3cc307a66f",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 420.74,
+        "path": null,
+        "url": "/uploads/medium_R3_web_3cc307a66f.png"
+       },
+       "small": {
+        "name": "small_R3 web.png",
+        "hash": "small_R3_web_3cc307a66f",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 204.29,
+        "path": null,
+        "url": "/uploads/small_R3_web_3cc307a66f.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "238",
+     "title": "GRANT OPPORTUNITY: Police Deflection ",
+     "slug": "grant-opportunity-police-deflection",
+     "summary": "Apply now for grants to create a collaborative police deflection program in your community.",
+     "created_at": "2026-11-20T20:41:50.496Z",
+     "updated_at": "2026-11-20T20:41:53.533Z",
+     "published_at": "2026-11-20T20:41:53.471Z",
+     "dateOverride": "2026-11-20",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/Defection_NOFO_web_7777375f56.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Defection NOFO web.png",
+        "hash": "thumbnail_Defection_NOFO_web_7777375f56",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 27.73,
+        "path": null,
+        "url": "/uploads/thumbnail_Defection_NOFO_web_7777375f56.png"
+       },
+       "large": {
+        "name": "large_Defection NOFO web.png",
+        "hash": "large_Defection_NOFO_web_7777375f56",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 158.81,
+        "path": null,
+        "url": "/uploads/large_Defection_NOFO_web_7777375f56.png"
+       },
+       "medium": {
+        "name": "medium_Defection NOFO web.png",
+        "hash": "medium_Defection_NOFO_web_7777375f56",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 110.98,
+        "path": null,
+        "url": "/uploads/medium_Defection_NOFO_web_7777375f56.png"
+       },
+       "small": {
+        "name": "small_Defection NOFO web.png",
+        "hash": "small_Defection_NOFO_web_7777375f56",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 67.34,
+        "path": null,
+        "url": "/uploads/small_Defection_NOFO_web_7777375f56.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "236",
+     "title": "Illinois Domestic Violence Fatality Review Committee: 2026 Biennial Report",
+     "slug": "illinois-domestic-violence-fatality-review-committee-2026-biennial-report",
+     "summary": "The Illinois Domestic Violence Fatality Review Committee examines domestic violence fatality and near-fatality cases to develop policy and practice recommendations aimed at preventing future deaths. ",
+     "created_at": "2026-11-18T19:17:02.250Z",
+     "updated_at": "2026-11-18T19:17:05.838Z",
+     "published_at": "2026-11-18T19:17:05.758Z",
+     "dateOverride": "2026-11-18",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/DVFRC_web_04569a8a23.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_DVFRC web.png",
+        "hash": "thumbnail_DVFRC_web_04569a8a23",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 78.94,
+        "path": null,
+        "url": "/uploads/thumbnail_DVFRC_web_04569a8a23.png"
+       },
+       "large": {
+        "name": "large_DVFRC web.png",
+        "hash": "large_DVFRC_web_04569a8a23",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 1100.55,
+        "path": null,
+        "url": "/uploads/large_DVFRC_web_04569a8a23.png"
+       },
+       "medium": {
+        "name": "medium_DVFRC web.png",
+        "hash": "medium_DVFRC_web_04569a8a23",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 627.83,
+        "path": null,
+        "url": "/uploads/medium_DVFRC_web_04569a8a23.png"
+       },
+       "small": {
+        "name": "small_DVFRC web.png",
+        "hash": "small_DVFRC_web_04569a8a23",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 291.25,
+        "path": null,
+        "url": "/uploads/small_DVFRC_web_04569a8a23.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "235",
+     "title": "NOVEMBER TRAINING: Aligning Your Budget Template and Narrative",
+     "slug": "november-training-aligning",
+     "summary": "Join this online training on how to complete a budget template that aligns with your program narrative. ",
+     "created_at": "2026-11-06T18:05:32.437Z",
+     "updated_at": "2026-11-06T18:08:10.335Z",
+     "published_at": "2026-11-06T18:08:10.258Z",
+     "dateOverride": "2026-11-06",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/Nov_TA_Webinar_Website_1_659709eebd.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Nov TA Webinar (Website) (1).png",
+        "hash": "thumbnail_Nov_TA_Webinar_Website_1_659709eebd",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 27.3,
+        "path": null,
+        "url": "/uploads/thumbnail_Nov_TA_Webinar_Website_1_659709eebd.png"
+       },
+       "large": {
+        "name": "large_Nov TA Webinar (Website) (1).png",
+        "hash": "large_Nov_TA_Webinar_Website_1_659709eebd",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 131.29,
+        "path": null,
+        "url": "/uploads/large_Nov_TA_Webinar_Website_1_659709eebd.png"
+       },
+       "medium": {
+        "name": "medium_Nov TA Webinar (Website) (1).png",
+        "hash": "medium_Nov_TA_Webinar_Website_1_659709eebd",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 93.91,
+        "path": null,
+        "url": "/uploads/medium_Nov_TA_Webinar_Website_1_659709eebd.png"
+       },
+       "small": {
+        "name": "small_Nov TA Webinar (Website) (1).png",
+        "hash": "small_Nov_TA_Webinar_Website_1_659709eebd",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 58.85,
+        "path": null,
+        "url": "/uploads/small_Nov_TA_Webinar_Website_1_659709eebd.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "234",
+     "title": "Police Officers' Stigmatizing Attitudes toward People Who Use Drugs: Implications for Support of Deflection",
+     "slug": "police-officers-stigmatizing-attitudes-toward-people-who-use-drugs-implications-for-support-of-deflection",
+     "summary": "Police officers’ stigmatizing views about people who use illegal drugs may influence their attitudes toward deflection and impact program outcomes",
+     "created_at": "2026-11-04T20:01:10.584Z",
+     "updated_at": "2026-11-04T20:02:24.056Z",
+     "published_at": "2026-11-04T20:01:17.378Z",
+     "dateOverride": "2026-11-04",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/Police_stigma_deflection_Website_3_a1fe94e35d.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Police stigma deflection (Website) (3).png",
+        "hash": "thumbnail_Police_stigma_deflection_Website_3_a1fe94e35d",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 70.07,
+        "path": null,
+        "url": "/uploads/thumbnail_Police_stigma_deflection_Website_3_a1fe94e35d.png"
+       },
+       "large": {
+        "name": "large_Police stigma deflection (Website) (3).png",
+        "hash": "large_Police_stigma_deflection_Website_3_a1fe94e35d",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 1026.31,
+        "path": null,
+        "url": "/uploads/large_Police_stigma_deflection_Website_3_a1fe94e35d.png"
+       },
+       "medium": {
+        "name": "medium_Police stigma deflection (Website) (3).png",
+        "hash": "medium_Police_stigma_deflection_Website_3_a1fe94e35d",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 589.88,
+        "path": null,
+        "url": "/uploads/medium_Police_stigma_deflection_Website_3_a1fe94e35d.png"
+       },
+       "small": {
+        "name": "small_Police stigma deflection (Website) (3).png",
+        "hash": "small_Police_stigma_deflection_Website_3_a1fe94e35d",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 268.93,
+        "path": null,
+        "url": "/uploads/small_Police_stigma_deflection_Website_3_a1fe94e35d.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "199",
+     "title": "Assessing the Quality and Completeness of InfoNet System Victim Service Data",
+     "slug": "assessing-the-quality-and-completeness-of-info-net-system-victim-service-data",
+     "summary": "While complete data is vital for funding and policy decisions, the sensitive nature of victim support makes data entry a unique challenge for providers.",
+     "created_at": "2026-02-17T21:57:57.238Z",
+     "updated_at": "2026-10-29T17:32:37.536Z",
+     "published_at": "2026-10-29T17:32:37.460Z",
+     "dateOverride": "2026-10-29",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Copy of Copy of CC Police deflection (Website) (3).png",
+        "hash": "thumbnail_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 33.69,
+        "path": null,
+        "url": "/uploads/thumbnail_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1.png"
+       },
+       "large": {
+        "name": "large_Copy of Copy of CC Police deflection (Website) (3).png",
+        "hash": "large_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 309.2,
+        "path": null,
+        "url": "/uploads/large_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1.png"
+       },
+       "medium": {
+        "name": "medium_Copy of Copy of CC Police deflection (Website) (3).png",
+        "hash": "medium_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 200.19,
+        "path": null,
+        "url": "/uploads/medium_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1.png"
+       },
+       "small": {
+        "name": "small_Copy of Copy of CC Police deflection (Website) (3).png",
+        "hash": "small_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 107.5,
+        "path": null,
+        "url": "/uploads/small_Copy_of_Copy_of_CC_Police_deflection_Website_3_e7ccb235b1.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "233",
+     "title": "LIVE: Fostering Healing in Domestic Violence Victims",
+     "slug": "facebook-live-fostering-healing-in-domestic-violence-victims",
+     "summary": "Join ICJIA Executive Director Delrice Adams and The Network’s Sabrina Hampton for an intimate conversation on transforming support systems through survivor-centered communication, trauma-informed care, and healing-centered services.",
+     "created_at": "2026-10-14T19:42:12.480Z",
+     "updated_at": "2026-10-23T19:19:07.798Z",
+     "published_at": "2026-10-14T19:42:23.986Z",
+     "dateOverride": "2026-10-14",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/Copy_of_DV_Awareness_Webinar_FB_LI_2_Website_1_6b237d6a1d.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Copy of DV Awareness Webinar FB LI 2 (Website) (1).png",
+        "hash": "thumbnail_Copy_of_DV_Awareness_Webinar_FB_LI_2_Website_1_6b237d6a1d",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 41.87,
+        "path": null,
+        "url": "/uploads/thumbnail_Copy_of_DV_Awareness_Webinar_FB_LI_2_Website_1_6b237d6a1d.png"
+       },
+       "large": {
+        "name": "large_Copy of DV Awareness Webinar FB LI 2 (Website) (1).png",
+        "hash": "large_Copy_of_DV_Awareness_Webinar_FB_LI_2_Website_1_6b237d6a1d",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 250.94,
+        "path": null,
+        "url": "/uploads/large_Copy_of_DV_Awareness_Webinar_FB_LI_2_Website_1_6b237d6a1d.png"
+       },
+       "medium": {
+        "name": "medium_Copy of DV Awareness Webinar FB LI 2 (Website) (1).png",
+        "hash": "medium_Copy_of_DV_Awareness_Webinar_FB_LI_2_Website_1_6b237d6a1d",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 174.84,
+        "path": null,
+        "url": "/uploads/medium_Copy_of_DV_Awareness_Webinar_FB_LI_2_Website_1_6b237d6a1d.png"
+       },
+       "small": {
+        "name": "small_Copy of DV Awareness Webinar FB LI 2 (Website) (1).png",
+        "hash": "small_Copy_of_DV_Awareness_Webinar_FB_LI_2_Website_1_6b237d6a1d",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 102.19,
+        "path": null,
+        "url": "/uploads/small_Copy_of_DV_Awareness_Webinar_FB_LI_2_Website_1_6b237d6a1d.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "232",
+     "title": "OCTOBER TRAINING: Intro to Program Narratives",
+     "slug": "october-training-intro-to-program-narratives",
+     "summary": "Join this online training on how to write a winning program narrative for your next grant application.",
+     "created_at": "2026-10-13T21:50:39.629Z",
+     "updated_at": "2026-10-13T21:50:42.252Z",
+     "published_at": "2026-10-13T21:50:42.169Z",
+     "dateOverride": "2026-10-13",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/Webinar_Flyer_Intro_to_Program_Narratives_Website_2_b6cfae165d.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Webinar Flyer Intro to Program Narratives (Website) (2).png",
+        "hash": "thumbnail_Webinar_Flyer_Intro_to_Program_Narratives_Website_2_b6cfae165d",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 88.89,
+        "path": null,
+        "url": "/uploads/thumbnail_Webinar_Flyer_Intro_to_Program_Narratives_Website_2_b6cfae165d.png"
+       },
+       "large": {
+        "name": "large_Webinar Flyer Intro to Program Narratives (Website) (2).png",
+        "hash": "large_Webinar_Flyer_Intro_to_Program_Narratives_Website_2_b6cfae165d",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 1060.23,
+        "path": null,
+        "url": "/uploads/large_Webinar_Flyer_Intro_to_Program_Narratives_Website_2_b6cfae165d.png"
+       },
+       "medium": {
+        "name": "medium_Webinar Flyer Intro to Program Narratives (Website) (2).png",
+        "hash": "medium_Webinar_Flyer_Intro_to_Program_Narratives_Website_2_b6cfae165d",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 636.87,
+        "path": null,
+        "url": "/uploads/medium_Webinar_Flyer_Intro_to_Program_Narratives_Website_2_b6cfae165d.png"
+       },
+       "small": {
+        "name": "small_Webinar Flyer Intro to Program Narratives (Website) (2).png",
+        "hash": "small_Webinar_Flyer_Intro_to_Program_Narratives_Website_2_b6cfae165d",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 311.32,
+        "path": null,
+        "url": "/uploads/small_Webinar_Flyer_Intro_to_Program_Narratives_Website_2_b6cfae165d.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "231",
+     "title": "GRANT OPPORTUNITY: Firearm Restraining Order Implementation",
+     "slug": "grant-opportunity-firearm-restraining-order-implementation",
+     "summary": "Apply now for grants to local governments for firearm restraining order implementation in their communities.",
+     "created_at": "2026-09-28T21:06:38.713Z",
+     "updated_at": "2026-09-28T21:06:41.288Z",
+     "published_at": "2026-09-28T21:06:41.212Z",
+     "dateOverride": "2026-09-28",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/Copy_of_ARI_NOFO_IG_FB_Story_Website_1_e25b2ba400.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Copy of ARI NOFO IG FB Story (Website) (1).png",
+        "hash": "thumbnail_Copy_of_ARI_NOFO_IG_FB_Story_Website_1_e25b2ba400",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 32.18,
+        "path": null,
+        "url": "/uploads/thumbnail_Copy_of_ARI_NOFO_IG_FB_Story_Website_1_e25b2ba400.png"
+       },
+       "large": {
+        "name": "large_Copy of ARI NOFO IG FB Story (Website) (1).png",
+        "hash": "large_Copy_of_ARI_NOFO_IG_FB_Story_Website_1_e25b2ba400",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 239.04,
+        "path": null,
+        "url": "/uploads/large_Copy_of_ARI_NOFO_IG_FB_Story_Website_1_e25b2ba400.png"
+       },
+       "medium": {
+        "name": "medium_Copy of ARI NOFO IG FB Story (Website) (1).png",
+        "hash": "medium_Copy_of_ARI_NOFO_IG_FB_Story_Website_1_e25b2ba400",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 163.41,
+        "path": null,
+        "url": "/uploads/medium_Copy_of_ARI_NOFO_IG_FB_Story_Website_1_e25b2ba400.png"
+       },
+       "small": {
+        "name": "small_Copy of ARI NOFO IG FB Story (Website) (1).png",
+        "hash": "small_Copy_of_ARI_NOFO_IG_FB_Story_Website_1_e25b2ba400",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 82.54,
+        "path": null,
+        "url": "/uploads/small_Copy_of_ARI_NOFO_IG_FB_Story_Website_1_e25b2ba400.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "230",
+     "title": "REQUEST FOR INPUT: FFY26 Justice Assistance Grants",
+     "slug": "request-for-input-ffy-26-justice-assistance-grants",
+     "summary": "ICJIA seeks public input on its Federal Fiscal Year 2026 Justice Assistance Grant application.\n",
+     "created_at": "2026-09-22T19:13:13.311Z",
+     "updated_at": "2026-09-22T19:13:22.679Z",
+     "published_at": "2026-09-22T19:13:22.564Z",
+     "dateOverride": "2026-09-22",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/Pink_Pastel_Minimalist_Webinar_Feedback_Request_Instagram_Post_Website_25d26b4f8b.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Pink Pastel Minimalist Webinar Feedback Request Instagram Post (Website).png",
+        "hash": "thumbnail_Pink_Pastel_Minimalist_Webinar_Feedback_Request_Instagram_Post_Website_25d26b4f8b",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 55.81,
+        "path": null,
+        "url": "/uploads/thumbnail_Pink_Pastel_Minimalist_Webinar_Feedback_Request_Instagram_Post_Website_25d26b4f8b.png"
+       },
+       "large": {
+        "name": "large_Pink Pastel Minimalist Webinar Feedback Request Instagram Post (Website).png",
+        "hash": "large_Pink_Pastel_Minimalist_Webinar_Feedback_Request_Instagram_Post_Website_25d26b4f8b",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 1139.9,
+        "path": null,
+        "url": "/uploads/large_Pink_Pastel_Minimalist_Webinar_Feedback_Request_Instagram_Post_Website_25d26b4f8b.png"
+       },
+       "medium": {
+        "name": "medium_Pink Pastel Minimalist Webinar Feedback Request Instagram Post (Website).png",
+        "hash": "medium_Pink_Pastel_Minimalist_Webinar_Feedback_Request_Instagram_Post_Website_25d26b4f8b",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 594.41,
+        "path": null,
+        "url": "/uploads/medium_Pink_Pastel_Minimalist_Webinar_Feedback_Request_Instagram_Post_Website_25d26b4f8b.png"
+       },
+       "small": {
+        "name": "small_Pink Pastel Minimalist Webinar Feedback Request Instagram Post (Website).png",
+        "hash": "small_Pink_Pastel_Minimalist_Webinar_Feedback_Request_Instagram_Post_Website_25d26b4f8b",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 241.52,
+        "path": null,
+        "url": "/uploads/small_Pink_Pastel_Minimalist_Webinar_Feedback_Request_Instagram_Post_Website_25d26b4f8b.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "214",
+     "title": "National Co-Responder & Crisis Responder Week - Sept. 13-19",
+     "slug": "co-responder-programs-serve-people-in-crisis",
+     "summary": "Co-responder Programs Serve People in Crisis\n",
+     "created_at": "2026-05-18T20:59:53.159Z",
+     "updated_at": "2026-09-16T19:13:53.534Z",
+     "published_at": "2026-09-16T19:13:53.374Z",
+     "dateOverride": "2026-09-16",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/Black_And_White_Modern_Mental_Health_Instagram_Story_Website_4b262af073.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Black And White Modern Mental Health Instagram Story (Website).png",
+        "hash": "thumbnail_Black_And_White_Modern_Mental_Health_Instagram_Story_Website_4b262af073",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 73.04,
+        "path": null,
+        "url": "/uploads/thumbnail_Black_And_White_Modern_Mental_Health_Instagram_Story_Website_4b262af073.png"
+       },
+       "large": {
+        "name": "large_Black And White Modern Mental Health Instagram Story (Website).png",
+        "hash": "large_Black_And_White_Modern_Mental_Health_Instagram_Story_Website_4b262af073",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 1020.29,
+        "path": null,
+        "url": "/uploads/large_Black_And_White_Modern_Mental_Health_Instagram_Story_Website_4b262af073.png"
+       },
+       "medium": {
+        "name": "medium_Black And White Modern Mental Health Instagram Story (Website).png",
+        "hash": "medium_Black_And_White_Modern_Mental_Health_Instagram_Story_Website_4b262af073",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 597.33,
+        "path": null,
+        "url": "/uploads/medium_Black_And_White_Modern_Mental_Health_Instagram_Story_Website_4b262af073.png"
+       },
+       "small": {
+        "name": "small_Black And White Modern Mental Health Instagram Story (Website).png",
+        "hash": "small_Black_And_White_Modern_Mental_Health_Instagram_Story_Website_4b262af073",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 276.98,
+        "path": null,
+        "url": "/uploads/small_Black_And_White_Modern_Mental_Health_Instagram_Story_Website_4b262af073.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "229",
+     "title": "SEPTEMBER TRAINING: Subcontractors & Subawards",
+     "slug": "september-training-subcontractors-and-subctontracts",
+     "summary": "Join this training on managing subcontractors and subawards. ",
+     "created_at": "2026-09-04T16:13:16.942Z",
+     "updated_at": "2026-09-04T16:14:20.464Z",
+     "published_at": "2026-09-04T16:13:35.873Z",
+     "dateOverride": "2026-09-04",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/Subcontractors_i2i_Website_e0c9f10598.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_Subcontractors i2i (Website).png",
+        "hash": "thumbnail_Subcontractors_i2i_Website_e0c9f10598",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 82.66,
+        "path": null,
+        "url": "/uploads/thumbnail_Subcontractors_i2i_Website_e0c9f10598.png"
+       },
+       "large": {
+        "name": "large_Subcontractors i2i (Website).png",
+        "hash": "large_Subcontractors_i2i_Website_e0c9f10598",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 1130.64,
+        "path": null,
+        "url": "/uploads/large_Subcontractors_i2i_Website_e0c9f10598.png"
+       },
+       "medium": {
+        "name": "medium_Subcontractors i2i (Website).png",
+        "hash": "medium_Subcontractors_i2i_Website_e0c9f10598",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 645.1,
+        "path": null,
+        "url": "/uploads/medium_Subcontractors_i2i_Website_e0c9f10598.png"
+       },
+       "small": {
+        "name": "small_Subcontractors i2i (Website).png",
+        "hash": "small_Subcontractors_i2i_Website_e0c9f10598",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 299.61,
+        "path": null,
+        "url": "/uploads/small_Subcontractors_i2i_Website_e0c9f10598.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "228",
+     "title": "Apply NOW for Grants to build capacity in your organization!",
+     "slug": "apply-now-for-grants-to-build-capacity-in-your-organization",
+     "summary": "The Institute 2 Innovate (i2i) grant capacity-building hub helps community-based organizations to strengthen their infrastructure, address overall capacity needs, and increase program sustainability. ",
+     "created_at": "2026-08-26T14:23:05.194Z",
+     "updated_at": "2026-08-26T14:26:37.873Z",
+     "published_at": "2026-08-26T14:26:37.803Z",
+     "dateOverride": "2026-08-26",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/I2i_NOFO_web_e8c47ec0ad.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_I2i NOFO web.png",
+        "hash": "thumbnail_I2i_NOFO_web_e8c47ec0ad",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 245,
+        "height": 138,
+        "size": 24.85,
+        "path": null,
+        "url": "/uploads/thumbnail_I2i_NOFO_web_e8c47ec0ad.png"
+       },
+       "large": {
+        "name": "large_I2i NOFO web.png",
+        "hash": "large_I2i_NOFO_web_e8c47ec0ad",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 1000,
+        "height": 562,
+        "size": 166.56,
+        "path": null,
+        "url": "/uploads/large_I2i_NOFO_web_e8c47ec0ad.png"
+       },
+       "medium": {
+        "name": "medium_I2i NOFO web.png",
+        "hash": "medium_I2i_NOFO_web_e8c47ec0ad",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 422,
+        "size": 108.09,
+        "path": null,
+        "url": "/uploads/medium_I2i_NOFO_web_e8c47ec0ad.png"
+       },
+       "small": {
+        "name": "small_I2i NOFO web.png",
+        "hash": "small_I2i_NOFO_web_e8c47ec0ad",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 281,
+        "size": 61.97,
+        "path": null,
+        "url": "/uploads/small_I2i_NOFO_web_e8c47ec0ad.png"
+       }
+      }
+     }
+    },
+    {
+     "id": "227",
+     "title": "ICJIA Budget Committee Actions Taken July 23, 2026",
+     "slug": "icjia-budget-committee-actions-taken-july-23-2026",
+     "summary": " On July 23, 2026, the ICJIA Budget Committee approved two future funding opportunities totaling $8 million and 13 state and federal designations totaling $61 million.\n\n\n\n",
+     "created_at": "2026-07-31T18:04:49.772Z",
+     "updated_at": "2026-09-16T19:01:31.100Z",
+     "published_at": "2026-07-31T18:07:42.805Z",
+     "dateOverride": "2026-07-31",
+     "category": "news",
+     "tags": [],
+     "splash": {
+      "url": "/uploads/State_Seal_Full_Color_Transparent_4febdf122a.png",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_StateSeal_FullColor_Transparent.png",
+        "hash": "thumbnail_State_Seal_Full_Color_Transparent_4febdf122a",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 156,
+        "height": 156,
+        "size": 52.4,
+        "path": null,
+        "url": "/uploads/thumbnail_State_Seal_Full_Color_Transparent_4febdf122a.png"
+       },
+       "medium": {
+        "name": "medium_StateSeal_FullColor_Transparent.png",
+        "hash": "medium_State_Seal_Full_Color_Transparent_4febdf122a",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 750,
+        "height": 750,
+        "size": 616.67,
+        "path": null,
+        "url": "/uploads/medium_State_Seal_Full_Color_Transparent_4febdf122a.png"
+       },
+       "small": {
+        "name": "small_StateSeal_FullColor_Transparent.png",
+        "hash": "small_State_Seal_Full_Color_Transparent_4febdf122a",
+        "ext": ".png",
+        "mime": "image/png",
+        "width": 500,
+        "height": 500,
+        "size": 327.22,
+        "path": null,
+        "url": "/uploads/small_State_Seal_Full_Color_Transparent_4febdf122a.png"
+       }
+      }
+     }
+    }
+   ],
+   "meetings": [
+    {
+     "id": "333",
+     "title": "Missing and Murdered Chicago Women and Girls Task Force: Dec 14, 2026",
+     "summary": "Illinois Criminal Justice Information Authority\nMissing and Murdered Chicago Women and Girls Task Force\nPublic notice is hereby given that the Missing and Murdered Chicago Women and Girls Task Force will conduct a public meeting on December 14th, 2026, at 12 PM to 1:30 PM on Webex. All interested parties are invited to attend and will be given the opportunity for public comment.\nDate: December 14th, 2026\nTime: 12 PM to 1:30 PM\nLocation: WebEx Meeting Link ",
+     "isCancelled": false,
+     "slug": "missing-and-murdered-chicago-women-and-girls-task-force-dec-14-2026",
+     "start": "2026-12-14T18:00:00.000Z",
+     "end": "2026-12-14T19:30:00.000Z",
+     "created_at": "2026-12-07T20:49:58.028Z",
+     "updated_at": "2026-12-07T20:51:03.809Z",
+     "published_at": "2026-12-07T20:49:59.672Z"
+    },
+    {
+     "id": "331",
+     "title": "Budget Committee Meeting December 10, 2026",
+     "summary": "Illinois Criminal Justice Information Authority Budget Committee Meeting\n\nThursday, December 10, 2026\n10:00 a.m. to 12:00 p.m.\n\nTwo Locations:\n\n1.  Michael A. Bilandic Building\n160 N. LaSalle Street, Room N-505\nChicago, Illinois 60601 \n\n2.  ICJIA Offices\n524 South 2nd Street, Suite 220\nSpringfield, Illinois 62706",
+     "isCancelled": false,
+     "slug": "budget-committee-meeting-december-10-2026",
+     "start": "2026-12-10T16:00:00.000Z",
+     "end": "2026-12-10T18:00:00.000Z",
+     "created_at": "2026-12-04T21:46:07.173Z",
+     "updated_at": "2026-12-10T22:55:23.340Z",
+     "published_at": "2026-12-04T21:46:13.565Z"
+    },
+    {
+     "id": "332",
+     "title": "Uniform Statewide Crime Statistics Task Force: Dec 8. 2026",
+     "summary": "Uniform Statewide Crime Statistics Task Force",
+     "isCancelled": false,
+     "slug": "uniform-statewide-crime-statistics-task-force-dec-8-2026",
+     "start": "2026-12-08T19:00:00.000Z",
+     "end": "2026-12-08T20:00:00.000Z",
+     "created_at": "2026-12-07T20:47:34.015Z",
+     "updated_at": "2026-12-07T20:47:36.118Z",
+     "published_at": "2026-12-07T20:47:36.071Z"
+    },
+    {
+     "id": "328",
+     "title": "ILLINOIS DOMESTIC VIOLENCE FATALITY REVIEW COMMITTEE: November 10, 2026",
+     "summary": "Public notice is hereby given that the Illinois Domestic Violence Fatality Review Committee will conduct a public meeting on 11/10/2026, at 1:00 pm by Webex. All interested parties are invited to attend and will be given the opportunity for public comment.\n\nDate: Tuesday, November 10, 2026\n\nTime: 1:00 pm to 2:30 pm Central Time\n\nLocation: WebEx Meeting Link\n\nMeeting ID: 2631 029 7849\n\nSubject: Meeting of the Illinois Domestic Violence Fatality Review Committee",
+     "isCancelled": false,
+     "slug": "illinois-domestic-violence-fatality-review-committee-november-10-2026",
+     "start": "2026-11-10T19:00:00.000Z",
+     "end": "2026-11-10T20:30:00.000Z",
+     "created_at": "2026-11-05T22:12:49.806Z",
+     "updated_at": "2026-11-05T22:12:51.967Z",
+     "published_at": "2026-11-05T22:12:51.908Z"
+    },
+    {
+     "id": "329",
+     "title": "Missing and Murdered Chicago Women and Girls Task Force: November 9th, 2026",
+     "summary": "Date: November 9th, 2026\n\nTime: 12 PM to 1:30 PM\n\nLocation: WebEx Meeting Link - https://illinois.webex.com/illinois/j.php?MTID=m722b8a8519cfb70b1c73a52ee283cb9b \n\nSubject: Meeting of the Missing and Murdered Chicago Women and Girls Task Force\n",
+     "isCancelled": false,
+     "slug": "missing-and-murdered-chicago-women-and-girls-task-force-november-9th-2026",
+     "start": "2026-11-09T18:00:00.000Z",
+     "end": "2026-11-09T19:30:00.000Z",
+     "created_at": "2026-11-09T14:09:35.282Z",
+     "updated_at": "2026-11-09T14:09:37.014Z",
+     "published_at": "2026-11-09T14:09:36.953Z"
+    }
+   ],
+   "jobs": [
+    {
+     "title": "Criminal Justice Specialist I (ARI & Public Safety Units) - Chicago Office - Req 58670",
+     "slug": "criminal-justice-specialist-i-ari-and-public-safety-units-chicago-office-req-58670",
+     "start": "2026-09-11",
+     "end": "2026-09-25",
+     "category": "fullTime",
+     "summary": "We are looking for a Grant Specialist I to work at the Illinois Criminal Justice Information Authority in the Federal and State Grants Unit (FSGU). FSGU offers a rich environment for a self-driven person desiring to enhance community-based programming and strengthen relationships with partner agencies. Grant Specialist I responsibilities include monitoring grantee performance, budgets, ensuring compliance with grant regulations, and site visits.\n\nThe ideal candidate for this role should have superior organizational skills, exceptional time management skills, and experience working in grant programs and/or with public funds. The Grant Specialist I will maintain relationships with grantees and will aid in serving the public by ensuring grantee success in effective and growing programs.",
+     "published_at": "2026-09-11T16:14:34.547Z"
+    },
+    {
+     "title": "Grant Specialist - (Chicago Office) - REQ: 57509 – 2 vacancies",
+     "slug": "grant-specialist-chicago-office-req-57509-2-vacancies",
+     "start": "2026-09-08",
+     "end": "2026-09-22",
+     "category": "fullTime",
+     "summary": "We are looking for a Grant Specialist I to work at the Illinois Criminal Justice Information Authority in the Federal and State Grants Unit (FSGU). FSGU offers a rich environment for a self-driven person desiring to enhance community-based programming and strengthen relationships with partner agencies. Grant Specialist I responsibilities include monitoring grantee performance, budgets, ensuring compliance with grant regulations, and site visits.\n\n The ideal candidate for this role should have superior organizational skills, exceptional time management skills, and experience working in grant programs and/or with public funds. The Grant Specialist I will maintain relationships with grantees and will aid in serving the public by ensuring grantee success in effective and growing programs.",
+     "published_at": "2026-09-08T16:44:52.209Z"
+    },
+    {
+     "title": "Grant Accountant - (Contractual) - REQ: 58438 – (Chicago Office)",
+     "slug": "grant-accountant-contractual-req-58438-chicago-office",
+     "start": "2026-09-04",
+     "end": "2026-09-21",
+     "category": "contract",
+     "summary": "Information in this statement is NOT intended to be all-encompassing or to address all responsibilities of the position.\n\n \n\nThis position provides fiscal and administrative support for the R3 (Restore, Reinvest, Renew) program. The contractor will assist with processing grant-funded contracts and payments, ensuring compliance with State fiscal requirements and supporting timely program operations. The role works closely with internal fiscal and grants units to address workload demands and maintain accurate and efficient grant administration.\n\n \n\nThis is a hybrid position.\n\n \n\nThis position is TEMPORARY and does NOT include state benefits.",
+     "published_at": "2026-09-04T14:13:57.674Z"
+    }
+   ],
+   "grants": [
+    {
+     "id": "370",
+     "title": "Victims of Crime Act Consolidated Victim Services Programs: LEGAL ASSISTANCE, CASA, AND TRAUMA RECOVERY CENTERS INSTRUCTIONS: Dec 7. 2026",
+     "slug": "victims-of-crime-act-consolidated-victim-services-programs-legal-assistance-casa-and-trauma-recovery-centers-instructions-dec-7-2026",
+     "summary": "Victims of Crime Act Consolidated Victim Services Programs:\nLEGAL ASSISTANCE, CASA, AND TRAUMA RECOVERY CENTERS INSTRUCTIONS\nNOFO Number: 1745-1226\n",
+     "start": "2026-12-07",
+     "category": "nofo",
+     "published_at": "2026-12-07T19:40:30.179Z",
+     "end": "2027-01-06",
+     "tags": []
+    },
+    {
+     "id": "369",
+     "title": "COMMUNITY PARTNERSHIP FOR DEFLECTION AND SUBSTANCE USE DISORDER TREATMENT PROGRAM NOFO # 1705-1102",
+     "slug": "cp-deflection-and-substance-use-disorder-treatment-program-nofo-1705-1102",
+     "summary": "The Illinois Criminal Justice Information Authority (ICJIA) is seeking proposals for its Community Partnership for Deflection and Substance Use Disorder Treatment program. Awards will be funded with State Fiscal Year 2027(SFY28) funds. A total of $1,000,000.00 is available through this solicitation to support projects for up to a 12-month period.",
+     "start": "2026-11-02",
+     "category": "nofo",
+     "published_at": "2026-11-02T22:20:42.491Z",
+     "end": "2026-12-15",
+     "tags": [
+      {
+       "title": "Funding",
+       "slug": "funding"
+      }
+     ]
+    },
+    {
+     "id": "368",
+     "title": "Byrne State Crisis Intervention Program Local FRO Implementation Support Notice of Funding Opportunity # 3342 - 0726",
+     "slug": "scip-local-fro-implementation-support-nofo-3342-0726",
+     "summary": "The Illinois Criminal Justice Information Authority is requesting proposals for grants for the Byrne State Crisis Intervention Program (SCIP). Grants will be made with FFY23/24 SCIP funds. A total of $5,000,000 is available through this solicitation for use over a period of 12 months. ",
+     "start": "2026-09-22",
+     "category": "nofo",
+     "published_at": "2026-09-22T19:05:06.137Z",
+     "end": "2026-11-04",
+     "tags": []
+    },
+    {
+     "id": "366",
+     "title": "Institute to Innovate (i2i) Capacity Building and Violence Prevention Grant Program Notice of Funding Opportunity (NOFO) #3785-0726",
+     "slug": "i2i-capacity-building-and-violence-prevention-grant-program-nofo-3785-0726",
+     "summary": "The Illinois Criminal Justice Information Authority (ICJIA) is requesting applications for the Institute to Innovate (i2i) Capacity Building and Violence Prevention Grant Program. Up to $3 million in State of Illinois funding is available through this competitive funding opportunity.\nEligible organizations may request up to $250,000 to support projects that strengthen organizational capacity, provide or expand violence prevention activities, or combine both approaches.\n",
+     "start": "2026-08-03",
+     "category": "nofo",
+     "published_at": "2026-08-03T21:01:04.983Z",
+     "end": "2026-09-17",
+     "tags": [
+      {
+       "title": "Funding",
+       "slug": "funding"
+      }
+     ]
+    },
+    {
+     "id": "365",
+     "title": "Adult Redeploy Illinois (ARI) Implementation Grants Notice of Funding Opportunity NOFO # 2115-0626",
+     "slug": "ari-implementation-grants-nofo-2115-0626",
+     "summary": "The Illinois Criminal Justice Information Authority is requesting proposals for grants for implementation of Adult Redeploy Illinois (ARI) programs. Grants will be made with SFY27 funds. An estimated $500,000 in funding is available through this solicitation for use over a period of 9 months. ",
+     "start": "2026-07-06",
+     "category": "nofo",
+     "published_at": "2026-07-06T20:33:09.368Z",
+     "end": "2026-07-27",
+     "tags": [
+      {
+       "title": "Adult Redeploy",
+       "slug": "adult-redeploy"
+      },
+      {
+       "title": "Funding",
+       "slug": "funding"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

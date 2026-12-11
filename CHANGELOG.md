@@ -84,6 +84,38 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.163] - 2026-12-10
+
+### tests: browser tests for the Vue site on saved CMS answers (test plan phase 3, Vue half)
+
+The Playwright suite now runs against a build of the app's code and never reaches the CMS, so editing the CMS
+cannot change or fail it. It replaces `tests/regression.spec.js`, which needed a dev server on the live CMS and had
+gone stale: its "Meetings" and "Biographies" tests were loading 404 pages (those pages moved to `/news/meetings/` and
+`/about/icjia-staff/`) and passing, because they checked only the page title.
+
+- `tests/e2e/offline.js` (new): every browser test goes through it. CMS requests (agency and Research Hub) are
+  answered from `tests/e2e/responses/`; a request with no saved answer gets a 503 and fails the test, naming it. CMS
+  pictures get a 1-pixel placeholder. Files the build makes from the CMS are not read from the build folder: the
+  search index is the unit tests' golden copy, the rest fail the test. Other hosts are blocked. The clock starts at
+  2026-12-10 12:00 Chicago.
+- `tests/e2e/site.spec.js` (rewritten, 17 tests): expectations come from the saved answers (`tests/e2e/saved.js`), so
+  a fresh recording updates them. Home page, logo, menus, footer, 404; the news list opens its first post; funding
+  lists exactly the notices open today and the rest under Expired, and a notice stays open through its last day and
+  closes at midnight in Chicago (`src/utils/ended.js`); meetings; Research Hub opens its latest article; staff,
+  employment, publications (newest of all 1,113), events; search finds results in the saved index, stays on the
+  search page, and says when nothing matches.
+- `tests/e2e/guard.spec.js` (new, 5 tests): proves the guard: an unsaved CMS request is refused and fails the test
+  (both CMSs), a CMS-built file is not read from the build folder, other hosts are blocked, the clock is frozen.
+- Checked by breaking the app on purpose: reverting the end-of-day rule to the old UTC cut-off fails the midnight
+  test; pointing the app at a missing search index fails both search tests.
+- `npm test` builds the app's code only (`npm run e2e:build`: no generators, no CMS, about 15 s) and runs the suite
+  against `tests/e2e/server.cjs`. `npm run e2e:record` (`tests/e2e/record.cjs`) is the only part that asks the CMS,
+  run by hand: it records whole lists (about 3.6 MB), meeting passwords saved as `REDACTED`, pictures stored inside
+  the text replaced by the placeholder, and ends with an offline run.
+- Passwords written as "password is …" are now redacted too, here and in the phase 2 recorder and capture script;
+  the one saved webinar password in the phase 2 answers was redacted in place (no golden output contained it).
+- CI: new `vue-e2e` job. The browser tests are not part of the Netlify build.
+
 ## [1.5.162] - 2026-12-10
 
 ### tests: the content generators run on saved CMS answers; no test can be failed by a CMS change

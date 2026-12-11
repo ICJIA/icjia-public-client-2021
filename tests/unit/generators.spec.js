@@ -216,7 +216,7 @@ describe("Generators on saved CMS answers", function () {
 
     it("carry no meeting passwords (redacted when the answers were saved)", () => {
       const all = outputs(dir).map(read).join("\n");
-      expect(all).to.not.match(/Password:\s*(?!REDACTED)\S/i);
+      expect(all).to.not.match(/(Password:\s*|password is\s+)(?!REDACTED)[^\s)]/i);
     });
   });
 });

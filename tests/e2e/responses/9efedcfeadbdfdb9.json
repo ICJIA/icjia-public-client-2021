@@ -1,0 +1,79 @@
+{
+ "request": "POST https://researchhub.icjia-api.cloud/graphql",
+ "body": "{\"query\":\"{\\n    apps (sort: \\\"date:desc\\\", limit: 3, where: {status: \\\"published\\\"}) {\\n      id\\n      title\\n      status\\n      slug\\n      createdAt\\n      updatedAt\\n      image\\n      contributors\\n      date\\n      slug\\n      description\\n      image\\n      tags\\n      url\\n      articles {\\n        title\\n        slug\\n      }\\n      datasets {\\n        title\\n        slug\\n      }\\n    }\\n  }\"}",
+ "data": {
+  "data": {
+   "apps": [
+    {
+     "id": "6ab14ace9bc2f4082863a1ba",
+     "title": "Illinois Homicide Reporting",
+     "status": "published",
+     "slug": "illinois-homicide-reporting",
+     "createdAt": "2026-09-21T15:18:38.806Z",
+     "updatedAt": "2026-09-21T18:48:18.218Z",
+     "image": null,
+     "contributors": [
+      {
+       "title": "ICJIA R&A staff"
+      }
+     ],
+     "date": "2026-09-21T00:00:00.000Z",
+     "description": "Under the Illinois Criminal Justice Information Act (20 ILCS 3930), ICJIA publishes data on homicides and aggravated assaults with a firearm reported by Illinois law enforcement agencies through the National Incident-Based Reporting System (NIBRS). The dashboard provides offense and clearance information by offense type, county, law enforcement agency, and reporting period.",
+     "tags": [],
+     "url": "https://icjia.illinois.gov/homicide",
+     "articles": [],
+     "datasets": []
+    },
+    {
+     "id": "631e2c72d175a307e74418a1",
+     "title": "Illinois Death in Custody Dashboard",
+     "status": "published",
+     "slug": "illinois-death-in-custody-dashboard",
+     "createdAt": "2022-09-11T18:44:02.250Z",
+     "updatedAt": "2026-01-27T20:23:38.238Z",
+     "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+     "contributors": [
+      {
+       "title": "ICJIA R&A staff"
+      }
+     ],
+     "date": "2026-01-12T00:00:00.000Z",
+     "description": "An interactive dashboard for reviewing trends for Illinois Death in Custody Reports",
+     "tags": [
+      "DICRA - Death in Custody Reporting Act"
+     ],
+     "url": "https://public.data.illinois.gov/t/Public/views/IllinoisDeathsinCustody/DeathsinCustodyDashboard",
+     "articles": [],
+     "datasets": []
+    },
+    {
+     "id": "682374109839560863be1c34",
+     "title": "Illinois Juvenile Justice Data Dashboard",
+     "status": "published",
+     "slug": "illinois-juvenile-justice-data-dashboard-2025",
+     "createdAt": "2025-05-13T16:32:16.527Z",
+     "updatedAt": "2025-05-19T22:19:20.555Z",
+     "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=",
+     "contributors": [
+      "ICJIA R&A Staff"
+     ],
+     "date": "2025-05-13T00:00:00.000Z",
+     "description": "This dashboard visualizes Illinois juvenile justice data from the years 2017 to 2022. This dashboard will be updated with 2023 and 2024 data upon availability of all data sources. In this dashboard, “juvenile” or “youth” refers to an individual under the age of 18. Users can filter the dashboard by five different juvenile justice system points—arrest, detention, informal probation, transfer to adult court, and confinement. Annual trends by data point are available in the dashboard, as well as a breakdown by county type (rural vs. urban). Arrest information is protected per our data sharing agreement with the Illinois State Police. Specific modifications have been made to arrest data. For more details, click here: https://icjia.illinois.gov/arrestexplorer/docs/#data-privacy-and-precision.\n",
+     "tags": [
+      "youth",
+      "covid-19",
+      "trends"
+     ],
+     "url": "https://public.data.illinois.gov/#/site/Public/views/IJJCDashboard2017-2022/IJJCDashboard?:iid=1",
+     "articles": [],
+     "datasets": [
+      {
+       "title": "Illinois Juvenile Justice Data Dashboard",
+       "slug": "illinois-juvenile-justice-data-dashboard-dataset"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
