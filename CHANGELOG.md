@@ -114,7 +114,8 @@ gone stale: its "Meetings" and "Biographies" tests were loading 404 pages (those
   the text replaced by the placeholder, and ends with an offline run.
 - Passwords written as "password is …" are now redacted too, here and in the phase 2 recorder and capture script;
   the one saved webinar password in the phase 2 answers was redacted in place (no golden output contained it).
-- CI: new `vue-e2e` job. The browser tests are not part of the Netlify build.
+- CI: new `vue-e2e` job, on `ubuntu-24.04` (Playwright 1.59 cannot install its browsers on `ubuntu-latest`, now
+  26.04). The browser tests are not part of the Netlify build.
 
 ## [1.5.162] - 2026-12-10
 
