@@ -124,6 +124,14 @@ const writeStream = createWriteStream("./public/sitemap.xml");
 let sitemapCounter = 0;
 sitemap.pipe(writeStream);
 
+// The home page has no search record, so nothing below would list it.
+sitemap.write({
+  url: `${config.api.baseClient}/`,
+  changefreq: "weekly",
+  priority: 1.0,
+});
+sitemapCounter++;
+
 siteIndex
   .filter((item) => !item.external)
   .forEach((item) => {

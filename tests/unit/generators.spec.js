@@ -202,6 +202,14 @@ describe("Generators on saved CMS answers", function () {
       expect(xml.startsWith("<?xml")).to.equal(true);
       expect((xml.match(/<loc>/g) || []).length).to.be.greaterThan(100);
     });
+
+    // The home page has no search record, so the sitemap left it out until
+    // v1.5.164: a sitemap audit of https://icjia.illinois.gov/ said "this page
+    // is not listed".
+    it("the sitemap lists the home page, once", () => {
+      const home = /<loc>https:\/\/icjia\.illinois\.gov\/<\/loc>/g;
+      expect((read("public/sitemap.xml").match(home) || []).length).to.equal(1);
+    });
   });
 
   describe("feeds", () => {

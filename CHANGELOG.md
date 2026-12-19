@@ -84,6 +84,27 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.164] - 2026-12-19
+
+### fix: the home page is in the sitemap; a 1200×630 preview image; robots.txt names the sitemap; a published date
+
+Four findings from a MetaPeek audit of `https://icjia.illinois.gov/`.
+
+- **Sitemap.** The home page was not in `sitemap.xml`: the sitemap is written from the search records, and the home
+  page has none. `generators/searchIndexAndSitemap.js` now writes `https://icjia.illinois.gov/` first (priority 1.0).
+  The golden sitemap has the entry; `tests/unit/generators.spec.js` checks that it is listed once.
+- **Preview image.** `og:image` and `twitter:image` pointed at `icjia-half-splash-thumb-v2.jpg`, 600×347, half the
+  1200×630 that Facebook, LinkedIn and X ask for. They now point at `public/icjia-social-1200x630.png`: the same
+  design (white logo on the same navy, `#0e4472`), drawn from the vector logo (`ICJIAwhite [Converted].eps`) so it is
+  sharp at that size. The old file stays: the news cards use it as their fallback picture, and the JSON-LD publisher
+  logo still names it.
+- **robots.txt** names the sitemap (`Sitemap: https://icjia.illinois.gov/sitemap.xml`). The README said it did.
+- **Published date.** The `WebSite` JSON-LD in `public/index.html` had `dateModified` alone. It now has
+  `datePublished` `2021-04-04` (the date of 1.0.0 in this changelog) and `dateModified` set to this release.
+- Tests: `tests/unit/homePageHead.spec.js` (new) reads `public/index.html`, the image file's size and `robots.txt`.
+- Not changed: the Astro site (`astro/`). Its robots.txt already names the sitemap and it has its own 1200×630
+  image; its sitemap is built the same way as this one, so check that it lists the home page before cutover.
+
 ## [1.5.163] - 2026-12-10
 
 ### tests: browser tests for the Vue site on saved CMS answers (test plan phase 3, Vue half)
