@@ -84,6 +84,20 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.165] - 2026-12-19
+
+### fix (Astro): the Astro site's sitemap lists the home page
+
+The follow-up v1.5.164 named. The Astro generator (`astro/scripts/generate-search-index.mjs`) wrote its sitemap from
+the search records alone, as this site's did, so at cutover the home page would have dropped out of `sitemap.xml`
+again.
+
+- `sitemapUrls()` (new, in `astro/scripts/search-index-extras.mjs`) builds the address list: the home page first,
+  then every record's path with a trailing slash, without the Partners menu's links. The generator uses it, and
+  writes the home page at priority 1.0, as this site's generator does.
+- Tests: two in `astro/src/scripts/search/search.test.ts`.
+- The live (Vue) site is unchanged: this release rebuilds it as it was.
+
 ## [1.5.164] - 2026-12-19
 
 ### fix: the home page is in the sitemap; a 1200×630 preview image; robots.txt names the sitemap; a published date

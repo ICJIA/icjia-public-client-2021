@@ -110,3 +110,17 @@ export function partnerRecords(menus) {
   }
   return records;
 }
+
+// The sitemap's addresses: the home page, which has no search record (the live
+// site left it out until v1.5.164), then every record's fullPath with a
+// trailing slash, but the Partners menu's, which leave the site.
+export function sitemapUrls(siteIndex, origin) {
+  return [
+    `${origin}/`,
+    ...siteIndex
+      .filter((i) => !i.external)
+      .map((i) => i.fullPath)
+      .filter(Boolean)
+      .map((p) => origin + (p.endsWith("/") ? p : `${p}/`)),
+  ];
+}

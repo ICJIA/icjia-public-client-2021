@@ -31,6 +31,7 @@ import {
   withoutRetired,
   MANUAL_PAGES,
   partnerRecords,
+  sitemapUrls,
 } from "./search-index-extras.mjs";
 
 const AGENCY = process.env.PUBLIC_STRAPI_GRAPHQL || `${site.strapiHost}/graphql`;
@@ -341,7 +342,7 @@ const xmlEscape = (s) =>
 
 function buildSitemap(urls) {
   const body = urls
-    .map((u) => `  <url><loc>${xmlEscape(u)}</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>`)
+    .map((u) => `  <url><loc>${xmlEscape(u)}</loc><changefreq>weekly</changefreq><priority>${u === `${ORIGIN}/` ? "1.0" : "0.3"}</priority></url>`)
     .join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`;
 }
@@ -439,13 +440,9 @@ async function main() {
   // ── searchIndex.json ──
   await writeFile(OUT_INDEX, JSON.stringify(siteIndex));
 
-  // ── sitemap.xml ── every record's fullPath (trailing slash) but the Partners
-  // menu's, which leave the site.
-  const urls = siteIndex
-    .filter((i) => !i.external)
-    .map((i) => i.fullPath)
-    .filter(Boolean)
-    .map((p) => ORIGIN + (p.endsWith("/") ? p : `${p}/`));
+  // ── sitemap.xml ── the home page, then every record's fullPath (trailing
+  // slash) but the Partners menu's, which leave the site.
+  const urls = sitemapUrls(siteIndex, ORIGIN);
   await writeFile(OUT_SITEMAP, buildSitemap(urls));
 
   const sizeMB = (JSON.stringify(siteIndex).length / 1048576).toFixed(2);
