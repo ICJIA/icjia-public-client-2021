@@ -84,6 +84,43 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.166] - 2026-12-19
+
+### security: dependency alerts, both projects (no change to what the site serves)
+
+GitHub listed 271 open Dependabot alerts, and Dependabot's own fix jobs were failing ("security update not possible"):
+nearly all are in packages other packages bring in. This release fixes the ones that can be fixed without a major
+upgrade of a framework.
+
+**The live site (root, `package-lock.json`).** `npm audit`: 92 → 73 findings, critical 4 → 1.
+
+- `npm audit fix` (no `--force`): 36 packages moved within the ranges their parents ask for.
+- `overrides` (new in `package.json`): `form-data` 4.0.7, `ws` 7.5.16 and 8.23.4, `node-fetch` 2.7.0, `nanoid` 3.3.20,
+  `lodash` 4.18.1 everywhere (the direct dependency is now `^4.18.1`), mocha's `js-yaml` 4.3.3, `minimatch` 3.1.5 and
+  `diff` 5.2.2, graphql-config's `minimatch` 3.1.5, yorkie's `cross-spawn` 6.0.10.
+- Every one of these is used by the build, the tests or the dev server. None is in the JavaScript a visitor loads.
+- Left open, with the reason: `websocket-driver` (critical; dev server only, no fixed version exists);
+  `webpack-dev-server` and `webpack-dev-middleware` (dev server only; the fix is Vue CLI's next major);
+  `serialize-javascript`, `css-what`, `toml`, `@graphql-tools/utils`, `postcss` 7 (build tools; fixes are major
+  versions their parents do not accept); `puppeteer`'s and `exceljs`'s dependencies (audit scripts);
+  `vue`, `vue-template-compiler` (Vue 2 has no fixed version) and `vuetify` (2.5.12 is pinned; the fix is 2.6.10 or
+  later, a change to the interface library that needs its own visual check).
+
+**The Astro site (`astro/`, not deployed).** `pnpm audit`: 199 → 24 findings, critical 3 → 1.
+
+- `pnpm update`: every dependency to the newest version its range allows (Astro 6.4.2 → 6.4.8,
+  `@astrojs/netlify` 7.0.13, `@astrojs/node` 10.1.4, vitest 4.1.12 and so on), which refreshed what they bring in.
+- `pnpm.overrides` (new): `tar` 8, `toml` 5, `sharp` 0.35.6, `minimatch` 11, `css-what` 8.1, `glob` 14 (for 9 and
+  later), `unzipper` 0.12.5, `uuid` 11.
+- `@astrojs/check` is now a dev dependency in its own right. It used to arrive through `astro-seo`, which no longer
+  brings it, and without it `astro check` stops to ask whether to install it. `@astrojs/language-server` is held at
+  2.16.10: 2.17 reports the Alpine `:src="…"` attributes in three Research Hub components as syntax errors.
+- Left open: the alerts fixed only by Astro 7, `@astrojs/netlify` 8, `@astrojs/node` 11 and markdown-it 14
+  (the four open Dependabot pull requests), and what those versions bring in.
+
+Checked: root unit tests (867), a production build, the browser tests (22); Astro unit tests (73), lint,
+`astro check` (0 errors) and a build.
+
 ## [1.5.165] - 2026-12-19
 
 ### fix (Astro): the Astro site's sitemap lists the home page
