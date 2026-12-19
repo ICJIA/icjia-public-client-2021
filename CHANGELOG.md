@@ -84,6 +84,34 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.167] - 2026-12-19
+
+### chore (Astro): Astro 7, the adapters' and markdown-it's new major versions (the Astro site is not deployed)
+
+The four major upgrades Dependabot had open (#95, #76, #75, #85), done together: they depend on each other, and they
+are what the Astro site's remaining security alerts wait on. `pnpm audit` in `astro/`: 24 → 2 findings (both
+moderate), no critical or high.
+
+- `astro` 6.4.8 → 7.5.2, `@astrojs/netlify` 7 → 8.2.15, `@astrojs/node` 10 → 11.2.1, `markdown-it` 12 → 14.3.4 (the
+  version line the live site already uses).
+- `compressHTML: true` in `astro.config.ts`. Astro 7's new default (`'jsx'`) removes all whitespace between elements,
+  as React does; the templates were written for HTML rules, and under it adjacent labels ran together
+  ("AuthorityLoadingSkip to main"). `true` keeps the Astro 6 behaviour.
+- Astro 7 needs Node 22.23.4 or later: `engines.node` says so. CI's `node-version: 22` already resolves to a newer
+  22.x.
+- `playwright` is pinned to 1.60.0, the version of `@playwright/test`. v1.5.166 let it float to 1.66, and with two
+  versions of the runner installed `pnpm test:e2e` found no tests. (CI does not run that suite, so nothing showed.)
+- Checked against Astro 6, side by side on local dev servers:
+  - the repository's visual-regression harness (`scripts/vr`), all 25 routes at the 5 widths: 125 of 125 captures
+    identical, 0.00% difference;
+  - 53 routes (one per section of the sitemap): same status codes, same elements and attributes, same text. The
+    only difference is a space between some adjacent elements where Astro 6 wrote none, which changes no pixel.
+  - unit tests (73), lint, `astro check` (0 errors), build.
+- Known, and not from this release: 6 of the 33 browser tests (`pnpm test:e2e`) fail — the Publications table (4),
+  the search deep link, and the news tag chip. They fail the same way on Astro 6, and on the commit before
+  v1.5.166. The tests look out of date against the pages; they need their own look.
+- The live (Vue) site is unchanged: this release rebuilds it as it was.
+
 ## [1.5.166] - 2026-12-19
 
 ### security: dependency alerts, both projects (no change to what the site serves)

@@ -32,6 +32,12 @@ export default defineConfig({
   // the loading overlay appear as soon as the response paints. The HTML is
   // edge-cached (Durable Cache), so the per-page inline cost is paid once.
   build: { inlineStylesheets: 'always' },
+  // Astro 7 changed the default to 'jsx', which removes ALL whitespace between
+  // elements (as React does). The templates were written for HTML rules, where a
+  // line break between two inline elements is a space: under 'jsx' adjacent
+  // links and labels run together ("AuthorityLoadingSkip to main"). `true` is
+  // the Astro 6 behaviour.
+  compressHTML: true,
   // Astro image optimization for live CMS images (astro:assets — Sharp in dev,
   // Netlify Image CDN on deploy; the Netlify adapter auto-allowlists these hosts
   // for remote_images). NO Thumbor: CMS images are compressed by Astro only and
