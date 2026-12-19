@@ -1,7 +1,7 @@
 // The search's parity with the live site (v1.5.146): the index extras ported
 // from generators/, the closing-day rule without dayjs, and the downloads.
 import { describe, it, expect } from 'vitest';
-import { addKeywords, withoutRetired, labelsByPage, MANUAL_PAGES, partnerRecords, KEYWORDS } from '../../../scripts/search-index-extras.mjs';
+import { addKeywords, withoutRetired, labelsByPage, MANUAL_PAGES, partnerRecords, KEYWORDS, sitemapUrls } from '../../../scripts/search-index-extras.mjs';
 import menus from '../../config/menus.json';
 import { isPastLastDay, isMeetingOver } from './ended.js';
 import { toCsv, toJson, exportFileName, downloadEvent, COLUMNS } from './searchExport.js';
@@ -36,6 +36,23 @@ describe('search index extras (generators/ parity)', () => {
     expect(records.find((r: { altTitle: string }) => r.altTitle === 'R3')?.tags).toContain('website');
     expect(records.filter((r: { contentType: string }) => r.contentType === 'plan').length).toBe(4);
     expect(records.some((r: { fullPath: string }) => r.fullPath.includes('ilheals'))).toBe(false);
+  });
+});
+
+describe('sitemap addresses (generators/searchIndexAndSitemap.js parity)', () => {
+  const ORIGIN = 'https://icjia.illinois.gov';
+  it('lists the home page first: it has no search record (v1.5.164 on the live site)', () => {
+    const urls = sitemapUrls([{ fullPath: '/news/' }], ORIGIN);
+    expect(urls[0]).toBe('https://icjia.illinois.gov/');
+    expect(urls.filter((u) => u === 'https://icjia.illinois.gov/')).toHaveLength(1);
+  });
+  it("ends every address with a slash and leaves out the Partners menu's links and records with no path", () => {
+    expect(
+      sitemapUrls(
+        [{ fullPath: '/about' }, { fullPath: '/news/' }, { fullPath: 'https://other.example/', external: true }, {}],
+        ORIGIN,
+      ),
+    ).toEqual(['https://icjia.illinois.gov/', 'https://icjia.illinois.gov/about/', 'https://icjia.illinois.gov/news/']);
   });
 });
 
