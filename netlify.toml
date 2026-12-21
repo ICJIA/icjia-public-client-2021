@@ -131,22 +131,22 @@
 # dated per quarterly release, so a day of caching is safe; each release
 # ships new filenames (update these blocks when replacing the files).
 [[headers]]
-  for = "/homicide/homicide-reporting-sept2026-A0.pdf"
+  for = "/homicide/homicide-reporting-dec2026-A0.pdf"
   [headers.values]
     Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
 
 [[headers]]
-  for = "/homicide/homicide-reporting-quarterly_totals_sept2026.xlsx"
+  for = "/homicide/homicide-reporting-quarterly_totals_dec2026.xlsx"
   [headers.values]
     Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
 
 [[headers]]
-  for = "/homicide/homicide-reporting-annual_totals_sept2026.xlsx"
+  for = "/homicide/homicide-reporting-annual_totals_dec2026.xlsx"
   [headers.values]
     Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
 
 [[headers]]
-  for = "/homicide/homicide-reporting-12_month_totals_sept2026.xlsx"
+  for = "/homicide/homicide-reporting-12_month_totals_dec2026.xlsx"
   [headers.values]
     Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
 

@@ -84,6 +84,18 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.168] - 2026-12-21
+
+### Homicide Reporting: December 2026 files and dashboard
+
+- The four downloads on `/homicide/` are now the December 2026 release: `homicide-reporting-dec2026-A0.pdf` and the
+  quarterly, annual and 12-month `_totals_dec2026.xlsx` files, in `public/homicide/`. The September files are removed.
+  The PDF scored 100/100 on audit.icjia.app (PDF/UA and WCAG machine checks passed).
+- `Homicide.vue`: download links and the Plausible download paths point at the new files; the dashboard frame now
+  loads the `PA104-0197Clearances2026December` workbook, with the same embed settings as before (no tabs, toolbar
+  at the bottom).
+- `netlify.toml`: the four exact-path cache rules name the new files.
+
 ## [1.5.167] - 2026-12-19
 
 ### chore (Astro): Astro 7, the adapters' and markdown-it's new major versions (the Astro site is not deployed)

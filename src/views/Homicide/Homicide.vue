@@ -31,7 +31,7 @@
           <div class="mb-10">
             <div class="dashboard-embed mx-auto" :style="embedWrapStyle">
               <iframe
-                src="https://public.data.illinois.gov/t/Public/views/PA104-0197Clearances/CrimeClearancesinIllinoisForHomicideandAggravatedAssaultwithaFirearm?:embed=yes&amp;:showVizHome=no&amp;:tabs=no&amp;:toolbar=bottom"
+                src="https://public.data.illinois.gov/t/Public/views/PA104-0197Clearances2026December/CrimeClearancesinIllinoisForHomicideandAggravatedAssaultwithaFirearm?:embed=yes&amp;:showVizHome=no&amp;:tabs=no&amp;:toolbar=bottom"
                 :width="embedWidth"
                 :height="embedHeight"
                 frameborder="0"
@@ -74,12 +74,12 @@
               large
               block
               color="#0d4474"
-              href="/homicide/homicide-reporting-sept2026-A0.pdf"
+              href="/homicide/homicide-reporting-dec2026-A0.pdf"
               target="_blank"
               rel="noopener noreferrer"
               class="download-btn"
               @click="
-                trackDownload('/homicide/homicide-reporting-sept2026-A0.pdf')
+                trackDownload('/homicide/homicide-reporting-dec2026-A0.pdf')
               "
             >
               View/Download PDF
@@ -149,15 +149,15 @@ export default {
       datasets: [
         {
           label: "Quarterly Dataset",
-          file: "/homicide/homicide-reporting-quarterly_totals_sept2026.xlsx",
+          file: "/homicide/homicide-reporting-quarterly_totals_dec2026.xlsx",
         },
         {
           label: "Annual Dataset",
-          file: "/homicide/homicide-reporting-annual_totals_sept2026.xlsx",
+          file: "/homicide/homicide-reporting-annual_totals_dec2026.xlsx",
         },
         {
           label: "Latest 12-Month Dataset",
-          file: "/homicide/homicide-reporting-12_month_totals_sept2026.xlsx",
+          file: "/homicide/homicide-reporting-12_month_totals_dec2026.xlsx",
         },
       ],
     };
