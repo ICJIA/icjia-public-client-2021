@@ -84,6 +84,17 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.169] - 2026-12-21
+
+### Homicide Reporting: earlier quarters' reports stay on the page
+
+- `/homicide/` has a new "Previous Reports" list under the datasets, with the summary report PDF from each earlier
+  quarter (newest first). It starts with September 2026: `homicide-reporting-sept2026-A0.pdf` is back in
+  `public/homicide/` at its old address, with its cache rule in `netlify.toml`.
+- Only the summary report PDFs are kept. Earlier quarters' spreadsheets are not.
+- At each quarterly release, the report being replaced moves to `previousReports` in `Homicide.vue` and keeps its
+  file and its `netlify.toml` block.
+
 ## [1.5.168] - 2026-12-21
 
 ### Homicide Reporting: December 2026 files and dashboard

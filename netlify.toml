@@ -130,8 +130,15 @@
 # SPA route itself and override index.html's must-revalidate. Filenames are
 # dated per quarterly release, so a day of caching is safe; each release
 # ships new filenames (update these blocks when replacing the files).
+# Earlier quarters' summary reports stay on the page ("Previous Reports"), so
+# their blocks stay too.
 [[headers]]
   for = "/homicide/homicide-reporting-dec2026-A0.pdf"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
+
+[[headers]]
+  for = "/homicide/homicide-reporting-sept2026-A0.pdf"
   [headers.values]
     Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
 

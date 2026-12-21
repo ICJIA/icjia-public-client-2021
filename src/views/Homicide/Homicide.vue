@@ -109,6 +109,19 @@
             </v-col>
           </v-row>
 
+          <h3>Previous Reports</h3>
+          <ul class="mb-8">
+            <li v-for="report in previousReports" :key="report.file">
+              <a
+                :href="report.file"
+                target="_blank"
+                rel="noopener noreferrer"
+                @click="trackDownload(report.file)"
+                >Homicide Reporting Summary Report, {{ report.period }} (PDF)</a
+              >
+            </li>
+          </ul>
+
           <h2>Additional NIBRS Information</h2>
           <p>
             Additional information about Illinois NIBRS reporting is available
@@ -158,6 +171,14 @@ export default {
         {
           label: "Latest 12-Month Dataset",
           file: "/homicide/homicide-reporting-12_month_totals_dec2026.xlsx",
+        },
+      ],
+      // Summary reports from earlier quarters, newest first. They are kept for
+      // good: at each quarterly release, move the report it replaces here.
+      previousReports: [
+        {
+          period: "September 2026",
+          file: "/homicide/homicide-reporting-sept2026-A0.pdf",
         },
       ],
     };
