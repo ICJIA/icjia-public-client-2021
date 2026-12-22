@@ -1,5 +1,6 @@
 import DOMPurify from "dompurify";
 import { sanitizeContent, wrapCmsTables } from "@/utils/contentSanitizer";
+import { repairMailtoSpaces } from "@/utils/linkRepair";
 // const config = require("@/config/config.json");
 // import { EventBus } from "@/event-bus.js";
 // const namedHeaders = require("markdown-it-named-headers");
@@ -194,7 +195,7 @@ const fixImageLinks = function (html) {
 };
 
 const renderToHtml = function (markdown) {
-  const raw = md.render(markdown);
+  const raw = md.render(repairMailtoSpaces(markdown));
   const sanitized = DOMPurify.sanitize(raw, {
     ADD_TAGS: ["figure", "figcaption", "iframe", "style"],
     ADD_ATTR: [

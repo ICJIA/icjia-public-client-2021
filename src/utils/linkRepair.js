@@ -41,4 +41,12 @@ function repairLinksInHtml(html) {
   );
 }
 
-module.exports = { repairHref, repairLinksInHtml };
+// [name@x.gov](mailto: name@x.gov): the space after mailto: stops markdown from
+// reading this as a link, and the reader sees the brackets. Runs on the
+// markdown, before it is rendered.
+function repairMailtoSpaces(markdown) {
+  if (typeof markdown !== "string") return markdown;
+  return markdown.replace(/\]\(mailto:[ \t]+(?=[^\s()]+@)/gi, "](mailto:");
+}
+
+module.exports = { repairHref, repairLinksInHtml, repairMailtoSpaces };

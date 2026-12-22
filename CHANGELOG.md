@@ -84,6 +84,14 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.171] - 2026-12-21
+
+### Email links typed with a space after `mailto:` work
+
+- `[name@x.gov](mailto: name@x.gov)` showed its brackets to the reader instead of a link. `repairMailtoSpaces()` in
+  `linkRepair.js` removes the space before the markdown is rendered, on the site and in the Astro copy. One CMS record
+  has such a link: "An Examination of Illinois Sexual Violence Victims" (Research Hub).
+
 ## [1.5.170] - 2026-12-21
 
 ### Retired cja.irc@illinois.gov address replaced

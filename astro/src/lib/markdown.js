@@ -299,7 +299,14 @@ const fixLabelInName = function (html) {
 };
 
 const renderToHtml = function (markdown) {
-  const raw = md.render(markdown || "");
+  // [name@x.gov](mailto: name@x.gov): the space stops markdown from reading a
+  // link (repairMailtoSpaces in the Vue site's src/utils/linkRepair.js).
+  const raw = md.render(
+    (markdown || "").replace(
+      /\]\(mailto:[ \t]+(?=[^\s()]+@)/gi,
+      "](mailto:"
+    )
+  );
   const sanitized = DOMPurify.sanitize(raw, {
     ADD_TAGS: ["figure", "figcaption", "iframe", "style"],
     ADD_ATTR: [

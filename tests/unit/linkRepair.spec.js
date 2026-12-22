@@ -14,7 +14,12 @@
 import { expect } from "chai";
 import fs from "fs";
 import path from "path";
-import { repairHref, repairLinksInHtml } from "@/utils/linkRepair";
+import {
+  repairHref,
+  repairLinksInHtml,
+  repairMailtoSpaces,
+} from "@/utils/linkRepair";
+import { renderToHtml } from "@/services/Markdown";
 import { sanitizeContent } from "@/utils/contentSanitizer";
 
 describe("repairHref()", () => {
@@ -82,6 +87,29 @@ describe("repairLinksInHtml()", () => {
     expect(repairLinksInHtml("<p>No links.</p>")).to.equal("<p>No links.</p>");
     expect(repairLinksInHtml("")).to.equal("");
     expect(repairLinksInHtml(null)).to.equal(null);
+  });
+});
+
+describe("repairMailtoSpaces()", () => {
+  it("makes a link of an email address typed with a space after mailto:", () => {
+    const out = renderToHtml(
+      "Write to [cja.info@illinois.gov](mailto: cja.info@illinois.gov)."
+    );
+    expect(out).to.include('href="mailto:cja.info@illinois.gov"');
+    expect(out).to.include(">cja.info@illinois.gov</a>.");
+    expect(out).to.not.include("](");
+  });
+
+  it("leaves everything else as typed", () => {
+    for (const markdown of [
+      "[a@b.gov](mailto:a@b.gov)",
+      "mailto: a@b.gov",
+      "[a](mailto: nobody)",
+      "",
+    ]) {
+      expect(repairMailtoSpaces(markdown)).to.equal(markdown);
+    }
+    expect(repairMailtoSpaces(null)).to.equal(null);
   });
 });
 
