@@ -84,6 +84,16 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.172] - 2026-12-22
+
+### Footnote return links pass "Label in Name" (WCAG 2.5.3)
+
+- The arrow that ends each footnote was named by an `aria-label` ("Back to text, footnote 3") that did not contain the
+  link's only visible text, the arrow itself. Alfa failed all of them: 7,981 links on 219 pages. The arrow is now hidden
+  from screen readers, and the same words are hidden text (`.sr-only`) in the link. Nothing changes on screen, and a
+  screen reader announces the same words as before.
+- Same change in the Astro copy. The golden files of the articles and grants with footnotes are updated.
+
 ## [1.5.171] - 2026-12-21
 
 ### Email links typed with a space after `mailto:` work

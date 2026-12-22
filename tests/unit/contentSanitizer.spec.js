@@ -887,9 +887,18 @@ describe("fixCmsBreakRuns", () => {
 describe("footnote back-links", () => {
   it("name each back-link by its footnote, and each citation after the first", () => {
     const out = renderToHtml("A[^1] and B[^1] C[^2]\n\n[^1]: one\n[^2]: two");
-    expect(out).to.include('aria-label="Back to text, footnote 1"');
-    expect(out).to.include('aria-label="Back to text, footnote 1, citation 2"');
-    expect(out).to.include('aria-label="Back to text, footnote 2"');
+    expect(out).to.include(
+      '<span class="sr-only">Back to text, footnote 1</span>'
+    );
+    expect(out).to.include(
+      '<span class="sr-only">Back to text, footnote 1, citation 2</span>'
+    );
+    expect(out).to.include(
+      '<span class="sr-only">Back to text, footnote 2</span>'
+    );
+    // The label did not contain the arrow, the link's visible text (WCAG 2.5.3).
+    expect(out).to.not.include('aria-label="Back to text');
+    expect(out).to.include('<span aria-hidden="true">\u21a9');
   });
 });
 
