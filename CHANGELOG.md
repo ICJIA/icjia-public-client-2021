@@ -84,6 +84,15 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.170] - 2026-12-21
+
+### Retired cja.irc@illinois.gov address replaced
+
+- `contentSanitizer.js` now turns `cja.irc@illinois.gov` into `cja.info@illinois.gov` in all CMS content, text and
+  links alike. Two records still hold the old address: the Contact page and the 2016 Research Hub article "An
+  Examination of Illinois Sexual Violence Victims". The CMS records themselves are unchanged.
+- Same correction in the Astro copy of the pipeline, with a unit test and the Contact page's golden file updated.
+
 ## [1.5.169] - 2026-12-21
 
 ### Homicide Reporting: earlier quarters' reports stay on the page

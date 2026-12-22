@@ -892,3 +892,18 @@ describe("footnote back-links", () => {
     expect(out).to.include('aria-label="Back to text, footnote 2"');
   });
 });
+
+describe("retired cja.irc@illinois.gov address", () => {
+  it("becomes cja.info in both the visible text and the mail link", () => {
+    const out = renderToHtml("Email: cja.irc@illinois.gov");
+    expect(out).to.include('href="mailto:cja.info@illinois.gov"');
+    expect(out).to.include(">cja.info@illinois.gov</a>");
+    expect(out).to.not.include("cja.irc");
+  });
+
+  it("is replaced in plain CMS text, leaving other addresses alone", () => {
+    expect(
+      deepSanitize({ body: "CJA.IRC@illinois.gov, cja.foia@illinois.gov" })
+    ).to.deep.equal({ body: "cja.info@illinois.gov, cja.foia@illinois.gov" });
+  });
+});

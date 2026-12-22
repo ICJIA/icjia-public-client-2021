@@ -70,6 +70,8 @@ const MISSPELLINGS = [
   [/\bseperately\b/gi, "separately"],
   [/\bsubtance\b/gi, "substance"],
   [/\bTThe\b/g, "The"],
+  // Retired mailbox still typed in CMS records (2026-12-21)
+  [/\bcja\.irc@illinois\.gov\b/gi, "cja.info@illinois.gov"],
 ];
 
 function fixMisspellings(text) {
