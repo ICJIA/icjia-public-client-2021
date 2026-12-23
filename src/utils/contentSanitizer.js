@@ -248,6 +248,11 @@ function fixCmsTables(html) {
     // the table presentational and skip the data-table passes.
     if (markPresentationalIfSingleColumn(doc, table)) return;
 
+    // Repairs to what the author typed, before headers are worked out.
+    dropSurplusBlankHeader(table);
+    joinRepeatedLabels(doc, table);
+    promoteSubheadingRows(doc, table);
+
     // Always run the simple-table pass first — it promotes row-label
     // <td>s to <th scope="row"> and ensures <th scope="col"> on the
     // header row. Then always run the complex-table pass to assign
@@ -466,7 +471,8 @@ function isLikelyHeaderRow(row) {
 // kept on the table as data-row-headers="none": later passes see <th> cells
 // and cannot tell an inferred header row from an authored one.
 const NO_ROW_HEADERS_ATTR = "data-row-headers";
-const NUMBER_RX = /^[$(<>~+\-–]*[\d.,]+%?\)?\*?$/;
+// A number, with or without a count or share after it: "1,032", "30.8 (4)".
+const NUMBER_RX = /^[$(<>~+\-–]*[\d.,]+%?\)?\*?(\s*\([\d.,]+%?\))?$/;
 
 const cellText = (cell) => {
   const sr = cell.querySelector(".sr-only");
@@ -549,6 +555,90 @@ function inferHeaderRows(doc, table) {
     .slice(0, headerCount)
     .forEach((row) => promoteRowTdsToColumnHeaders(doc, row));
   if (!firstColumnLabelsRows) table.setAttribute(NO_ROW_HEADERS_ATTR, "none");
+}
+
+// ── Repairs to CMS tables as typed (WCAG 1.3.1) ────────────────────────
+
+const isBlankCell = (cell) =>
+  !cellText(cell) && !cell.querySelector(CELL_MEDIA_SELECTOR);
+const rowWidth = (row) =>
+  Array.from(row.children).reduce((n, c) => n + cellSpan(c, "colspan"), 0);
+const hasRowspan = (table) =>
+  Array.from(table.querySelectorAll("[rowspan]")).some(
+    (cell) => cellSpan(cell, "rowspan") > 1
+  );
+
+// A stray "|" at the start of the header line puts a blank cell before the
+// first heading. Every heading then stands one column to the right of its
+// data, and "County" is announced under "Housing authority". Remove the blank
+// when the header row is exactly one cell wider than every other row.
+function dropSurplusBlankHeader(table) {
+  const rows = Array.from(table.querySelectorAll("tr"));
+  if (rows.length < 2 || hasRowspan(table)) return;
+  const [header, ...body] = rows;
+  const first = header.children[0];
+  if (!first || cellSpan(first, "colspan") > 1 || !isBlankCell(first)) return;
+  const width = rowWidth(header);
+  if (width > 2 && body.every((row) => rowWidth(row) === width - 1))
+    first.remove();
+}
+
+// "Age | 25 - 35 | 30.8", then "(blank) | 36 - 50 | 38.5": the blank means
+// "as above". Let the label span its rows, so each value is announced with it,
+// and make the second column's items ("36 - 50") headers of their rows. Only
+// where every row with a blank first cell is an item beside numbers.
+function joinRepeatedLabels(doc, table) {
+  if (hasRowspan(table)) return;
+  const rows = Array.from(table.querySelectorAll("tbody tr"));
+  const isItem = (cell) =>
+    !isBlankCell(cell) && !NUMBER_RX.test(cellText(cell));
+  const itemRow = ({ children: [, item, ...values] }) =>
+    item &&
+    isItem(item) &&
+    values.some((c) => !isBlankCell(c)) &&
+    values.every((c) => isBlankCell(c) || NUMBER_RX.test(cellText(c)));
+  const blank = rows.filter((r) => r.children[0] && isBlankCell(r.children[0]));
+  if (!blank.length || rows[0] === blank[0] || !rows.every(itemRow)) return;
+  let label = null;
+  rows.forEach((row) => {
+    const [first, item] = row.children;
+    promoteRowLabel(doc, item);
+    if (!isBlankCell(first)) {
+      label = first;
+      return;
+    }
+    label.setAttribute("rowspan", cellSpan(label, "rowspan") + 1);
+    first.remove();
+  });
+}
+
+// A row in the body that heads the rows under it: "(blank) | Number | %", or
+// a new set of column headings part-way down. Its first cell is blank, its
+// other cells are words or years, and the rows below are labels beside numbers.
+function promoteSubheadingRows(doc, table) {
+  if (hasRowspan(table) || !table.querySelector("th")) return;
+  const rows = Array.from(table.querySelectorAll("tbody tr"));
+  const isSubheading = rows.map((row) => {
+    const [first, ...rest] = row.children;
+    const filled = rest.filter((cell) => !isBlankCell(cell));
+    return (
+      Boolean(first) &&
+      isBlankCell(first) &&
+      filled.length > 1 &&
+      filled.every((cell) => {
+        const text = cellText(cell);
+        return !NUMBER_RX.test(text) || /^(19|20)\d\d$/.test(text);
+      })
+    );
+  });
+  rows.forEach((row, i) => {
+    if (!isSubheading[i]) return;
+    const next = isSubheading.indexOf(true, i + 1);
+    const below = rows.slice(i + 1, next === -1 ? undefined : next);
+    if (!labelsBesideNumbers(below)) return;
+    // Blank cells become spacers, as in the header row (demoteEmptyHeaderCells).
+    promoteRowTdsToColumnHeaders(doc, row);
+  });
 }
 
 function fixSimpleTable(doc, table) {
@@ -764,7 +854,9 @@ function fixComplexTable(doc, table, tableIndex, idPrefix = "cmstbl") {
     const cells = row.querySelectorAll("th, td");
     cells.forEach((cell) => {
       while (colIdx < numCols && cellGrid[rowIdx][colIdx] !== cell) colIdx++;
-      if (cell.tagName === "TD") {
+      // A spacer (demoteEmptyHeaderCells) holds nothing for headers to name.
+      const spacer = cell.getAttribute("role") === "presentation";
+      if (cell.tagName === "TD" && !spacer) {
         const cs = parseInt(cell.getAttribute("colspan") || "1", 10);
         const headerIds = new Set();
         // Include every <th> above, not just the closest — group headers
@@ -786,6 +878,10 @@ function fixComplexTable(doc, table, tableIndex, idPrefix = "cmstbl") {
             ) {
               headerIds.add(above.getAttribute("id"));
               lastSeen = above;
+            } else if (lastSeen && above && above.tagName === "TD") {
+              // Data above these headers: headings further up belong to it,
+              // and a new set part-way down the table replaces them.
+              if (!isBlankCell(above)) break;
             }
           }
         }
@@ -801,7 +897,7 @@ function fixComplexTable(doc, table, tableIndex, idPrefix = "cmstbl") {
           if (!nearest) {
             nearest = left;
             headerIds.add(left.getAttribute("id"));
-          } else if (cellSpan(left, "rowspan") > 1) {
+          } else if (cellSpan(left, "rowspan") > 1 || isRowHeader(left)) {
             headerIds.add(left.getAttribute("id"));
           }
         }

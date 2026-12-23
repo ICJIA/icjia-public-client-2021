@@ -207,6 +207,90 @@ describe("fixCmsTables — tables authored without <th>", () => {
   });
 });
 
+describe("tables as typed in the CMS — headings, sub-headings, repeated labels", () => {
+  // Each cell as "H:" or "d:" and its text; a value also lists the text of the
+  // headers it points at.
+  const read = (markdown) => {
+    const doc = new DOMParser().parseFromString(
+      renderToHtml(markdown),
+      "text/html"
+    );
+    return Array.from(doc.querySelectorAll("tr")).map((tr) =>
+      Array.from(tr.children).map((cell) => {
+        const text = cell.textContent.trim();
+        if (cell.tagName === "TH") return `H:${text}`;
+        if (cell.getAttribute("role") === "presentation") return "spacer";
+        const ids = (cell.getAttribute("headers") || "").split(" ");
+        const names = ids.map((id) => doc.getElementById(id)?.textContent);
+        return `d:${text} <${names.join(", ")}>`;
+      })
+    );
+  };
+
+  it("removes a stray blank cell before the headings", () => {
+    const rows = read(
+      "  | Authority | Type | Population |\n| :-- | :-- | --: |\n| Alton | City | 24,967 |\n| Bond | County | 16,576 |"
+    );
+    expect(rows[0]).to.deep.equal(["H:Authority", "H:Type", "H:Population"]);
+    expect(rows[1][1]).to.equal("d:City <Type, Alton>");
+  });
+
+  it("keeps the blank corner of a table whose rows are as wide as its header", () => {
+    const rows = read("| | n | % |\n|---|---|---|\n| Alton | 1 | 2 |");
+    expect(rows[0]).to.deep.equal(["spacer", "H:n", "H:%"]);
+  });
+
+  it("makes a row of sub-headings under spanning headings column headers", () => {
+    const rows = read(
+      "| | Men || Women ||\n|---|---|---|---|---|\n| | Number | % | Number | % |\n| Applied | 82 | 20.4 | 24 | 60.4 |\n| Denied | 12 | 41.4 | 16 | 55.2 |"
+    );
+    expect(rows[1]).to.deep.equal([
+      "spacer",
+      "H:Number",
+      "H:%",
+      "H:Number",
+      "H:%",
+    ]);
+    expect(rows[2][2]).to.equal("d:20.4 <%, Men, Applied>");
+  });
+
+  it("names values by the headings nearest above, when a table starts a new set", () => {
+    const rows = read(
+      "| | Small | Large |\n|---|---|---|\n| Agree | 1.0 | 2.0 |\n| | Low | High |\n| Agree | 3.0 | 4.0 |"
+    );
+    expect(rows[1][1]).to.equal("d:1.0 <Small, Agree>");
+    expect(rows[2]).to.deep.equal(["spacer", "H:Low", "H:High"]);
+    expect(rows[3][1]).to.equal("d:3.0 <Low, Agree>");
+  });
+
+  it("reads years as headings, in the column they were typed in", () => {
+    const rows = read(
+      "| Variable | Year || Total |\n|---|---|---|---|\n| | 2019 | 2020 | |\n| Filed | 34 | 19 | 53 |"
+    );
+    expect(rows[1]).to.deep.equal(["spacer", "H:2019", "H:2020", "spacer"]);
+    expect(rows[2][1]).to.equal("d:34 <2019, Year, Filed>");
+  });
+
+  it("joins a blank first cell to the label above it", () => {
+    const rows = read(
+      "| | | % (n) |\n|---|---|---|\n| Gender | Female | 100 (13) |\n| Age | 25 - 35 | 30.8 (4) |\n| | 36 - 50 | 38.5 (5) |"
+    );
+    expect(rows[1][2]).to.equal("d:100 (13) <% (n), Female, Gender>");
+    expect(rows[3]).to.deep.equal([
+      "H:36 - 50",
+      "d:38.5 (5) <% (n), 36 - 50, Age>",
+    ]);
+  });
+
+  it("leaves blank first cells alone where the rows are not items beside numbers", () => {
+    const rows = read(
+      "| Name | Role | Office |\n|---|---|---|\n| Ann | Chair | Chicago |\n| | Member | Joliet |"
+    );
+    expect(rows[2]).to.have.length(3);
+    expect(rows[2][1]).to.match(/^d:Member/);
+  });
+});
+
 describe("fixCmsTables — rows grouped under a label spanning them", () => {
   // The four Research Hub tables whose values were announced under other
   // rows' headers or without their group, as authored in the CMS (width,
