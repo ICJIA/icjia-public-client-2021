@@ -144,12 +144,17 @@ const fixTableHeaders = function (html) {
     // Pass 2: fix misaligned rows with an extra empty leading cell
     const headerRow = table.querySelector("thead tr");
     if (!headerRow) return;
-    const colCount = headerRow.children.length;
+    const widthOf = (cells) =>
+      cells.reduce(
+        (sum, c) => sum + (parseInt(c.getAttribute("colspan"), 10) || 1),
+        0
+      );
+    const colCount = widthOf(Array.from(headerRow.children));
 
     table.querySelectorAll("tbody tr").forEach((row) => {
       const cells = Array.from(row.children);
       if (
-        cells.length === colCount + 1 &&
+        widthOf(cells) === colCount + 1 &&
         cells[0].tagName === "TD" &&
         !cells[0].textContent.trim()
       ) {

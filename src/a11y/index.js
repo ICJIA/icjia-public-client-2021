@@ -240,7 +240,9 @@ const fixEmptyContainers = function () {
     // <th> cells are intentionally skipped — an empty header commonly
     // marks a corner/spacer position, and filling it would mislead
     // screen readers into announcing "No data" as a column/row label.
+    // So are the blank corners the content pipeline marks as spacers.
     container.querySelectorAll("td").forEach((cell) => {
+      if (cell.getAttribute("role") === "presentation") return;
       if (cell.textContent.trim()) return;
       if (
         cell.querySelector(

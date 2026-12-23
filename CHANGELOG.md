@@ -84,6 +84,26 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.174] - 2026-12-23
+
+### Research Hub tables: every value is announced with its own headings (WCAG 1.3.1)
+
+Alfa and axe-core failed 46 table cells in seven articles. All 304 tables in the published CMS content were rendered
+before and after the change: 21 differ, each one checked, and no text was lost. In `contentSanitizer.js` and
+`Markdown.js`:
+
+- **Headings one column off.** A stray `|` before the header line put a blank cell first, so "County" stood under
+  "Housing authority" (2025 housing report, Table 2). The blank is removed.
+- **Rows of sub-headings** ("Number | %" under "Men", "2019 | 2020" under "Year", a new set part-way down) are now column
+  headers. Values below a new set are named by it, and no longer by the set it replaces.
+- **Blank cells that mean "as above"** ("Age", then blanks beside "36 - 50" and "50+"): the label now spans its rows, and
+  the items are headers of their rows.
+- The check for a surplus blank cell counted cells, not columns, so under headings that span two columns it missed one
+  (2023 housing report) and removed a blank that was needed: the firearm restraining order article showed 2020 in the
+  column for 2019.
+- Blank corner cells stay blank. `fixEmptyContainers()` filled them with "No data" on the page.
+- The Astro copy is unchanged: its table code is older and does not have the functions these repairs build on.
+
 ## [1.5.173] - 2026-12-22
 
 ### Footnotes on grant pages no longer open the home page
