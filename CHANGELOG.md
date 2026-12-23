@@ -84,6 +84,17 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.173] - 2026-12-22
+
+### Footnotes on grant pages no longer open the home page
+
+- `index.html` has `<base href="/">`, so a plain `#fn4` link meant `/#fn4`: a footnote on a funding page, and the arrow
+  back from it, opened the home page. Research Hub articles and the contents lists had their own click handling; no other
+  page did. `followInPageLink()` (`src/utils/inPageLink.js`), on the content area in `App.vue`, now handles any link to a
+  place on the same page: it scrolls there, below the fixed header, and moves keyboard focus (WCAG 2.4.3).
+- Unit tests, and a browser test that follows a footnote there and back by mouse and by keyboard.
+- The Astro copy has no `<base>` and is not affected.
+
 ## [1.5.172] - 2026-12-22
 
 ### Footnote return links pass "Label in Name" (WCAG 2.5.3)
