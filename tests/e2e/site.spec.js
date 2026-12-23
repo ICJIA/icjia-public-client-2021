@@ -272,3 +272,32 @@ test.describe("Search", () => {
     ).toBeVisible();
   });
 });
+
+test.describe("Content that arrives late", () => {
+  // Longer than the repair that runs two seconds after a page opens
+  const slow = async (page) =>
+    page.route(/icjia-api\.cloud\/(?!uploads)/, async (route) => {
+      await new Promise((resolve) => setTimeout(resolve, 3000));
+      await route.fallback();
+    });
+
+  test("the home page's images are repaired as on a fast connection", async ({
+    page,
+  }) => {
+    const home = saved("query Home");
+    await slow(page);
+    await open(page, "/");
+    await page
+      .getByText(home.posts[0].title, { exact: false })
+      .first()
+      .scrollIntoViewIfNeeded();
+    await expect(page.locator(".v-image__image").first()).toBeAttached();
+    await expect(page.locator('[aria-label=""]')).toHaveCount(0);
+    // Images inside CMS text are left as they are
+    await expect(
+      page.locator(
+        ".v-image__image:not([aria-hidden='true']):not(.markdown-body *)"
+      )
+    ).toHaveCount(0);
+  });
+});

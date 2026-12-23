@@ -20,6 +20,8 @@ import {
   fixInlineColorContrast,
   fixLabelInName,
   fixTableCellContext,
+  fixVuetifyEmptyContainers,
+  watchLateContent,
 } from "@/a11y/index";
 import { fixCmsTables } from "@/utils/contentSanitizer";
 
@@ -753,5 +755,88 @@ describe("fixLabelInName() — icon buttons", () => {
     fixLabelInName();
     expect(document.querySelector("button").hasAttribute("aria-label")).to.be
       .false;
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Repairs that run again as content arrives
+// ---------------------------------------------------------------------------
+describe("repairs undone once their reason is gone", () => {
+  it("shows a container again that was hidden while it was empty", () => {
+    document.body.innerHTML = '<div class="v-responsive__content"></div>';
+    const el = document.body.firstChild;
+    fixVuetifyEmptyContainers();
+    expect(el.getAttribute("aria-hidden")).to.equal("true");
+    el.innerHTML = '<a href="/news/">All news</a>';
+    fixVuetifyEmptyContainers();
+    fixAriaHiddenFocus();
+    expect(el.hasAttribute("aria-hidden")).to.equal(false);
+    expect(el.hasAttribute("role")).to.equal(false);
+    expect(el.firstChild.hasAttribute("tabindex")).to.equal(false);
+  });
+
+  it("leaves a filled container alone that something else hid", () => {
+    document.body.innerHTML =
+      '<div class="v-image__placeholder" aria-hidden="true">Loading</div>';
+    fixVuetifyEmptyContainers();
+    expect(document.body.firstChild.getAttribute("aria-hidden")).to.equal(
+      "true"
+    );
+  });
+
+  it("puts controls back in the tab order when they are no longer hidden", () => {
+    document.body.innerHTML =
+      '<div aria-hidden="true"><button>A</button><p tabindex="0">B</p><i tabindex="-1">C</i></div>';
+    const [button, p, i] = document.body.firstChild.children;
+    fixAriaHiddenFocus();
+    fixAriaHiddenFocus();
+    expect(button.getAttribute("tabindex")).to.equal("-1");
+    document.body.firstChild.removeAttribute("aria-hidden");
+    fixAriaHiddenFocus();
+    expect(button.hasAttribute("tabindex")).to.equal(false);
+    expect(p.getAttribute("tabindex")).to.equal("0");
+    expect(i.getAttribute("tabindex")).to.equal("-1");
+  });
+
+  it("removes a blank row from a CMS table, not from a Vuetify table", () => {
+    const table = "<table><tbody><tr></tr><tr><td>1</td></tr></tbody></table>";
+    document.body.innerHTML = `<div class="markdown-body">${table}<div class="v-data-table">${table}</div></div>`;
+    fixEmptyContainers();
+    const [cms, vuetify] = document.querySelectorAll("table");
+    expect(cms.querySelectorAll("tr")).to.have.length(1);
+    expect(vuetify.querySelectorAll("tr")).to.have.length(2);
+  });
+});
+
+describe("watchLateContent()", () => {
+  const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+  afterEach(() => {
+    window._lateContentObserver.disconnect();
+    delete window._lateContentObserver;
+  });
+
+  it("repairs what is added later, each time, and then rests", async () => {
+    watchLateContent();
+    for (let round = 0; round < 2; round++) {
+      const image = document.createElement("div");
+      image.className = "v-image";
+      image.setAttribute("aria-label", "");
+      image.innerHTML = '<div class="v-image__image"></div>';
+      document.body.appendChild(image);
+      await wait(350);
+      expect(image.hasAttribute("aria-label")).to.equal(false);
+      expect(image.firstChild.getAttribute("aria-hidden")).to.equal("true");
+    }
+    let changes = 0;
+    const seen = new MutationObserver((records) => (changes += records.length));
+    seen.observe(document.body, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+    });
+    await wait(600);
+    seen.disconnect();
+    expect(changes).to.equal(0);
   });
 });

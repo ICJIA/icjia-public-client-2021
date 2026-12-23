@@ -230,8 +230,10 @@ const EMPTY_CELL_FILL_HTML =
 const fixEmptyContainers = function () {
   const containers = document.querySelectorAll(".article-body, .markdown-body");
   containers.forEach((container) => {
-    // Remove completely empty <tr> rows
+    // Remove completely empty <tr> rows, but not a Vuetify table's: Vue still
+    // manages those, and places new rows next to them (a loading row is one).
     container.querySelectorAll("tr").forEach((tr) => {
+      if (tr.closest(".v-data-table")) return;
       if (!tr.textContent.trim() && !tr.querySelector("img, svg, iframe")) {
         tr.remove();
       }
@@ -855,14 +857,27 @@ const fixDataTableHeaders = function () {
 
 // Fix aria-hidden-focus — Vuetify data tables with row-click handlers can
 // leave focusable elements inside aria-hidden containers (collapsed expand
-// rows, hidden pagination rows). Remove them from tab order.
+// rows, hidden pagination rows). Remove them from tab order, and put them back
+// once nothing around them is hidden any more.
+const tabindexBefore = new WeakMap();
+
 const fixAriaHiddenFocus = function () {
+  document.querySelectorAll('[tabindex="-1"]').forEach((el) => {
+    if (!tabindexBefore.has(el) || el.closest('[aria-hidden="true"]')) return;
+    const before = tabindexBefore.get(el);
+    if (before === null) el.removeAttribute("tabindex");
+    else el.setAttribute("tabindex", before);
+    tabindexBefore.delete(el);
+  });
   const hiddenEls = document.querySelectorAll('[aria-hidden="true"]');
   hiddenEls.forEach((el) => {
     const focusable = el.querySelectorAll(
       'a[href], button, input, select, textarea, [tabindex]:not([tabindex="-1"])'
     );
     focusable.forEach((f) => {
+      const before = f.getAttribute("tabindex");
+      if (before === "-1") return;
+      tabindexBefore.set(f, before);
       f.setAttribute("tabindex", "-1");
     });
   });
@@ -994,6 +1009,10 @@ const hasStructuralAncestor = function (el) {
   return false;
 };
 
+// Containers hidden below because they were empty. One that fills up later (a
+// menu, an image's caption) is shown to assistive technology again.
+const hiddenAsEmpty = new WeakSet();
+
 const fixVuetifyEmptyContainers = function () {
   // Belt-and-suspenders cleanup: if a prior build's over-broad selector
   // left aria-hidden/presentation on a structural container (e.g.
@@ -1034,6 +1053,12 @@ const fixVuetifyEmptyContainers = function () {
         if (STRUCTURAL_CLASSES_NEVER_HIDE.has(tok)) return;
       }
     }
+    if (hiddenAsEmpty.has(el) && !elementIsEmpty(el)) {
+      el.removeAttribute("role");
+      el.removeAttribute("aria-hidden");
+      hiddenAsEmpty.delete(el);
+      return;
+    }
     if (el.getAttribute("aria-hidden") === "true") return;
     const role = el.getAttribute("role");
     if (role === "presentation" || role === "none") return;
@@ -1044,6 +1069,7 @@ const fixVuetifyEmptyContainers = function () {
     void hasStructuralAncestor;
     el.setAttribute("role", "presentation");
     el.setAttribute("aria-hidden", "true");
+    hiddenAsEmpty.add(el);
   });
 };
 
@@ -1090,6 +1116,8 @@ export {
   fixAriaHiddenFocus,
   fixEmptyAriaLabel,
   fixVuetifyEmptyContainers,
+  repairLateContent,
+  watchLateContent,
 };
 
 // Fix "Table cell missing context" (sia-r77) — CMS-authored tables from
@@ -1150,4 +1178,53 @@ const fixTableCellContext = function () {
     fixSimpleTable(document, table);
     fixComplexTable(document, table, tableIndex, "tbl");
   });
+};
+
+// The repairs for content that arrives after a page has opened: CMS text,
+// cards, images. Each can run any number of times on the same page.
+const repairLateContent = function () {
+  fixHeadingOrder();
+  fixFootnoteTargetSize();
+  fixEmptyTableHeaders();
+  fixChipContrast();
+  fixOverlayContainer();
+  fixNavHeaderRoles();
+  fixNestedInteractive();
+  fixInvalidRoles();
+  fixAriaRoleAttribute();
+  fixProhibitedAriaOnImg();
+  fixProhibitedAriaOnLinks();
+  fixCarouselItemRoles();
+  fixLabelInName();
+  fixFormFieldLabels();
+  fixTableCellContext();
+  fixEmptyContainers();
+  fixInlineColorContrast();
+  fixDataTableHeaders();
+  fixEmptyAriaLabel();
+  fixVuetifyEmptyContainers();
+  // After fixVuetifyEmptyContainers: it decides what is hidden
+  fixAriaHiddenFocus();
+};
+
+// Run them whenever elements are added, however late: over a slow connection
+// content can come in long after any fixed delay. At most once every 250 ms.
+const watchLateContent = function () {
+  if (window._lateContentObserver) return;
+  let timer = null;
+  const observer = new MutationObserver((records) => {
+    if (timer) return;
+    const added = records.some((record) =>
+      Array.from(record.addedNodes).some((node) => node.nodeType === 1)
+    );
+    if (!added) return;
+    timer = setTimeout(() => {
+      timer = null;
+      repairLateContent();
+      // What the repairs themselves added needs no second look
+      observer.takeRecords();
+    }, 250);
+  });
+  observer.observe(document.body, { childList: true, subtree: true });
+  window._lateContentObserver = observer;
 };
