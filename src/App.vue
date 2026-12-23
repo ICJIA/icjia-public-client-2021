@@ -68,9 +68,7 @@ import {
   fixCarouselArrows,
   fixTableRowKeyboard,
   fixChipContrast,
-  fixHeadingOrder,
   fixEmptyTableHeaders,
-  fixFootnoteTargetSize,
   fixLinksInTextBlocks,
   fixNavHeaderRoles,
   fixOverlayContainer,
@@ -80,15 +78,14 @@ import {
   fixCarouselItemRoles,
   fixLabelInName,
   fixFormFieldLabels,
-  fixTableCellContext,
   fixAriaRoleAttribute,
   fixProhibitedAriaOnLinks,
-  fixEmptyContainers,
-  fixInlineColorContrast,
   fixDataTableHeaders,
   fixAriaHiddenFocus,
   fixEmptyAriaLabel,
   fixVuetifyEmptyContainers,
+  repairLateContent,
+  watchLateContent,
 } from "@/a11y";
 
 export default {
@@ -222,30 +219,8 @@ export default {
         // in the same pass (otherwise sia-r17 "Hidden element has
         // focusable content" fires until the next route change).
         fixAriaHiddenFocus();
-        // Delayed fixes for CMS content that loads asynchronously
-        setTimeout(() => {
-          fixHeadingOrder();
-          fixFootnoteTargetSize();
-          fixEmptyTableHeaders();
-          fixChipContrast();
-          fixOverlayContainer();
-          fixNavHeaderRoles();
-          fixNestedInteractive();
-          fixInvalidRoles();
-          fixAriaRoleAttribute();
-          fixProhibitedAriaOnImg();
-          fixProhibitedAriaOnLinks();
-          fixCarouselItemRoles();
-          fixLabelInName();
-          fixFormFieldLabels();
-          fixTableCellContext();
-          fixEmptyContainers();
-          fixInlineColorContrast();
-          fixDataTableHeaders();
-          fixEmptyAriaLabel();
-          fixVuetifyEmptyContainers();
-          fixAriaHiddenFocus();
-        }, 2000);
+        // Content that loads later still is repaired by watchLateContent()
+        setTimeout(repairLateContent, 2000);
       });
     },
 
@@ -297,6 +272,7 @@ export default {
     this.getBottomContextMenu();
     this.checkForDisclaimer();
     this.fixA11y();
+    watchLateContent();
   },
   async created() {},
 };

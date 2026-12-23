@@ -84,6 +84,24 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.175] - 2026-12-23
+
+### The accessibility repairs also reach content that arrives late (WCAG 4.1.2)
+
+The repairs in `src/a11y/index.js` ran when a page opened and once more two seconds later. Anything the CMS delivered
+after that, as happens over a slow connection, was never repaired. With the CMS answers held back three seconds, eight
+images on the home page kept an empty `aria-label`.
+
+- **`watchLateContent()`** runs the same repairs whenever elements are added to the page, at most once every 250 ms. The
+  home page now ends up the same over a slow connection as over a fast one. A run took 2 ms or less on the six pages
+  measured.
+- Running more often made three repairs unsafe as they were, so they changed:
+  - A container hidden from screen readers because it was empty (a menu, an image's caption) is shown again once it has
+    content.
+  - Links and buttons taken out of the tab order because something around them was hidden are put back when it no longer
+    is.
+  - Blank rows are no longer removed from Vuetify's own tables, which Vue still manages.
+
 ## [1.5.174] - 2026-12-23
 
 ### Research Hub tables: every value is announced with its own headings (WCAG 1.3.1)
