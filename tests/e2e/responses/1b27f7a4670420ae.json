@@ -1,0 +1,72 @@
+{
+ "request": "POST https://agency.icjia-api.cloud/graphql",
+ "body": "{\"query\":\"\\n  query singleGrant($slug: String!) {\\n    grants(where: { slug: $slug }) {\\n      id\\n      created_at\\n      updated_at\\n      title\\n      slug\\n      summary\\n      body\\n      start\\n      end\\n      category\\n      published_at\\n      biographies {\\n        title: fullName\\n        slug\\n      }\\n      attachments {\\n        updated_at\\n        created_at\\n        size\\n        name\\n        ext\\n        url\\n      }\\n      programs {\\n        title\\n        slug\\n      }\\n      posts {\\n        title\\n        slug\\n      }\\n      biographies {\\n        title: fullName\\n        slug\\n      }\\n      tags {\\n        title\\n        slug\\n      }\\n    }\\n  }\\n\",\"variables\":{\"slug\":\"adult-redeploy-illinois-implementation-grants\"}}",
+ "data": {
+  "data": {
+   "grants": [
+    {
+     "id": "264",
+     "created_at": "2021-12-28T20:28:04.391Z",
+     "updated_at": "2022-01-07T14:03:40.972Z",
+     "title": "Adult Redeploy Illinois Implementation Grants",
+     "slug": "adult-redeploy-illinois-implementation-grants",
+     "summary": "The Illinois Criminal Justice Information Authority is requesting proposals for Adult Redeploy Illinois (ARI) implementation grants. Grants will be made with SFY22 ARI General Revenue funds. A total of $50,000 in funding in Adult Redeploy Illinois is available through this solicitation for use over a period of 5 months. ",
+     "body": "\n[Link to NOFO Instructions](https://agency.icjia-api.cloud/uploads/ARISFY_22_NOFO_Instructions_78f48a9078.pdf) {.text-center .nofo-link}  \n\n\nThe Illinois Criminal Justice Information Authority is requesting proposals for Adult Redeploy Illinois (ARI) implementation grants. Grants will be made with SFY22 ARI General Revenue funds. A total of $50,000 in funding in Adult Redeploy Illinois is available through this solicitation for use over a period of 5 months. \n\n**Application deadline: January 18, 2022**\n\n## Program Requirements\n\nThe purpose of this funding opportunity is to expand ARI through grants to local jurisdictions for program implementation with the overall goal to reduce the number of people committed to prison on probation-eligible charges. ARI funds can be used to create or enhance local programs that assess individuals’ risk, needs, and strengths and offer a continuum of evidence-based sanctions and treatment alternatives to incarceration focused on rehabilitation and accountability over punishment. Results expected from ARI include reduced prison admissions, lowered cost to taxpayers, and an end to the expensive and ineffective cycle of crime and incarceration. \n\n\nBackground. The CRA, ARI’s enabling legislation, was enacted in 2009 to improve outcomes in the Illinois criminal justice system by requiring the use of validated assessments, evidence-based and promising practices, and performance measurement and evaluation. The purpose of the CRA was to “create an infrastructure to provide effective resources and services to incarcerated individuals and individuals supervised in the locality; to hold offenders accountable; to successfully rehabilitate offenders to prevent future involvement with the criminal justice system; to measure the overall effectiveness of the criminal justice system in achieving this policy; and to create the Adult Redeploy Illinois program.” [^1]: (730 ILCS 190/5(a).  Companion legislation created the Illinois Sentencing Policy Advisory Council to collect and analyze data on sentencing policies and practices to determine outcomes and system-wide fiscal impact. \n\n\nARI is modeled after the successful juvenile Redeploy Illinois program in the Illinois Department of Human Services. ARI is an example of “performance incentive funding,” a best practice to align fiscal and operational responsibility for justice-involved individuals at the local level to produce better public safety outcomes at a lower cost. ARI also draws on concepts of justice reinvestment, using data to implement strategies intended to drive down corrections costs and free up dollars for investment in community-based programs addressing recidivism.\n\n\nThe goals of ARI are to:\n\n-\tReduce crime and recidivism in a way that is cost efficient for taxpayers.\n-\tProvide financial incentives to counties or judicial circuits to create effective local level evidence informed services.\n-\tEncourage the successful local supervision of eligible individuals and their reintegration into the locality while holding them accountable.\n-\tPerform rigorous data collection and analysis to assess the outcomes of the programs.\n\n[^1]: (SeeFootnote1).\n\n## Eligibility Information\n\nAgencies must be pre-qualified through the Grant Accountability and Transparency Act (GATA) Grantee Portal, [https://grants.illinois.gov/portal/](https://grants.illinois.gov/portal/), to become eligible to apply for an award.  Applicants must be in good standing with all GATA pre-qualification requirements and received approval of the Internal Control Questionnaire (ICQ) SFY 22, and Programmatic Risk Assessment, before the execution of the grant agreement. \n\t\n## Eligible Applicants\n\nThis solicitation is open to county units of government or judicial circuits. A county may submit on behalf of a group of counties or a judicial circuit. Other units of local government, private agencies or not-for-profit organizations are not eligible to apply; however, the applicant jurisdiction may include subawards or subcontracts for services with these entities as part of the program design and budget (see Section D, 6h). \n\nOnly jurisdictions with a completed local plan (using the local plan template) may apply for implementation funds. Preference will be given to those jurisdictions whose local plans have received prior ARI Oversight Board approval. \n\n## Deadline\n\nCompleted application materials must be emailed to [CJA.AdultRedeployIllinoisNOFO@illinois.gov](mailto:CJA.AdultRedeployIllinoisNOFO@illinois.gov) by **11:59 p.m., January 18, 2022,** to be considered for funding. Proposals will not be accepted by mail, fax, or in-person. Incomplete applications will not be reviewed. Late submissions will not be reviewed.\n\n## Available Funds\n\nGrants available through this funding opportunity are a portion of SFY22 General Revenue funds. A minimum of $50,000 dollars will be made available through this funding opportunity. \n\n## Period of Performance\n\nFunding is available for the period of February 1, 2022, through June 30, 2022.\n\n## Technical Assistance Session\n\nTechnical assistance recordings providing additional information regarding this funding opportunity will be available for viewing beginning at **5:00 p.m., December 28, 2021**.  \n\n[VIEW THE REQUIRED TECHNICAL ASSISTANCE WEBINAR RECORDING](https://www.youtube.com/watch?v=_gp4cR9Kd7Y) {.text-center .ta-link}  \n\t\n## Notice of Intent\n\nAgencies interested in applying are asked to submit an online Notice of Intent by **11:59 p.m., January 11, 2022**. \n\n [Complete Notice of Intent](https://icjia.az1.qualtrics.com/jfe/form/SV_4UFPmV2tO36OgGW) {.text-center .noi-link}  \n\t\n## Timeline\n\n|         Task                    |             Date              |\n| :-----------------------------: | :------------------------: |\n|   NOFO posted                          |    December 28, 2021         |\n|Technical Assistance Recording available|5:00 p.m., December 28, 2021  |\n|  NOFO question submission deadline     | 11:59 p.m., January 6, 2022 |\n|  Notice of Intent due   |        11:59 p.m., January 11, 2022    |\n|  **Applications due**             | **11:59 p.m., January 18, 2022** |\n| Site Selection & Monitoring Committee review/approval of recommended designations |  February 2022      |\n|  Performance Period               |  February 1, 2022, through June 30, 2022  |\n\n## Reporting\n\nRecipients must submit periodic financial reports, periodic performance reports, final financial and performance reports, and, a calendar year end financial report in accordance with the CFR Part 200 Uniform Requirements. Future awards and fund drawdowns may be withheld if reports are delinquent.\n\n## Required Documents\n\nThe following documents must be emailed to [CJA.AdultRedeployIllinoisNOFO@illinois.gov](mailto:CJA.AdultRedeployIllinoisNOFO@illinois.gov) by the **11:59 p.m., January 18, 2022,** deadline for application review. Click the links below to download the complete NOFO Packet.\n\n•\tUniform State Grant Application (2 versions, in Word and PDF)  \n•\tProgram Narrative (Word)  \n•\tBudget/Budget Narrative (Excel)  \n•\tLogic Model (Word)  \n•\tLetters of Support (PDF)  \n\n[DOWNLOAD ZIP FILE OF NOFO PACKET](https://agency.icjia-api.cloud/uploads/ARISFY_22_Implementation_NOFO_f571a2d11e.zip) {.text-center .zip-link}  \n\n## Questions\n\nQuestions regarding this NOFO may be submitted to [CJA.AdultRedeployIllinoisNOFO@illinois.gov](mailto:CJA.AdultRedeployIllinoisNOFO@illinois.gov) until **11:59 p.m., January 6, 2022.**  \n\nAll substantive questions and responses will be posted. Updates to NOFO materials, and questions from applicants and their responses are revised weekly. [View them here](https://agency.icjia-api.cloud/uploads/ARINOFO_Questionsand_Answers_26da150d42.docx).   \n\n## Contact Information\n\nStacey Woods  \n\nIllinois Criminal Justice Information Authority  \n\n[CJA.AdultRedeployIllinoisNOFO@illinois.gov](mailto:CJA.AdultRedeployIllinoisNOFO@illinois.gov)",
+     "start": "2021-12-27",
+     "end": "2022-01-18",
+     "category": "nofo",
+     "published_at": "2021-12-28T20:29:10.483Z",
+     "biographies": [
+      {
+       "title": "Stacey Woods",
+       "slug": "stacey-woods"
+      }
+     ],
+     "attachments": [
+      {
+       "updated_at": "2021-12-28T20:27:42.091Z",
+       "created_at": "2021-12-28T20:27:42.074Z",
+       "size": 418.58,
+       "name": "ARISFY22NOFOInstructions.pdf",
+       "ext": ".pdf",
+       "url": "/uploads/ARISFY_22_NOFO_Instructions_78f48a9078.pdf"
+      },
+      {
+       "updated_at": "2021-12-28T20:27:42.315Z",
+       "created_at": "2021-12-28T20:27:42.303Z",
+       "size": 977.01,
+       "name": "ARISFY22ImplementationNOFO.zip",
+       "ext": ".zip",
+       "url": "/uploads/ARISFY_22_Implementation_NOFO_f571a2d11e.zip"
+      },
+      {
+       "updated_at": "2022-01-07T14:01:24.272Z",
+       "created_at": "2022-01-07T14:01:24.255Z",
+       "size": 30.22,
+       "name": "ARINOFOQuestionsandAnswers.docx",
+       "ext": ".docx",
+       "url": "/uploads/ARINOFO_Questionsand_Answers_26da150d42.docx"
+      }
+     ],
+     "programs": [
+      {
+       "title": "Adult Redeploy Illinois",
+       "slug": "2015-08-06-adult-redeploy-illinois"
+      }
+     ],
+     "posts": [],
+     "tags": [
+      {
+       "title": "Funding",
+       "slug": "funding"
+      },
+      {
+       "title": "Adult Redeploy",
+       "slug": "adult-redeploy"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

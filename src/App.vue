@@ -17,7 +17,7 @@
         id="context-bar"
         :key="`top-context-${$route.fullPath}`"
       ></AppNavContext>
-      <div id="content" tabindex="-1">
+      <div id="content" tabindex="-1" @click="followInPageLink">
         <router-view
           :key="`routerView-${$route.fullPath}`"
           class="page mb-12"
@@ -60,6 +60,8 @@
 // import { EventBus } from "@/event-bus";
 import { sanitizeText } from "@/utils/contentSanitizer";
 import { topContextMenuFor } from "@/lib/utils";
+import { followInPageLink } from "@/utils/inPageLink";
+import { goToOptions } from "@/utils/motion";
 import {
   fixBlankTableHeadings,
   fixExpandButtons,
@@ -121,6 +123,13 @@ export default {
   },
 
   methods: {
+    // The target lands below the fixed header and the context bar, as Hub
+    // footnotes do.
+    followInPageLink(event) {
+      followInPageLink(event, (target) =>
+        this.$vuetify.goTo(target, goToOptions({ offset: 80 }))
+      );
+    },
     getBottomContextMenu() {
       let bottomContextMenu = this.$myApp.context.filter((obj) => {
         if (obj["location"] === "bottom") {

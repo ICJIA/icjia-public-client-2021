@@ -163,6 +163,28 @@ test.describe("Meetings", () => {
   });
 });
 
+test.describe("Footnotes", () => {
+  // index.html has <base href="/">: a plain "#fn1" link opens the home page.
+  test("on a funding page go to the note and back, by mouse and keyboard", async ({
+    page,
+  }) => {
+    const { grants } = saved("query allGrants");
+    const grant = grants.find((g) => /\[\^\w+\]:/.test(g.body || ""));
+    const url = `/grants/funding/${grant.slug}/`;
+    await open(page, url);
+    await page.locator('a[href="#fn1"]').first().click();
+    await expect(page.locator("#fn1")).toBeFocused();
+    await expect(page.locator("#fn1")).toBeInViewport();
+    await page.locator('#fn1 a[href="#fnref1"]').click();
+    await expect(page.locator("#fnref1")).toBeFocused();
+    await expect(page.locator("#fnref1")).toBeInViewport();
+    await page.keyboard.press("Enter");
+    await expect(page.locator("#fn1")).toBeFocused();
+    await expect(page).toHaveURL(new RegExp(`${url}$`));
+    await expect(heading1(page)).toHaveText(grant.title);
+  });
+});
+
 test.describe("Research Hub", () => {
   test("the hub home lists the latest saved articles and opens one", async ({
     page,
