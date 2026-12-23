@@ -84,6 +84,14 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.176] - 2026-12-23
+
+### "Search" and "FOIA" each go to one address (WCAG 2.4.4)
+
+The bottom menu linked to `/search` and the footer to `/search/`; the menu to `/about/foia/` and the footer to `/foia/`,
+which redirects there. Both pairs open the same page, but links with the same name and different addresses are a question
+for a person on every page they are on. They now use one address each.
+
 ## [1.5.175] - 2026-12-23
 
 ### The accessibility repairs also reach content that arrives late (WCAG 4.1.2)

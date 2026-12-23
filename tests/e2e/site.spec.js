@@ -64,6 +64,33 @@ test.describe("Navigation", () => {
       ).toBeVisible();
   });
 
+  test("the Search and FOIA links go to one address, wherever they are", async ({
+    page,
+  }) => {
+    await open(page, "/about/");
+    for (const [name, address] of [
+      ["Search", "/search/"],
+      ["FOIA", "/about/foia/"],
+    ]) {
+      const links = page.getByRole("link", { name, exact: true });
+      const addresses = await links.evaluateAll((all) =>
+        all.map((a) => a.getAttribute("href"))
+      );
+      expect(addresses.length).toBeGreaterThan(1);
+      expect([...new Set(addresses)]).toEqual([address]);
+    }
+    await page
+      .getByRole("navigation", { name: "Additional navigation" })
+      .getByRole("link", { name: "Search", exact: true })
+      .click();
+    await expect(page).toHaveURL(/\/search\/$/);
+    await expect(
+      page
+        .getByRole("navigation", { name: "Additional navigation" })
+        .getByRole("link", { name: "Search", exact: true })
+    ).toHaveAttribute("aria-current", "page");
+  });
+
   test("a footer link opens its page", async ({ page }) => {
     await open(page, "/");
     await page

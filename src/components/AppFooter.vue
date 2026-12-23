@@ -72,7 +72,10 @@
               >
 
               |
-              <router-link to="/foia/" style="color: #fff; background: none">
+              <router-link
+                to="/about/foia/"
+                style="color: #fff; background: none"
+              >
                 FOIA</router-link
               >
 
