@@ -37,9 +37,9 @@
           </ContextNavLink>
           <ContextNavLink
             style="background: #11568e !important; color: #fff !important"
-            to="/search"
+            to="/search/"
             exact-path
-            @click="onLinkClick('/search')"
+            @click="onLinkClick('/search/')"
           >
             Search</ContextNavLink
           >
@@ -73,7 +73,7 @@ export default {
       const here = this.$route.path.replace(/\/?$/, "/");
       const paths = [
         ...this.contextMenu[0].items.map((item) => item.path),
-        "/search",
+        "/search/",
       ];
       return paths.find((path) => path && path.replace(/\/?$/, "/") === here);
     },
