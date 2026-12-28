@@ -84,6 +84,15 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.177] - 2026-12-28
+
+### Fixed — long words in article titles and citations are no longer cut off (WCAG 1.4.10)
+
+- In a window 320 pixels wide, which is what a page enlarged to 400% has, a long word in a Research Hub article title ("Multijurisdictional", "Methamphetamine") or a long web address in its suggested citation ran past the edge, where it could not be read or scrolled to. It now goes on to the next line. Nothing changes where the text already fits.
+- Found by a11yblick on 21 titles and 10 citations, and checked on each of those pages with the new style applied.
+
+---
+
 ## [1.5.176] - 2026-12-23
 
 ### "Search" and "FOIA" each go to one address (WCAG 2.4.4)
