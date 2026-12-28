@@ -232,6 +232,13 @@
   font-weight: 700;
   line-height: 1.3;
 }
+/* A long word in a title, or a long address in a citation, goes on to the next
+   line when it does not fit a narrow window (WCAG 1.4.10). It was cut off. */
+#article-view .article-title,
+#article-view .info-block {
+  overflow-wrap: break-word;
+  overflow-wrap: anywhere;
+}
 #article-view .article-toc {
   padding-top: 120px !important;
   padding-left: 45px !important;
