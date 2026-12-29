@@ -101,16 +101,35 @@ describe("fixCmsTables — orphan headers", () => {
     expect(out).to.match(/<th scope="row"[^>]*>Illinois<\/th>/);
   });
 
-  it("demotes empty <th> corner cells to presentational spacer <td>", () => {
+  it("demotes empty <th> corner cells to blank <td>s without a role", () => {
     const html =
       "<table><thead><tr><th></th><th>Score</th></tr></thead>" +
       "<tbody><tr><td>Illinois</td><td>42</td></tr></tbody></table>";
     const out = fixCmsTables(html);
-    // The empty header becomes a presentational <td>, not an orphan <th>.
-    expect(out).to.match(
-      /<td[^>]*role="presentation"[^>]*><\/td>|<td[^>]*><\/td>/
-    );
+    // The empty header becomes a marked, blank <td>, not an orphan <th>. A
+    // cell of a data table may not carry role="presentation": it would leave
+    // its row one cell short for a screen reader (WCAG 4.1.2).
+    expect(out).to.match(/<td data-blank-corner=""><\/td>/);
+    expect(out).to.not.include('role="presentation"');
     expect(out).to.not.match(/<th[^>]*>\s*<\/th>/);
+  });
+
+  it("leaves no header cell in a presentational table", () => {
+    [
+      '<table><thead><tr><th style="text-align:left">Contents</th></tr></thead><tbody><tr><td>1</td></tr></tbody></table>',
+      "<table><thead><tr><th>A</th><th>B</th></tr></thead></table>",
+    ].forEach((html) => {
+      const out = fixCmsTables(html);
+      expect(out).to.include('<table role="presentation">');
+      expect(out).to.not.include("<th>");
+      expect(out).to.not.match(/<th[ >]/);
+      expect(out).to.include("cell-heading");
+    });
+    expect(
+      fixCmsTables(
+        '<table><tr><th style="text-align:left">Contents</th></tr><tr><td>1</td></tr></table>'
+      )
+    ).to.include('style="text-align:left"');
   });
 });
 
@@ -219,7 +238,7 @@ describe("tables as typed in the CMS — headings, sub-headings, repeated labels
       Array.from(tr.children).map((cell) => {
         const text = cell.textContent.trim();
         if (cell.tagName === "TH") return `H:${text}`;
-        if (cell.getAttribute("role") === "presentation") return "spacer";
+        if (cell.hasAttribute("data-blank-corner")) return "spacer";
         const ids = (cell.getAttribute("headers") || "").split(" ");
         const names = ids.map((id) => doc.getElementById(id)?.textContent);
         return `d:${text} <${names.join(", ")}>`;
@@ -801,6 +820,23 @@ describe("wrapCmsTables — tables scroll sideways in their own region", () => {
     const regions = doc.querySelectorAll(".table-scroll");
     expect(regions.length).to.equal(1);
     expect(regions[0].getAttribute("aria-label")).to.equal("Table: Outer");
+  });
+
+  it("gives tables with the same column headers different names", () => {
+    const table =
+      "<table><tr><th>Task</th><th>Date</th></tr><tr><td>a</td><td>b</td></tr></table>";
+    const other = "<table><tr><th>Year</th><th>Amount</th></tr></table>";
+    const names = Array.from(
+      parse(wrapCmsTables(table + other + table + table)).querySelectorAll(
+        ".table-scroll"
+      )
+    ).map((region) => region.getAttribute("aria-label"));
+    expect(names).to.deep.equal([
+      "Table: Task, Date (1 of 3)",
+      "Table: Year, Amount",
+      "Table: Task, Date (2 of 3)",
+      "Table: Task, Date (3 of 3)",
+    ]);
   });
 
   it("returns HTML without a table unchanged", () => {

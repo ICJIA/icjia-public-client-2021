@@ -263,7 +263,7 @@ function fixCmsTables(html) {
     fixSimpleTable(doc, table);
     // Empty <th> cells cannot label anything: left in place they are orphan
     // headers (sia-r46 "no data cells assigned") or give referencing cells no
-    // context (sia-r77). Demote them to presentational spacer <td>s — the
+    // context (sia-r77). Demote them to blank <td>s — the
     // W3C pattern for the blank corner between row and column headers — after
     // promotion (which may create empty <th>) and before id/headers wiring.
     demoteEmptyHeaderCells(doc, table);
@@ -298,29 +298,42 @@ function markPresentationalIfSingleColumn(doc, table) {
     if (n > maxCols) maxCols = n;
   });
   if (maxCols > 1) return false;
-  table.setAttribute("role", "presentation");
-  table.querySelectorAll("th").forEach((th) => {
-    th.removeAttribute("scope");
-    th.removeAttribute("id");
-    // An empty header cell (CMS lists often start with `|  |`) is a bare
-    // empty container even inside a presentational table — demote it to a
-    // presentational spacer <td> so nothing can flag it.
-    if (
-      !(th.textContent || "").trim() &&
-      !th.querySelector(CELL_MEDIA_SELECTOR)
-    ) {
-      const td = doc.createElement("td");
-      td.setAttribute("role", "presentation");
-      th.parentNode.replaceChild(td, th);
-    }
-  });
+  makePresentational(doc, table);
   return true;
 }
 
-// Convert empty <th> cells (no text, no media) to presentational spacer
-// <td>s so they carry no header semantics. fixCmsEmptyTableCells skips
-// role="presentation" cells, so these stay empty rather than being filled
-// with the "No data" placeholder (a blank corner is not missing data).
+// Mark a table as layout. It may hold no <th> then: each becomes a <td> that
+// looks the same (.cell-heading), or a blank one when it is empty.
+function makePresentational(doc, table) {
+  table.setAttribute("role", "presentation");
+  table.querySelectorAll("th").forEach((th) => {
+    const td = doc.createElement("td");
+    const blank =
+      !(th.textContent || "").trim() && !th.querySelector(CELL_MEDIA_SELECTOR);
+    if (blank) {
+      td.setAttribute(BLANK_CORNER, "");
+    } else {
+      for (const attr of th.attributes) {
+        if (/^(scope|id|headers|abbr)$/.test(attr.name)) continue;
+        td.setAttribute(attr.name, attr.value);
+      }
+      td.classList.add("cell-heading");
+      td.innerHTML = th.innerHTML;
+    }
+    th.parentNode.replaceChild(td, th);
+  });
+}
+
+// Marks a cell that is blank on purpose, so that it is not filled with "No
+// data" and gets no headers. It used to be role="presentation", which a cell
+// of a data table may not have (ARIA in HTML): it takes the cell out of its
+// row, and a screen reader can then count the columns wrongly (WCAG 4.1.2).
+const BLANK_CORNER = "data-blank-corner";
+
+// Convert empty <th> cells (no text, no media) to blank <td>s so they carry
+// no header semantics. fixCmsEmptyTableCells skips the marked cells, so these
+// stay empty rather than being filled with the "No data" placeholder (a blank
+// corner is not missing data).
 function demoteEmptyHeaderCells(doc, table) {
   table.querySelectorAll("th").forEach((th) => {
     if ((th.textContent || "").trim()) return;
@@ -330,7 +343,7 @@ function demoteEmptyHeaderCells(doc, table) {
       if (attr.name === "scope" || attr.name === "id") continue;
       td.setAttribute(attr.name, attr.value);
     }
-    td.setAttribute("role", "presentation");
+    td.setAttribute(BLANK_CORNER, "");
     th.parentNode.replaceChild(td, th);
   });
 }
@@ -782,7 +795,7 @@ function labelGroupItems(doc, table) {
     if (at.row !== rowIdx || at.rowspan < 2) return;
     // A blank corner or a column header spanning the header rows does not
     // label a group of body rows.
-    if (label.getAttribute("role") === "presentation") return;
+    if (label.hasAttribute(BLANK_CORNER)) return;
     if (/^col/.test(label.getAttribute("scope") || "")) return;
     const column = (cell) => (position.get(cell) || { col: -1 }).col;
     const groupRows = rows
@@ -855,7 +868,7 @@ function fixComplexTable(doc, table, tableIndex, idPrefix = "cmstbl") {
     cells.forEach((cell) => {
       while (colIdx < numCols && cellGrid[rowIdx][colIdx] !== cell) colIdx++;
       // A spacer (demoteEmptyHeaderCells) holds nothing for headers to name.
-      const spacer = cell.getAttribute("role") === "presentation";
+      const spacer = cell.hasAttribute(BLANK_CORNER);
       if (cell.tagName === "TD" && !spacer) {
         const cs = parseInt(cell.getAttribute("colspan") || "1", 10);
         const headerIds = new Set();
@@ -928,12 +941,7 @@ function handleOrphanHeaders(doc, table) {
   if (!ths.length) return;
   const tds = table.querySelectorAll("td");
   if (tds.length === 0) {
-    table.setAttribute("role", "presentation");
-    ths.forEach((th) => {
-      th.removeAttribute("scope");
-      th.removeAttribute("id");
-    });
-    return;
+    makePresentational(doc, table);
   }
 }
 
@@ -1468,9 +1476,8 @@ function fixCmsEmptyTableCells(html) {
 
   let changed = false;
   cells.forEach((cell) => {
-    // Presentational spacer cells (e.g. the blank corner produced by
-    // demoteEmptyHeaderCells) are intentionally empty — don't fill them.
-    if (cell.getAttribute("role") === "presentation") return;
+    // Blank corners (demoteEmptyHeaderCells) are intentionally empty — don't fill them.
+    if (cell.hasAttribute(BLANK_CORNER)) return;
     if ((cell.textContent || "").trim()) return;
     if (cell.querySelector(CELL_MEDIA_SELECTOR)) return;
     cell.innerHTML = EMPTY_CELL_FILL;
@@ -1634,6 +1641,25 @@ function tableRegionLabel(table) {
   }`;
 }
 
+// Tables with the same column headers would be regions with the same name,
+// which a list of a page's regions cannot tell apart.
+function numberSameNames(doc) {
+  const byName = new Map();
+  doc.querySelectorAll(".table-scroll[aria-label]").forEach((region) => {
+    const name = region.getAttribute("aria-label");
+    byName.set(name, [...(byName.get(name) || []), region]);
+  });
+  byName.forEach((regions, name) => {
+    if (regions.length < 2) return;
+    regions.forEach((region, i) =>
+      region.setAttribute(
+        "aria-label",
+        `${name} (${i + 1} of ${regions.length})`
+      )
+    );
+  });
+}
+
 function wrapCmsTables(html) {
   if (!html || typeof html !== "string") return html;
   if (html.indexOf("<table") === -1) return html;
@@ -1670,6 +1696,7 @@ function wrapCmsTables(html) {
     table.parentNode.insertBefore(region, table);
     region.appendChild(table);
   });
+  numberSameNames(doc);
 
   return doc.body.innerHTML;
 }

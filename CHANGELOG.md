@@ -84,6 +84,19 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.178] - 2026-12-29
+
+### Fixed — questions from the full scan of December 29 that had one cause in the code
+
+- **Links with the same title (WCAG 2.4.4).** The related items on a program page list a report once as an article, once as a publication and sometimes as a news item, with one title. The link now says which it opens, to a screen reader only: "(article)", "(publication)", "(news)".
+- **Blank corners of tables (WCAG 4.1.2).** The empty cell above the row labels had `role="presentation"`, which a cell of a data table may not have. It is now a plain empty cell.
+- **Lists laid out as tables (WCAG 4.1.2, 1.4.10).** Their heading is no longer a table header, and looks as before. Their text wraps: the table of contents of the December 7 Victims of Crime Act instructions made that page 478 pixels wide in a window of 320.
+- **Tables with the same column headers (WCAG 1.3.1).** The scrolling regions around them had the same name. They are now numbered: "Table: Task, Date (1 of 3)".
+- **Rules, Regulations, Policies (WCAG 1.3.1).** The three tables have column headers.
+- **The review board's menu (WCAG 2.4.4)** says "IRB Meetings"; "Meetings" in the site's menu opens the list of all meetings.
+
+---
+
 ## [1.5.177] - 2026-12-28
 
 ### Fixed — long words in article titles and citations are no longer cut off (WCAG 1.4.10)
