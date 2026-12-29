@@ -116,7 +116,10 @@
             exact-path
             @click="onLinkClick(item.path)"
           >
-            {{ item.label }}
+            {{ item.label
+            }}<span v-if="sharesName(item)" class="sr-only"
+              >, {{ contextMenu[0].shortLabel }}</span
+            >
             <v-icon v-if="item.icon" right small>{{ item.icon }}</v-icon>
           </ContextNavLink>
           <v-menu v-if="more.length" bottom left>
@@ -149,6 +152,13 @@ import { EventBus } from "@/event-bus";
 import ContextNavLink from "@/components/ContextNavLink";
 import ContextNavTabs from "@/components/ContextNavTabs";
 import { goToOptions } from "@/utils/motion";
+import contextMenus from "@/config/contextMenus.json";
+
+// The links of the bar below this one (AppNavContextBottom), on every page.
+const bottomItems = contextMenus
+  .filter((menu) => menu.location === "bottom")
+  .flatMap((menu) => menu.items);
+
 export default {
   components: { ContextNavLink, ContextNavTabs },
   props: {
@@ -185,6 +195,15 @@ export default {
       .forEach((el) => el.removeAttribute("role"));
   },
   methods: {
+    // "Employment" and "Events" are in both bars and lead to different
+    // addresses. For a screen reader the link in this bar also names its
+    // section, so that two links with the same name do not go to two places
+    // (WCAG 2.4.4).
+    sharesName(item) {
+      return bottomItems.some(
+        (other) => other.label === item.label && other.path !== item.path
+      );
+    },
     openTranslationModal() {
       EventBus.$emit("translate", this.$route.fullPath);
     },
