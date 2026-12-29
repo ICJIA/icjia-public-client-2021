@@ -537,6 +537,16 @@ details[open] summary ~ * {
      (161 px), which then hid the links in the table's first row. */
   scroll-margin-top: 170px;
 }
+/* A list laid out as a table (role="presentation") has no such region: its
+   text wraps, a run of dots between a heading and its page number too. */
+.markdown-body table[role="presentation"],
+#article-view .article-body table[role="presentation"] {
+  overflow-wrap: anywhere;
+}
+.markdown-body td.cell-heading,
+#article-view .article-body td.cell-heading {
+  font-weight: 600;
+}
 .v-data-table > .v-data-table__wrapper {
   position: relative;
 }

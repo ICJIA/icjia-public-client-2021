@@ -30,6 +30,12 @@
               </h2>
               <v-simple-table class="markdown-body">
                 <template v-slot:default>
+                  <thead>
+                    <tr>
+                      <th scope="col" class="text-left">Rule</th>
+                      <th scope="col" class="text-left">Citation</th>
+                    </tr>
+                  </thead>
                   <tbody>
                     <tr v-for="item in rules" :key="item.title">
                       <td style="font-size: 13px">
@@ -65,6 +71,12 @@
               </h2>
               <v-simple-table class="markdown-body">
                 <template v-slot:default>
+                  <thead>
+                    <tr>
+                      <th scope="col" class="text-left">Regulation</th>
+                      <th scope="col" class="text-left">Address</th>
+                    </tr>
+                  </thead>
                   <tbody>
                     <tr v-for="item in regulations" :key="item.title">
                       <td style="font-size: 14px">
@@ -102,6 +114,12 @@
               </h2>
               <v-simple-table class="markdown-body">
                 <template v-slot:default>
+                  <thead>
+                    <tr>
+                      <th scope="col" class="text-left">Policy</th>
+                      <th scope="col" class="text-center">File</th>
+                    </tr>
+                  </thead>
                   <tbody>
                     <tr v-for="item in policies" :key="item.title">
                       <td style="font-size: 14px">

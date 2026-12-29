@@ -3,7 +3,9 @@
     <!-- The title is the card's link (WCAG 2.1.1, 4.1.2). The card used to be
          a focusable <div> with a click handler that ignored Enter. A click
          anywhere else on the card still opens the page; the author, unit and
-         tag controls stay outside the link. -->
+         tag controls stay outside the link. One report is often an article, a
+         publication and a news item, with one title: the link says which it
+         opens (WCAG 2.4.4). -->
     <v-card
       elevation="1"
       color="#fff"
@@ -32,7 +34,8 @@
           >
             <router-link :to="item.fullPath" class="card-title-link"
               ><span v-html="item.title"></span
-            ></router-link>
+              ><span class="sr-only"> (news)</span></router-link
+            >
           </h3>
         </div>
         <!-- ------------------------------------------------
@@ -51,7 +54,8 @@
           >
             <router-link :to="item.fullPath" class="card-title-link"
               ><span v-html="item.title"></span
-            ></router-link>
+              ><span class="sr-only"> (article)</span></router-link
+            >
           </h3>
           <div v-if="item.authors" class="mt-1">
             <span
@@ -124,7 +128,8 @@
           >
             <router-link :to="item.fullPath" class="card-title-link"
               ><span v-html="item.title"></span
-            ></router-link>
+              ><span class="sr-only"> (publication)</span></router-link
+            >
           </h3>
         </div>
         <!-- ------------------------------------------------

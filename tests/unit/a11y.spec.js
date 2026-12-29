@@ -155,9 +155,9 @@ describe("fixHeadingOrder()", () => {
 describe("fixEmptyContainers()", () => {
   it("says No data in a blank data cell, and leaves a blank corner blank", () => {
     document.body.innerHTML =
-      '<div class="article-body"><table><tr><td role="presentation"></td><th>n</th></tr><tr><th>Alton</th><td id="data"></td></tr></table></div>';
+      '<div class="article-body"><table><tr><td data-blank-corner=""></td><th>n</th></tr><tr><th>Alton</th><td id="data"></td></tr></table></div>';
     fixEmptyContainers();
-    expect(document.querySelector("[role]").textContent).to.equal("");
+    expect(document.querySelector("[data-blank-corner]").textContent).to.equal("");
     expect(document.getElementById("data").textContent).to.include("No data");
   });
 });
