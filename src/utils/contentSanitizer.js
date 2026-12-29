@@ -340,10 +340,15 @@ function demoteEmptyHeaderCells(doc, table) {
     if (th.querySelector(CELL_MEDIA_SELECTOR)) return;
     const td = doc.createElement("td");
     for (const attr of th.attributes) {
-      if (attr.name === "scope" || attr.name === "id") continue;
+      if (/^(scope|id|style|bgcolor)$/.test(attr.name)) continue;
       td.setAttribute(attr.name, attr.value);
     }
     td.setAttribute(BLANK_CORNER, "");
+    // A color of its own would make the blank cell a visible data cell with
+    // no header (sia-r77). On the row it looks the same.
+    const color = th.style.backgroundColor || th.getAttribute("bgcolor");
+    const row = th.parentNode;
+    if (color && !row.style.backgroundColor) row.style.backgroundColor = color;
     th.parentNode.replaceChild(td, th);
   });
 }

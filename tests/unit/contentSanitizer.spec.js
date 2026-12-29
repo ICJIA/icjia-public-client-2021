@@ -114,6 +114,24 @@ describe("fixCmsTables — orphan headers", () => {
     expect(out).to.not.match(/<th[^>]*>\s*<\/th>/);
   });
 
+  it("moves the color of a blank corner to its row", () => {
+    // With a color of its own the blank cell counts as a visible data cell
+    // that has no header (sia-r77).
+    const doc = new DOMParser().parseFromString(
+      fixCmsTables(
+        '<table><tr><th style="border:solid white 1pt;background:#2E5E97" bgcolor="#2E5E97"></th><th>Score</th></tr>' +
+          "<tr><td>Illinois</td><td>42</td></tr></table>"
+      ),
+      "text/html"
+    );
+    const corner = doc.querySelector("[data-blank-corner]");
+    expect(corner.hasAttribute("style")).to.equal(false);
+    expect(corner.hasAttribute("bgcolor")).to.equal(false);
+    expect(corner.parentNode.getAttribute("style")).to.match(
+      /background-color:\s*(#2E5E97|rgb\(46, 94, 151\))/i
+    );
+  });
+
   it("leaves no header cell in a presentational table", () => {
     [
       '<table><thead><tr><th style="text-align:left">Contents</th></tr></thead><tbody><tr><td>1</td></tr></tbody></table>',
