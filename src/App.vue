@@ -135,6 +135,10 @@ export default {
       });
       this.bottomContextMenu = bottomContextMenu;
     },
+    placeholderTitles() {
+      const { title: defaultTitle, titleTemplate } = this.$options.metaInfo;
+      return [titleTemplate(""), titleTemplate(defaultTitle)];
+    },
     announceRoute() {
       // vue-meta sets document.title only once the new page's metaInfo
       // resolves — for CMS pages, after their content has loaded, which is
@@ -166,8 +170,7 @@ export default {
       // past both (1.5.67 waited past only the first, and slower pages
       // announced the default title). A page whose title really is the
       // default is still announced by the fallback below.
-      const { title: defaultTitle, titleTemplate } = this.$options.metaInfo;
-      const placeholders = [titleTemplate(""), titleTemplate(defaultTitle)];
+      const placeholders = this.placeholderTitles();
       const titleIsNew = () =>
         document.title !== this.lastAnnouncedTitle &&
         (isHome || !placeholders.includes(document.title));
@@ -268,13 +271,24 @@ export default {
   async mounted() {
     console.log("$myApp: ", this.$myApp);
     this.lastAnnouncedTitle = document.title;
-    this.checkForTopContextMenu();
-    this.getBottomContextMenu();
-    this.checkForDisclaimer();
+    // A page that opens with its own title has been read out with it, and so
+    // has the home page. One that opens with a placeholder is announced when
+    // its title arrives.
+    if (
+      this.$route.path !== "/" &&
+      this.placeholderTitles().includes(document.title)
+    )
+      this.announceRoute();
     this.fixA11y();
     watchLateContent();
   },
-  async created() {},
+  // Before the first render: the section bar shows the page's name, which the
+  // page may send as soon as it is drawn.
+  created() {
+    this.checkForTopContextMenu();
+    this.getBottomContextMenu();
+    this.checkForDisclaimer();
+  },
 };
 </script>
 

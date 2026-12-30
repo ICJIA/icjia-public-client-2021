@@ -51,7 +51,23 @@ export { ContextTabsBar };
 export default VTabs.extend({
   name: "context-nav-tabs",
 
+  // The line under the current link is as wide as the link was when it was
+  // measured. The site's fonts often arrive after that and change the width:
+  // measure again when they have.
+  mounted() {
+    if (document.fonts && document.fonts.addEventListener)
+      document.fonts.addEventListener("loadingdone", this.measureAgain);
+  },
+  beforeDestroy() {
+    if (document.fonts && document.fonts.removeEventListener)
+      document.fonts.removeEventListener("loadingdone", this.measureAgain);
+  },
+
   methods: {
+    measureAgain() {
+      if (this.$refs.items) this.$refs.items.onResize();
+      this.onResize();
+    },
     // VTabs' own genBar, with the bar above.
     genBar(items, slider) {
       const data = {

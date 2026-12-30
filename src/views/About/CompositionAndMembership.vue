@@ -19,6 +19,7 @@
                 class="markdown-body mb-4"
                 v-for="(item, i) in listing"
                 :key="i"
+                data-not-in-contents
               >
                 <BiographyCard :item="item"></BiographyCard>
               </div>

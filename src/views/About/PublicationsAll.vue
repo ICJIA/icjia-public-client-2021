@@ -203,7 +203,9 @@
       >
       <v-container v-else
         ><v-row
-          ><v-col><Loader loaderType="skeleton"></Loader></v-col
+          ><v-col class="text-center mt-10"
+            ><h1>ICJIA Publications</h1>
+            <Loader loaderType="skeleton"></Loader></v-col
         ></v-row>
       </v-container>
       <div style="height: 200px"></div>

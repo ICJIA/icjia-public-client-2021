@@ -3,6 +3,7 @@
     <v-container v-if="isLoading">
       <v-row>
         <v-col class="text-center">
+          <h1 class="mb-6">ICJIA Events</h1>
           <Loader loadingText="Loading events..."></Loader>
         </v-col>
       </v-row>

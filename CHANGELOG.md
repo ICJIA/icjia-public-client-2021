@@ -84,6 +84,21 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.182] - 2026-12-30
+
+### Fixed
+
+- **A page has its title, heading and text from the first moment.** Every CMS address served the same `index.html`: the title was "ICJIA", and there was no heading and no text, until the CMS answered about 300 ms after the browser called the page loaded. A crawler that reads a page at that moment read an empty one. Siteimprove listed 1,254 pages as "missing headings" for this reason (its report of December 30, 2026). The build now writes a page for each of the 2,200 or so CMS records and lists (`generators/generateContentPages.js`): the app shell with that page's own title, heading, description and canonical address, and the CMS's answer to that page's question. The app draws it at once, asks the CMS as before, and redraws only if the answer has changed. **An edit in the CMS still shows without a build**, a record taken down since the build still leads to Page Not Found, and a page now stays readable when the CMS cannot be reached.
+  - Measured on 24 of the listed pages, read at the moment they load with the CMS held back: Alfa's "document has a heading" (sia-r59) and axe-core's "page has a level-one heading" failed on 24 of 24 before, and on none after.
+  - The funding, publications and events lists open with their heading, and the list follows when it arrives. Research Hub articles are unchanged: with their pictures they average about 400 KB each.
+- **The line under the current link in the section bar is as wide as the link.** It was measured before the site's fonts arrived, and on some pages stood beside its link.
+- **The list of contents on a page has all of the page's sections.** "Attachments" or "For more information" was missing when that part of the page arrived after the list was made.
+
+### To undo this release
+
+- At once: in Netlify, Deploys, open the deploy of 1.5.181 and choose "Publish deploy". No build is needed. Then revert the merge on GitHub, or the next nightly build publishes this version again.
+- The code as it was is tagged `1.5.181`. The release is one merge commit, and changes nothing in the CMS.
+
 ## [1.5.181] - 2026-12-30
 
 ### Fixed

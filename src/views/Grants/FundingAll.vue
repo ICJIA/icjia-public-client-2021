@@ -101,6 +101,10 @@
           <v-container v-else>
             <v-row>
               <v-col>
+                <div class="page-heading" v-if="content">
+                  <h1>{{ content.title }}</h1>
+                  <div v-html="render(content.body)"></div>
+                </div>
                 <Loader></Loader>
               </v-col>
             </v-row>

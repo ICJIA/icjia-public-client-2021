@@ -95,11 +95,16 @@ Vue.use(VueMeta, {
 //   router
 // );
 
-new Vue({
+const app = new Vue({
   router,
   store,
   vuetify,
   render: (h) => h(App),
-}).$mount("#app");
+});
+// Drawn once the first page's own code has arrived, so that the first render
+// has the page in it and not an empty frame (v1.5.182). The second function is
+// for a page whose code could not be loaded or whose address leads elsewhere.
+const draw = () => app.$mount("#app");
+router.onReady(draw, draw);
 
 NProgress.done();
