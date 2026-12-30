@@ -69,6 +69,73 @@ describe("fixCmsTables — complex tables", () => {
   });
 });
 
+// One answer merged across several rows belongs to every one of them: the
+// Statewide Violence Prevention Plan article gives four kinds of youth
+// violence one shared list of groups at risk.
+describe("fixCmsTables — a data cell that spans rows", () => {
+  const table = () => {
+    const doc = new DOMParser().parseFromString(
+      fixCmsTables(
+        "<table><thead><tr><th>Violence</th><th>Group at risk</th></tr></thead>" +
+          "<tbody><tr><th>Maltreatment</th><td>Children under three</td></tr>" +
+          '<tr><th>Bullying</th><td rowspan="3">Middle school youth</td></tr>' +
+          "<tr><th>Cyber bullying</th></tr><tr><th>Dating violence</th></tr>" +
+          "<tr><th>Firearm deaths</th><td>Male adults</td></tr></tbody></table>"
+      ),
+      "text/html"
+    );
+    return (text) => {
+      const cell = [...doc.querySelectorAll("td")].find(
+        (td) => td.textContent === text
+      );
+      return cell
+        .getAttribute("headers")
+        .split(" ")
+        .map((id) => doc.getElementById(id).textContent);
+    };
+  };
+
+  it("names the row header of every row it spans", () => {
+    expect(table()("Middle school youth")).to.deep.equal([
+      "Group at risk",
+      "Bullying",
+      "Cyber bullying",
+      "Dating violence",
+    ]);
+  });
+
+  it("stops at the end of its own table section, as browsers do", () => {
+    const doc = new DOMParser().parseFromString(
+      fixCmsTables(
+        "<table><thead><tr><th>Item</th><th>Value</th></tr></thead>" +
+          '<tbody><tr><th>One</th><td rowspan="3">Shared</td></tr></tbody>' +
+          "<tbody><tr><th>Two</th><td>Own</td></tr></tbody></table>"
+      ),
+      "text/html"
+    );
+    const shared = [...doc.querySelectorAll("td")].find(
+      (td) => td.textContent === "Shared"
+    );
+    const named = shared
+      .getAttribute("headers")
+      .split(" ")
+      .map((id) => doc.getElementById(id).textContent);
+    expect(named).to.deep.equal(["Value", "One"]);
+  });
+
+  it("leaves cells of one row with that row's header only", () => {
+    const headers = table();
+    expect(headers("Children under three")).to.deep.equal([
+      "Group at risk",
+      "Maltreatment",
+    ]);
+    expect(headers("Male adults")).to.deep.equal([
+      "Group at risk",
+      "Firearm deaths",
+    ]);
+  });
+});
+
 describe("fixCmsTables — orphan headers", () => {
   it("marks header-only tables (no <td>) as presentational", () => {
     const html = "<table><thead><tr><th>A</th><th>B</th></tr></thead></table>";
