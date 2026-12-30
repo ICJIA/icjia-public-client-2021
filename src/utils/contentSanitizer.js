@@ -915,6 +915,8 @@ function fixComplexTable(doc, table, tableIndex, idPrefix = "cmstbl") {
           allRows.length
         );
         for (let r = rowIdx; r < lastRow; r++) {
+          // A cell cannot span out of its own thead, tbody or tfoot.
+          if (allRows[r].parentNode !== row.parentNode) break;
           let nearest = null;
           for (let c = colIdx - 1; c >= 0; c--) {
             const left = cellGrid[r][c];

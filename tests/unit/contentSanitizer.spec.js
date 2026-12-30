@@ -104,6 +104,25 @@ describe("fixCmsTables — a data cell that spans rows", () => {
     ]);
   });
 
+  it("stops at the end of its own table section, as browsers do", () => {
+    const doc = new DOMParser().parseFromString(
+      fixCmsTables(
+        "<table><thead><tr><th>Item</th><th>Value</th></tr></thead>" +
+          '<tbody><tr><th>One</th><td rowspan="3">Shared</td></tr></tbody>' +
+          "<tbody><tr><th>Two</th><td>Own</td></tr></tbody></table>"
+      ),
+      "text/html"
+    );
+    const shared = [...doc.querySelectorAll("td")].find(
+      (td) => td.textContent === "Shared"
+    );
+    const named = shared
+      .getAttribute("headers")
+      .split(" ")
+      .map((id) => doc.getElementById(id).textContent);
+    expect(named).to.deep.equal(["Value", "One"]);
+  });
+
   it("leaves cells of one row with that row's header only", () => {
     const headers = table();
     expect(headers("Children under three")).to.deep.equal([
