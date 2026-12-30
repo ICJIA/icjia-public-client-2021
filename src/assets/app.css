@@ -804,7 +804,7 @@ a[target="_blank"]::after {
   display: none;
 }
 /* Its <input> was 0 px wide, which left nothing to test. */
-.v-data-footer__select .v-select__selections input {
+.v-data-footer__select .v-select.v-text-field .v-select__selections input {
   min-width: 1px;
 }
 
