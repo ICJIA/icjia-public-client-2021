@@ -267,7 +267,11 @@ const oneLine = (text) =>
     .replace(/\s+/g, " ")
     .trim();
 const withoutTags = (text) =>
-  oneLine(String(text || "").replace(/<[^>]*>/g, ""));
+  oneLine(
+    String(text || "")
+      .replace(/<[^>]*>/g, "")
+      .replace(/[<>]/g, "")
+  );
 const shorten = (text, max) =>
   text.length <= max ? text : `${text.slice(0, max).replace(/\s+\S*$/, "")}…`;
 
@@ -330,12 +334,16 @@ function withHead(html, address, name, summary, heading) {
 }
 
 function renderContentPage(html, type, record) {
+  // A person's `title` is their position; an event has a `name`.
+  const { fullName, suffix } = record;
+  const name = fullName || record.title || record.name;
   return withAnswer(
     withHead(
       html,
       contentPage(type, record),
-      record.title || record.fullName || record.name,
-      record.summary
+      name,
+      record.summary,
+      oneLine(fullName && suffix ? `${fullName}, ${suffix}` : name)
     ),
     type,
     { slug: record.slug },

@@ -10,6 +10,7 @@ import { expect } from "chai";
 import { mount, createLocalVue } from "@vue/test-utils";
 import Vuetify from "vuetify";
 import Toc from "@/components/Toc.vue";
+import { EventBus } from "@/event-bus";
 import ContextNavTabs from "@/components/ContextNavTabs";
 
 const tick = () => new Promise((resolve) => setTimeout(resolve, 0));
@@ -62,6 +63,29 @@ describe("List of contents", () => {
     await tick();
     expect(entries(toc)).to.deep.equal(["/about/#one", "/about/#files"]);
     toc.destroy();
+  });
+});
+
+describe("List of contents, after an edit in the CMS", () => {
+  it("follows the headings the page now has", async () => {
+    const page = document.createElement("div");
+    page.innerHTML = '<h2 id="old">Old</h2>';
+    document.body.appendChild(page);
+    const localVue = createLocalVue();
+    localVue.filter("upperCase", (text) => text.toUpperCase());
+    const toc = mount(Toc, {
+      localVue,
+      vuetify: new Vuetify(),
+      mocks: { $route: { path: "/about/" } },
+    });
+    await tick();
+    page.innerHTML = '<h2 id="new">New</h2>';
+    EventBus.$emit("content-changed");
+    await tick();
+    const links = toc.findAll("a").wrappers.map((a) => a.attributes("href"));
+    toc.destroy();
+    page.remove();
+    expect(links).to.deep.equal(["/about/#new"]);
   });
 });
 

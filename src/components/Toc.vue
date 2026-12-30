@@ -51,6 +51,7 @@
 <script>
 import { moveFocusTo } from "@/utils/focus";
 import { goToOptions } from "@/utils/motion";
+import { EventBus } from "@/event-bus";
 export default {
   data() {
     return {
@@ -117,6 +118,7 @@ export default {
     // at its foot) have headings too: read them again once all has loaded.
     if (document.readyState !== "complete")
       window.addEventListener("load", this.setToc, { once: true });
+    EventBus.$on("content-changed", this.setToc);
     this.sections = {};
     await this.setToc();
     if (this.$refs["anchor"]) {
@@ -154,6 +156,7 @@ export default {
   },
   beforeDestroy() {
     window.removeEventListener("load", this.setToc);
+    EventBus.$off("content-changed", this.setToc);
     window.onscroll = () => {};
   },
 };

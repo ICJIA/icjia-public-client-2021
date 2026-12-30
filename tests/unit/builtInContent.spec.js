@@ -17,6 +17,7 @@ import path from "path";
 import { mount, createLocalVue } from "@vue/test-utils";
 import shim from "@/mixins/apollo-shim";
 import { builtInAnswer } from "@/gql-client";
+import { EventBus } from "@/event-bus";
 import VueRouter from "vue-router";
 import { redirects } from "@/router/redirects";
 import { hub } from "@/router/hub";
@@ -121,6 +122,27 @@ describe("The page the build writes for a CMS record", () => {
     });
     expect(plain).to.include(
       '<meta name="description" content="The agency."/>'
+    );
+  });
+
+  it("names a person's page by the person, not by their position", () => {
+    const person = {
+      slug: "jo-doe",
+      title: "Research Analyst",
+      fullName: "Jo Doe",
+      suffix: "Ph.D.",
+    };
+    const doc = new DOMParser().parseFromString(
+      renderContentPage(
+        SHELL,
+        TYPES.find((t) => t.key === "biographies"),
+        person
+      ),
+      "text/html"
+    );
+    expect(doc.title).to.equal("ICJIA | Jo Doe");
+    expect(doc.querySelector("h1").textContent.trim()).to.equal(
+      "Jo Doe, Ph.D."
     );
   });
 
@@ -364,11 +386,16 @@ describe("Drawing the built-in answer", () => {
   it("shows an edit made in the CMS since the build", async () => {
     reply = answers({ things: [{ id: "1", title: "Report, corrected" }] });
     block(RECORDS);
+    let told = 0;
+    const tell = () => told++;
+    EventBus.$on("content-changed", tell);
     const view = draw([]);
     expect(view.find("h1").text()).to.equal("Report");
     await flush();
     await flush();
+    EventBus.$off("content-changed", tell);
     expect(view.find("h1").text()).to.equal("Report, corrected");
+    expect(told, "the list of contents is told").to.equal(1);
   });
 
   it("hands on the empty answer for a record taken down since the build", async () => {

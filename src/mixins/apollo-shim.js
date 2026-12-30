@@ -26,6 +26,7 @@
 import Vue from "vue";
 import { runQuery, builtInAnswer } from "@/gql-client";
 import NProgress from "@/services/Progress";
+import { EventBus } from "@/event-bus";
 
 export default {
   beforeCreate() {
@@ -80,7 +81,10 @@ export default {
         use(builtIn);
         runQuery(spec.query, variables, spec.fetchPolicy, endpoint)
           .then((result) => {
-            if (JSON.stringify(result.data) !== drawn) use(result);
+            if (JSON.stringify(result.data) === drawn) return;
+            use(result);
+            // The list of contents (Toc.vue) reads the headings again
+            this.$nextTick(() => EventBus.$emit("content-changed"));
           })
           .catch((err) => {
             // eslint-disable-next-line no-console
