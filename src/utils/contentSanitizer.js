@@ -753,9 +753,13 @@ function fixSimpleTable(doc, table) {
 
   // A body row made only of <th> is a new set of column headings part-way
   // down ("Timing | Description | Example"): no cell in it labels the row.
+  // Nor may a data cell reach down into it: then its headings are that cell's.
+  const grid = tableGrid(table);
   table.querySelectorAll("tbody tr").forEach((row) => {
     const cells = Array.from(row.children);
     if (cells.length < 2 || cells.some((c) => c.tagName !== "TH")) return;
+    const here = grid.slots[grid.rows.indexOf(row)];
+    if (here.some((c) => c && c.parentNode !== row)) return;
     if (cells.some((c) => cellSpan(c, "rowspan") > 1)) return;
     if (cells.some((c) => c.getAttribute("scope"))) return;
     cells.forEach((th) => th.setAttribute("scope", "col"));
@@ -1006,35 +1010,31 @@ function fixComplexTable(doc, table, tableIndex, idPrefix = "cmstbl") {
 // its own column's heading ("Trait"): naming one heading takes away the others
 // that the browser would have worked out.
 function groupHeadingsOf(cell, cellGrid, rowIdx, colIdx) {
-  const ids = [];
+  const idOf = (th) => th.getAttribute("id");
+  const scopeOf = (c) =>
+    (c && c.tagName === "TH" && c.getAttribute("scope")) || "";
   const rowLabel = isRowHeader(cell);
+  const over = []; // the group headings directly over the column's heading
+  let column = null;
+  let group = null;
   let last = cell;
-  let found = false;
   for (let r = rowIdx - 1; r >= 0; r--) {
     const above = cellGrid[r][colIdx];
     if (above === last) continue;
     last = above;
-    const isGroup =
-      Boolean(above) &&
-      above.tagName === "TH" &&
-      above.getAttribute("scope") === "colgroup";
-    if (isGroup && !(rowLabel && found)) {
-      ids.unshift(above.getAttribute("id"));
-    } else if (!rowLabel) {
-      break;
-    } else if (ids.length) {
-      found = true;
-      if (
-        above &&
-        above.tagName === "TH" &&
-        above.getAttribute("scope") === "col"
-      ) {
-        ids.unshift(above.getAttribute("id"));
-        break;
-      }
+    const isGroup = scopeOf(above) === "colgroup";
+    if (!rowLabel || column) {
+      if (!isGroup) break;
+      over.unshift(idOf(above));
+    } else if (isGroup) {
+      group = group || above;
+    } else if (scopeOf(above) === "col") {
+      column = above;
     }
   }
-  return ids;
+  // Without a group the browser finds the column's heading by itself.
+  if (rowLabel && !group && !over.length) return [];
+  return [...over, ...[column, group].filter(Boolean).map(idOf)];
 }
 
 function getColumnCount(table) {

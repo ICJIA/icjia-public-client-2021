@@ -173,6 +173,35 @@ describe("fixCmsTables — headers that stand under a group heading", () => {
     expect(find(el, "Race").hasAttribute("headers")).to.equal(false);
   });
 
+  it("ties a row label to both levels of a heading in two rows", () => {
+    const el = table(
+      "<table><thead><tr><th colspan=2 scope=colgroup>People</th></tr><tr><th>Trait</th><th>n</th></tr></thead><tbody>" +
+        "<tr><th>Young</th><td>5</td></tr><tr><th>Old</th><td>4</td></tr></tbody></table>"
+    );
+    expect(groupOf(el, "Young")).to.deep.equal(["People", "Trait"]);
+    expect(groupOf(el, "Old")).to.deep.equal(["People", "Trait"]);
+  });
+
+  it("does not tie a row label to a group above a new set of column headings", () => {
+    const el = table(
+      "<table><thead><tr><th>Trait</th><th>n</th></tr></thead><tbody>" +
+        "<tr><th colspan=2 scope=colgroup>Age</th></tr><tr><th>Under 35</th><td>5</td></tr>" +
+        "<tr><th>Region</th><th>Count</th></tr><tr><th>Cook</th><td>7</td></tr></tbody></table>"
+    );
+    expect(groupOf(el, "Under 35")).to.deep.equal(["Trait", "Age"]);
+    expect(find(el, "Cook").hasAttribute("headers")).to.equal(false);
+    expect(groupOf(el, "7")).to.deep.equal(["Count", "Cook"]);
+  });
+
+  it("keeps the row label of a row that a data cell reaches down into", () => {
+    const el = table(
+      "<table><thead><tr><th>Area</th><th>Part</th><th>Value</th></tr></thead><tbody>" +
+        "<tr><th>North</th><th>One</th><td rowspan=2>Shared</td></tr><tr><th>South</th><th>Two</th></tr></tbody></table>"
+    );
+    expect(find(el, "South").getAttribute("scope")).to.equal("row");
+    expect(groupOf(el, "Shared")).to.include("South");
+  });
+
   it("makes a row of headings part-way down column headings", () => {
     const el = table(
       "<table><thead><tr><th>Population</th><th>Description</th></tr></thead><tbody>" +
