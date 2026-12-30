@@ -906,17 +906,26 @@ function fixComplexTable(doc, table, tableIndex, idPrefix = "cmstbl") {
         // Row headers: the nearest header cell to the left, and further left
         // any header that spans several rows, the label of the group the row
         // belongs to. The scan used to stop at the nearest one, so the values
-        // of a group lost their group.
-        let nearest = null;
-        for (let c = colIdx - 1; c >= 0; c--) {
-          const left = cellGrid[rowIdx][c];
-          if (!left || left === nearest || left.tagName !== "TH") continue;
-          if (!left.getAttribute("id")) continue;
-          if (!nearest) {
-            nearest = left;
-            headerIds.add(left.getAttribute("id"));
-          } else if (cellSpan(left, "rowspan") > 1 || isRowHeader(left)) {
-            headerIds.add(left.getAttribute("id"));
+        // of a group lost their group. A cell merged across several rows
+        // (rowspan) answers for each of them, so it names the row header of
+        // every row it spans: it used to name the first row's only, and the
+        // others were headers of nothing (WCAG 1.3.1, sia-r46).
+        const lastRow = Math.min(
+          rowIdx + Math.max(1, cellSpan(cell, "rowspan") || 1),
+          allRows.length
+        );
+        for (let r = rowIdx; r < lastRow; r++) {
+          let nearest = null;
+          for (let c = colIdx - 1; c >= 0; c--) {
+            const left = cellGrid[r][c];
+            if (!left || left === nearest || left.tagName !== "TH") continue;
+            if (!left.getAttribute("id")) continue;
+            if (!nearest) {
+              nearest = left;
+              headerIds.add(left.getAttribute("id"));
+            } else if (cellSpan(left, "rowspan") > 1 || isRowHeader(left)) {
+              headerIds.add(left.getAttribute("id"));
+            }
           }
         }
         if (headerIds.size) {

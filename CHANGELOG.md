@@ -84,6 +84,14 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.179] - 2026-12-30
+
+### Fixed — a table cell merged across several rows names every one of them
+
+- In a CMS table, a data cell that spans several rows (`rowspan`) was tied to the row header of its first row only. The row headers of its other rows had no data cell, and a screen reader did not announce them with the shared answer (WCAG 1.3.1). The cell now names the row header of each row it spans (`fixComplexTable` in `src/utils/contentSanitizer.js`). Found by the full scan of December 29 in the second table of the article on the Statewide Violence Prevention Plan 2020-2024: four kinds of youth violence had no answer.
+
+---
+
 ## [1.5.178] - 2026-12-29
 
 ### Fixed — questions from the full scan of December 29 that had one cause in the code
