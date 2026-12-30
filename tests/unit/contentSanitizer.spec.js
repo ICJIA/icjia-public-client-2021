@@ -162,14 +162,14 @@ describe("fixCmsTables — headers that stand under a group heading", () => {
     expect(find(el, "Men").hasAttribute("headers")).to.equal(false);
   });
 
-  it("ties a row label to the nearest group heading above it, and no other", () => {
+  it("ties a row label to its column's heading and the nearest group heading, and no other", () => {
     const el = table(
       "<table><thead><tr><th>Trait</th><th>n</th></tr></thead><tbody>" +
         "<tr><th colspan=2 scope=colgroup>Age</th></tr><tr><th>Under 35</th><td>5</td></tr><tr><th>Over 35</th><td>4</td></tr>" +
         "<tr><th colspan=2 scope=colgroup>Race</th></tr><tr><th>Black</th><td>1</td></tr></tbody></table>"
     );
-    expect(groupOf(el, "Over 35")).to.deep.equal(["Age"]);
-    expect(groupOf(el, "Black")).to.deep.equal(["Race"]);
+    expect(groupOf(el, "Over 35")).to.deep.equal(["Trait", "Age"]);
+    expect(groupOf(el, "Black")).to.deep.equal(["Trait", "Race"]);
     expect(find(el, "Race").hasAttribute("headers")).to.equal(false);
   });
 

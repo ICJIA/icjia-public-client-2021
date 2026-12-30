@@ -691,7 +691,8 @@ function joinBlankCorner(table) {
   }
   while (
     isCorner(corner.nextElementSibling) &&
-    cellSpan(corner.nextElementSibling, "rowspan") === cellSpan(corner, "rowspan")
+    cellSpan(corner.nextElementSibling, "rowspan") ===
+      cellSpan(corner, "rowspan")
   ) {
     const next = corner.nextElementSibling;
     corner.setAttribute(
@@ -1001,11 +1002,14 @@ function fixComplexTable(doc, table, tableIndex, idPrefix = "cmstbl") {
 // and "Unemployed". The values name them already; the headers between them and
 // the values did not, so the two levels were not tied to each other (WCAG
 // 1.3.1, technique H43). A column heading belongs to the headings directly
-// above it, a row label to the nearest group heading above it.
+// above it, a row label to the nearest group heading above it, and then also to
+// its own column's heading ("Trait"): naming one heading takes away the others
+// that the browser would have worked out.
 function groupHeadingsOf(cell, cellGrid, rowIdx, colIdx) {
   const ids = [];
   const rowLabel = isRowHeader(cell);
   let last = cell;
+  let found = false;
   for (let r = rowIdx - 1; r >= 0; r--) {
     const above = cellGrid[r][colIdx];
     if (above === last) continue;
@@ -1014,8 +1018,21 @@ function groupHeadingsOf(cell, cellGrid, rowIdx, colIdx) {
       Boolean(above) &&
       above.tagName === "TH" &&
       above.getAttribute("scope") === "colgroup";
-    if (isGroup) ids.unshift(above.getAttribute("id"));
-    else if (ids.length || !rowLabel) break;
+    if (isGroup && !(rowLabel && found)) {
+      ids.unshift(above.getAttribute("id"));
+    } else if (!rowLabel) {
+      break;
+    } else if (ids.length) {
+      found = true;
+      if (
+        above &&
+        above.tagName === "TH" &&
+        above.getAttribute("scope") === "col"
+      ) {
+        ids.unshift(above.getAttribute("id"));
+        break;
+      }
+    }
   }
   return ids;
 }

@@ -803,6 +803,10 @@ a[target="_blank"]::after {
 .v-data-footer__select .v-input__slot::after {
   display: none;
 }
+/* Its <input> was 0 px wide, which left nothing to test. */
+.v-data-footer__select .v-select__selections input {
+  min-width: 1px;
+}
 
 /* On dark surfaces, the default blue ring has poor contrast. Switch to a
    yellow outline + thin dark inner shadow. Opt a surface in with the
