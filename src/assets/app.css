@@ -786,12 +786,15 @@ a[target="_blank"]::after {
 
 /* A text field, a text area or a select: the ring stands around the whole
    field (WCAG 2.4.7). Around the <input> alone the field's own box cut it off,
-   and what was left was a line of color under it. */
-.v-text-field.v-input--is-focused:not(.opens-focused)
-  > .v-input__control
-  > .v-input__slot {
+   and what was left was a line of color under it. Around the inner box it would
+   run through the label, which stands above that box while the field is used. */
+.v-text-field.v-input--is-focused:not(.opens-focused) {
   outline: 2px solid #1565c0 !important;
   outline-offset: 2px !important;
+}
+/* In an outlined field the label sits on the frame and stands out above it. */
+.v-text-field--outlined.v-input--is-focused:not(.opens-focused) {
+  outline-offset: 8px !important;
 }
 /* The invisible gap in the frame of an outlined field holds one zero-width
    character, in the frame's pale grey. */
