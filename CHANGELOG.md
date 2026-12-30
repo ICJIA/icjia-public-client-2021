@@ -84,6 +84,13 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.181] - 2026-12-30
+
+### Fixed
+
+- **A merged cell keeps the color of its row.** Since 1.5.180 a cell that spans several rows had a white background. In a row that an author had colored, with white text, that text could not have been read. The cell now takes the background of the row it starts in.
+- **Row labels in tables name the right headings in three more cases:** under a heading in two rows, both levels are named; under a new set of column headings, a group from above it is not; and a row that a data cell reaches down into keeps its own label. All four points came from the automated review of 1.5.180.
+
 ## [1.5.180] - 2026-12-30
 
 ### Fixed — what the full scan of December 29 left for a person, where the code was the cause

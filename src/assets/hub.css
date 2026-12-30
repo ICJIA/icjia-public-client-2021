@@ -167,10 +167,11 @@
 }
 /* A cell that spans rows has its own background, and stands over the rows it
    spans: the stripe of a later row was painted under its text, and a contrast
-   test could not tell which color the text stood on (WCAG 1.4.3). */
+   test could not tell which color the text stood on (WCAG 1.4.3). It is the
+   background of the row it starts in, which an author may have colored. */
 #article-view .article-body table [rowspan] {
   position: relative;
-  background-color: #fff;
+  background-color: inherit;
 }
 #article-view .article-body .article-figure {
   margin-left: auto;
