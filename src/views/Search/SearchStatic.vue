@@ -14,7 +14,7 @@
           >
             <!-- No placeholder: it repeated the label, which stays in view,
                  in #9e9e9e, 2.68:1 (WCAG 1.4.3). -->
-            <v-text-field
+            <v-text-field class="opens-focused"
               ref="textfield"
               clearable
               autofocus

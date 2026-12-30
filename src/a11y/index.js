@@ -476,7 +476,17 @@ const fixNestedInteractive = function () {
       if (expanded !== null) setAttr(input, "aria-expanded", expanded);
       else if (!input.hasAttribute("aria-expanded"))
         setAttr(input, "aria-expanded", "false");
-      if (owns) setAttr(input, "aria-controls", owns);
+      // Vuetify makes the list when the menu first opens. Until then the id
+      // named nothing (WCAG 4.1.2). Its arrival in the page is a change this
+      // observer sees.
+      const list = owns || input.getAttribute("data-list");
+      if (list) {
+        setAttr(input, "data-list", list);
+        if (document.getElementById(list))
+          setAttr(input, "aria-controls", list);
+        else if (input.hasAttribute("aria-controls"))
+          input.removeAttribute("aria-controls");
+      }
       if (!input.id) return;
       const ids = [input.id];
       slot.querySelectorAll(".v-select__selection").forEach((selection, i) => {

@@ -165,6 +165,13 @@
 #article-view .article-body table tr:nth-child(2n) {
   background-color: #f6f8fa;
 }
+/* A cell that spans rows has its own background, and stands over the rows it
+   spans: the stripe of a later row was painted under its text, and a contrast
+   test could not tell which color the text stood on (WCAG 1.4.3). */
+#article-view .article-body table [rowspan] {
+  position: relative;
+  background-color: #fff;
+}
 #article-view .article-body .article-figure {
   margin-left: auto;
   margin-right: auto;
@@ -235,6 +242,9 @@
 /* A long word in a title, or a long address in a citation, goes on to the next
    line when it does not fit a narrow window (WCAG 1.4.10). It was cut off. */
 #article-view .article-title,
+#article-view .article-body h2,
+#article-view .article-body h3,
+#article-view .article-body h4,
 #article-view .info-block {
   overflow-wrap: break-word;
   overflow-wrap: anywhere;

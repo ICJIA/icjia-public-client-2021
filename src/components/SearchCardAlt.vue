@@ -128,7 +128,9 @@
           >
             <router-link :to="item.fullPath" class="card-title-link"
               ><span v-html="item.title"></span
-              ><span class="sr-only"> (publication)</span></router-link
+              ><span class="sr-only">
+                (publication, {{ item.publicationDate | format }})</span
+              ></router-link
             >
           </h3>
         </div>

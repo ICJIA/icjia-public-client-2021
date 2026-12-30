@@ -56,6 +56,26 @@ import DOMPurify from "dompurify";
 import Fuse from "fuse.js";
 import _ from "lodash";
 
+// Two records of one thing: the same kind, title and dates. The list showed
+// both, and nothing in either link said how they differ (WCAG 2.4.4). The first
+// stays. Both pages remain on the site and in the search.
+export const withoutCopies = (results) => {
+  const seen = new Set();
+  return results.filter(({ item }) => {
+    const { contentType, title, publicationDate, date, start, end } = item;
+    const key = JSON.stringify([
+      contentType,
+      (title || "").trim().toLowerCase(),
+      publicationDate || date,
+      start,
+      end,
+    ]);
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+};
+
 export default {
   data() {
     return {
@@ -139,7 +159,7 @@ export default {
         searchResultPath += searchResultPath.endsWith("/") ? "" : "/";
         if (currentPath !== searchResultPath) return result;
       });
-      this.queryResults = filteredQueryResults;
+      this.queryResults = withoutCopies(filteredQueryResults);
       this.sort();
     },
   },

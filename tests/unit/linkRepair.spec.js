@@ -37,6 +37,15 @@ describe("repairHref()", () => {
     );
   });
 
+  it("follows a service that moved to its new address", () => {
+    expect(repairHref("http://CrimeSolutions.gov")).to.equal(
+      "https://crimesolutions.ojp.gov/"
+    );
+    expect(repairHref("https://crimesolutions.gov/topics")).to.equal(
+      "https://crimesolutions.gov/topics"
+    );
+  });
+
   it("gives a bare email address its mailto:", () => {
     expect(repairHref("CJA.SACF@Illinois.gov")).to.equal(
       "mailto:CJA.SACF@Illinois.gov"

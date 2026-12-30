@@ -303,6 +303,16 @@ describe("fixNestedInteractive()", () => {
     expect(input.getAttribute("role")).to.equal("combobox");
     expect(input.getAttribute("aria-haspopup")).to.equal("listbox");
     expect(input.getAttribute("aria-expanded")).to.equal("false");
+    // Vuetify makes the list when the menu first opens.
+    expect(input.hasAttribute("aria-controls")).to.equal(false);
+  });
+
+  it("names the select's list once the list is in the page", function () {
+    if (!hasMO) return this.skip();
+    document.body.innerHTML =
+      vSelect("Past 12 months") + '<div id="list-1" role="listbox"></div>';
+    run();
+    const input = document.querySelector("#input-1");
     expect(input.getAttribute("aria-controls")).to.equal("list-1");
   });
 

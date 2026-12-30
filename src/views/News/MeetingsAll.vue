@@ -50,18 +50,7 @@
                 ><v-row
                   ><v-col cols="12" class="text-center mb-8">
                     <v-card class="px-5 py-5" style="background: #eee">
-                      <v-chip
-                        class="ma-2"
-                        style="
-                          color: #fff;
-                          background: purple;
-                          margin-top: 5px !important;
-                          margin-left: 0px !important;
-                          padding: 10px 10px;
-                        "
-                        small
-                        >NEW!</v-chip
-                      >
+                      <span class="meetings-new">NEW!</span>
                       For ICJIA meeting schedules, please
                       <router-link to="/about/meeting-schedules"
                         >click here</router-link
@@ -81,18 +70,7 @@
                 ><v-row
                   ><v-col cols="12" class="text-center mb-8">
                     <v-card class="px-5 py-5" style="background: #eee">
-                      <v-chip
-                        class="ma-2"
-                        style="
-                          color: #fff;
-                          background: purple;
-                          margin-top: 5px !important;
-                          margin-left: 0px !important;
-                          padding: 10px 10px;
-                        "
-                        small
-                        >NEW!</v-chip
-                      >
+                      <span class="meetings-new">NEW!</span>
                       For ICJIA meeting schedules, please
                       <router-link to="/about/meeting-schedules"
                         >click here</router-link
@@ -229,3 +207,17 @@ export default {
   },
 };
 </script>
+
+<style>
+/* Plain text on a plain background: Vuetify's chip lays two more boxes over
+   its text, and a contrast test could not tell them apart (WCAG 1.4.3). */
+.meetings-new {
+  display: inline-block;
+  margin: 5px 8px 8px 0;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: #fff;
+  background: #800080;
+}
+</style>

@@ -136,6 +136,69 @@ describe("fixCmsTables — a data cell that spans rows", () => {
   });
 });
 
+describe("fixCmsTables — headers that stand under a group heading", () => {
+  const table = (html) =>
+    new DOMParser()
+      .parseFromString(fixCmsTables(html), "text/html")
+      .querySelector("table");
+  const find = (el, text) =>
+    Array.from(el.querySelectorAll("th,td")).find(
+      (c) => c.textContent.trim() === text
+    );
+  const groupOf = (el, text) =>
+    (find(el, text).getAttribute("headers") || "")
+      .split(" ")
+      .filter(Boolean)
+      .map((id) => el.querySelector(`#${id}`).textContent.trim());
+
+  it("ties a column heading to the group heading over it", () => {
+    const el = table(
+      "<table><thead><tr><th rowspan=2>Item</th><th colspan=2 scope=colgroup>Men</th><th colspan=2 scope=colgroup>Women</th></tr>" +
+        "<tr><th>Number</th><th>%</th><th>Count</th><th>Share</th></tr></thead>" +
+        "<tbody><tr><th>Applied</th><td>1</td><td>2</td><td>3</td><td>4</td></tr></tbody></table>"
+    );
+    expect(groupOf(el, "Number")).to.deep.equal(["Men"]);
+    expect(groupOf(el, "Share")).to.deep.equal(["Women"]);
+    expect(find(el, "Men").hasAttribute("headers")).to.equal(false);
+  });
+
+  it("ties a row label to the nearest group heading above it, and no other", () => {
+    const el = table(
+      "<table><thead><tr><th>Trait</th><th>n</th></tr></thead><tbody>" +
+        "<tr><th colspan=2 scope=colgroup>Age</th></tr><tr><th>Under 35</th><td>5</td></tr><tr><th>Over 35</th><td>4</td></tr>" +
+        "<tr><th colspan=2 scope=colgroup>Race</th></tr><tr><th>Black</th><td>1</td></tr></tbody></table>"
+    );
+    expect(groupOf(el, "Over 35")).to.deep.equal(["Age"]);
+    expect(groupOf(el, "Black")).to.deep.equal(["Race"]);
+    expect(find(el, "Race").hasAttribute("headers")).to.equal(false);
+  });
+
+  it("makes a row of headings part-way down column headings", () => {
+    const el = table(
+      "<table><thead><tr><th>Population</th><th>Description</th></tr></thead><tbody>" +
+        "<tr><td>Universal</td><td>Everyone</td></tr><tr><th>Timing</th><th>Details</th></tr><tr><td>Primary</td><td>Before</td></tr></tbody></table>"
+    );
+    expect(find(el, "Timing").getAttribute("scope")).to.equal("col");
+    expect(find(el, "Details").getAttribute("scope")).to.equal("col");
+    expect(groupOf(el, "Before")).to.deep.equal(["Details", "Primary"]);
+  });
+
+  it("makes one corner of the blanks over the row labels", () => {
+    const el = table(
+      "<table><thead><tr><th></th><th colspan=2>Men</th><th colspan=2>Women</th></tr></thead><tbody>" +
+        "<tr><td></td><td>Number</td><td>Share</td><td>Number</td><td>Share</td></tr>" +
+        "<tr><td>Applied</td><td>8</td><td>2</td><td>9</td><td>3</td></tr><tr><td>Admitted</td><td>1</td><td>2</td><td>3</td><td>4</td></tr></tbody></table>"
+    );
+    expect(el.querySelectorAll("thead tr")).to.have.lengthOf(2);
+    expect(el.querySelectorAll("[data-blank-corner]")).to.have.lengthOf(1);
+    expect(
+      el.querySelector("[data-blank-corner]").getAttribute("rowspan")
+    ).to.equal("2");
+    const again = table(el.outerHTML);
+    expect(again.outerHTML).to.equal(el.outerHTML);
+  });
+});
+
 describe("fixCmsTables — orphan headers", () => {
   it("marks header-only tables (no <td>) as presentational", () => {
     const html = "<table><thead><tr><th>A</th><th>B</th></tr></thead></table>";
@@ -349,7 +412,7 @@ describe("tables as typed in the CMS — headings, sub-headings, repeated labels
       "| | Men || Women ||\n|---|---|---|---|---|\n| | Number | % | Number | % |\n| Applied | 82 | 20.4 | 24 | 60.4 |\n| Denied | 12 | 41.4 | 16 | 55.2 |"
     );
     expect(rows[1]).to.deep.equal([
-      "spacer",
+      // The blank over it reaches down: one corner, two rows.
       "H:Number",
       "H:%",
       "H:Number",
@@ -1103,7 +1166,9 @@ describe("footnote back-links", () => {
     );
     // The label did not contain the arrow, the link's visible text (WCAG 2.5.3).
     expect(out).to.not.include('aria-label="Back to text');
-    expect(out).to.include('<span aria-hidden="true">\u21a9');
+    // The arrow is a drawing: as a character no test could read its contrast.
+    expect(out).to.include('<svg aria-hidden="true"');
+    expect(out).to.not.include("\u21a9");
   });
 });
 

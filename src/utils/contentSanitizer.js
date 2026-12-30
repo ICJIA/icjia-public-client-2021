@@ -267,6 +267,7 @@ function fixCmsTables(html) {
     // W3C pattern for the blank corner between row and column headers — after
     // promotion (which may create empty <th>) and before id/headers wiring.
     demoteEmptyHeaderCells(doc, table);
+    joinBlankCorner(table);
     fixComplexTable(doc, table, tableIdx);
 
     handleOrphanHeaders(doc, table);
@@ -659,6 +660,48 @@ function promoteSubheadingRows(doc, table) {
   });
 }
 
+// Two rows of column headings, the second of them in the body, with a blank
+// corner cell in each ("(blank) | Men | Women", then "(blank) | Number | % ").
+// Both rows belong in the <thead>, and the two blanks are one corner. The same
+// holds for blanks side by side in the first row, over two columns of labels.
+function joinBlankCorner(table) {
+  const head = table.querySelectorAll("thead tr");
+  const isCorner = (cell) =>
+    Boolean(cell) && cell.hasAttribute(BLANK_CORNER) && isBlankCell(cell);
+  const first = table.querySelector("tr");
+  if (!first || !isCorner(first.children[0])) return;
+  const corner = first.children[0];
+  const body = table.querySelector("tbody tr");
+  if (head.length === 1 && head[0] === first && body && !hasRowspan(table)) {
+    const [blank, ...headings] = Array.from(body.children);
+    const allHeadings =
+      headings.length > 0 &&
+      headings.every(
+        (c) => c.tagName === "TH" && /^col/.test(c.getAttribute("scope") || "")
+      );
+    if (
+      isCorner(blank) &&
+      cellSpan(blank, "colspan") === cellSpan(corner, "colspan") &&
+      allHeadings
+    ) {
+      first.parentNode.appendChild(body);
+      blank.remove();
+      corner.setAttribute("rowspan", "2");
+    }
+  }
+  while (
+    isCorner(corner.nextElementSibling) &&
+    cellSpan(corner.nextElementSibling, "rowspan") === cellSpan(corner, "rowspan")
+  ) {
+    const next = corner.nextElementSibling;
+    corner.setAttribute(
+      "colspan",
+      cellSpan(corner, "colspan") + cellSpan(next, "colspan")
+    );
+    next.remove();
+  }
+}
+
 function fixSimpleTable(doc, table) {
   // Strip stale headers attrs from <td> cells — simple tables use scope,
   // and CMS-authored headers="..." often reference non-TH ids (axe
@@ -706,6 +749,16 @@ function fixSimpleTable(doc, table) {
       if (!th.getAttribute("scope")) th.setAttribute("scope", "col");
     });
   }
+
+  // A body row made only of <th> is a new set of column headings part-way
+  // down ("Timing | Description | Example"): no cell in it labels the row.
+  table.querySelectorAll("tbody tr").forEach((row) => {
+    const cells = Array.from(row.children);
+    if (cells.length < 2 || cells.some((c) => c.tagName !== "TH")) return;
+    if (cells.some((c) => cellSpan(c, "rowspan") > 1)) return;
+    if (cells.some((c) => c.getAttribute("scope"))) return;
+    cells.forEach((th) => th.setAttribute("scope", "col"));
+  });
 
   // scope="row" on first cell of each body row (or promote <td> to <th>)
   const bodyRows = table.querySelectorAll("tbody tr");
@@ -872,6 +925,10 @@ function fixComplexTable(doc, table, tableIndex, idPrefix = "cmstbl") {
     const cells = row.querySelectorAll("th, td");
     cells.forEach((cell) => {
       while (colIdx < numCols && cellGrid[rowIdx][colIdx] !== cell) colIdx++;
+      if (cell.tagName === "TH") {
+        const groups = groupHeadingsOf(cell, cellGrid, rowIdx, colIdx);
+        if (groups.length) cell.setAttribute("headers", groups.join(" "));
+      }
       // A spacer (demoteEmptyHeaderCells) holds nothing for headers to name.
       const spacer = cell.hasAttribute(BLANK_CORNER);
       if (cell.tagName === "TD" && !spacer) {
@@ -937,6 +994,30 @@ function fixComplexTable(doc, table, tableIndex, idPrefix = "cmstbl") {
       colIdx += parseInt(cell.getAttribute("colspan") || "1", 10);
     });
   });
+}
+
+// The ids of the group headings (scope="colgroup") a header cell stands
+// under: "Men" over "Number" and "%", or "Employment status" over "Employed"
+// and "Unemployed". The values name them already; the headers between them and
+// the values did not, so the two levels were not tied to each other (WCAG
+// 1.3.1, technique H43). A column heading belongs to the headings directly
+// above it, a row label to the nearest group heading above it.
+function groupHeadingsOf(cell, cellGrid, rowIdx, colIdx) {
+  const ids = [];
+  const rowLabel = isRowHeader(cell);
+  let last = cell;
+  for (let r = rowIdx - 1; r >= 0; r--) {
+    const above = cellGrid[r][colIdx];
+    if (above === last) continue;
+    last = above;
+    const isGroup =
+      Boolean(above) &&
+      above.tagName === "TH" &&
+      above.getAttribute("scope") === "colgroup";
+    if (isGroup) ids.unshift(above.getAttribute("id"));
+    else if (ids.length || !rowLabel) break;
+  }
+  return ids;
 }
 
 function getColumnCount(table) {
