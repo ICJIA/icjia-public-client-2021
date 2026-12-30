@@ -84,6 +84,19 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.180] - 2026-12-30
+
+### Fixed — what the full scan of December 29 left for a person, where the code was the cause
+
+- **Table headings that stand under a group heading are tied to it (WCAG 1.3.1).** "Number" and "%" under "Men", and "Under 35" under "Age", now name the heading above them, as the values already did. Two blank corner cells over the row labels are one cell, two rows of column headings both stand in the table's head, and a row made only of headings part-way down a table heads the columns below it (`src/utils/contentSanitizer.js`).
+- **Text fields and selects show a ring when they have focus (WCAG 2.4.7).** They showed a thicker line below and a colored label, which a keyboard user can miss. The search page and the search window, which open with the focus in their field, are as before.
+- **A closed select no longer names a list that is not in the page (WCAG 4.1.2).** `aria-controls` is set once Vuetify has made the list.
+- **Links with the same words that go to different places say how they differ (WCAG 2.4.4).** An author's name in an article says that it searches the site; a publication in a list of related items says its date; two records of one thing are listed once. Links to CrimeSolutions.gov, which no longer answers, go to its present address.
+- **Text whose contrast could not be measured now stands on a plain background (WCAG 1.4.3):** table cells that span rows, the "NEW!" label on the meetings page, the "Rows per page" selects and the frame of outlined fields. The arrow that leads from a footnote back to the text is a drawing in the link's color.
+- **A long word in an article's heading wraps in a narrow window (WCAG 1.4.10).**
+
+---
+
 ## [1.5.179] - 2026-12-30
 
 ### Fixed — a table cell merged across several rows names every one of them

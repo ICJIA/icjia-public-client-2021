@@ -6,6 +6,12 @@
 // citation 2". The words are hidden text in the link, not an aria-label: the
 // label did not contain the arrow, the link's only visible text, and Alfa
 // failed that as a mismatch (WCAG 2.5.3).
+// The arrow is a drawing in the color of the link's text. As a character it
+// was text a contrast test cannot read (axe: "only non-text characters").
+const ARROW =
+  '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24">' +
+  '<path fill="currentColor" d="M19 7v4H5.83l3.58-3.59L8 6l-6 6 6 6 1.41-1.41L5.83 13H21V7z"></path></svg>';
+
 const nameFootnoteBackrefs = function (md) {
   const render = md.renderer.rules.footnote_anchor;
   md.renderer.rules.footnote_anchor = (tokens, idx, options, env, slf) => {
@@ -15,7 +21,7 @@ const nameFootnoteBackrefs = function (md) {
       (subId > 0 ? `, citation ${subId + 1}` : "");
     return render(tokens, idx, options, env, slf).replace(
       /(class="footnote-backref">)([^<]*)(<\/a>)/,
-      `$1<span aria-hidden="true">$2</span><span class="sr-only">${label}</span>$3`
+      `$1${ARROW}<span class="sr-only">${label}</span>$3`
     );
   };
   return md;

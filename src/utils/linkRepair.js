@@ -22,9 +22,20 @@ const WEB_ADDRESS = new RegExp(
 );
 const EMAIL_ADDRESS = /^[^\s@/:?#]+@[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/i;
 
+// An address that no longer answers, whose service moved: the same words led to
+// two addresses in one article, one of them dead (WCAG 2.4.4).
+const MOVED = [
+  [
+    /^https?:\/\/(www\.)?crimesolutions\.gov\/?$/i,
+    "https://crimesolutions.ojp.gov/",
+  ],
+];
+
 function repairHref(href) {
   if (typeof href !== "string") return href;
   const typed = href.trim();
+  const moved = MOVED.find(([old]) => old.test(typed));
+  if (moved) return moved[1];
   if (EMAIL_ADDRESS.test(typed)) return `mailto:${typed}`;
   if (WEB_ADDRESS.test(typed)) return `https://${typed}`;
   return href;

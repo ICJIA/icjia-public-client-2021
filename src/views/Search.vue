@@ -13,7 +13,7 @@
         >
       </div>
       <v-form class="pl-2" style="margin-top: -15px">
-        <v-text-field
+        <v-text-field class="opens-focused"
           ref="textfield"
           clearable
           autofocus

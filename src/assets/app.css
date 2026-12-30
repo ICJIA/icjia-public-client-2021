@@ -784,6 +784,33 @@ a[target="_blank"]::after {
   outline-offset: 2px !important;
 }
 
+/* A text field, a text area or a select: the ring stands around the whole
+   field (WCAG 2.4.7). Around the <input> alone the field's own box cut it off,
+   and what was left was a line of color under it. Around the inner box it would
+   run through the label, which stands above that box while the field is used. */
+.v-text-field.v-input--is-focused:not(.opens-focused) {
+  outline: 2px solid #1565c0 !important;
+  outline-offset: 2px !important;
+}
+/* In an outlined field the label sits on the frame and stands out above it. */
+.v-text-field--outlined.v-input--is-focused:not(.opens-focused) {
+  outline-offset: 8px !important;
+}
+/* The invisible gap in the frame of an outlined field holds one zero-width
+   character, in the frame's pale grey. */
+.v-text-field--outlined fieldset legend {
+  color: #212121;
+}
+/* Vuetify's second underline lies over the "Rows per page" value, and a
+   contrast test cannot tell what is behind the text. The ring shows focus. */
+.v-data-footer__select .v-input__slot::after {
+  display: none;
+}
+/* Its <input> was 0 px wide, which left nothing to test. */
+.v-data-footer__select .v-select.v-text-field .v-select__selections input {
+  min-width: 1px;
+}
+
 /* On dark surfaces, the default blue ring has poor contrast. Switch to a
    yellow outline + thin dark inner shadow. Opt a surface in with the
    `dark-surface` class — do NOT select by element type. The breadcrumb bar
@@ -865,15 +892,10 @@ a[target="_blank"]::after {
   outline-offset: -2px !important;
 }
 
-/* Vuetify text/select/textarea inputs have their own focus indicator —
-   the bottom underline thickens from 1px gray to 2px blue and the floating
-   label changes color. That's a contrast-meeting state change per WCAG 2.4.7
-   on its own, so we suppress the browser's default outline on the inner
-   <input>/<textarea> and we deliberately do NOT add an outer outline ring
-   on the wrapper. The previous v1.5.3 wrapper outline was redundant
-   (double-marked the focused field) and read as visual noise — particularly
-   on autofocused fields like /search where the ring appears the moment the
-   page loads. */
+/* The <input> itself has no ring: the field around it has one (see "A text
+   field, a text area or a select" above), except the search page's and the
+   search window's, which take focus as they open and show it by their
+   underline and label. */
 .v-text-field input:focus-visible,
 .v-select input:focus-visible,
 .v-textarea textarea:focus-visible {

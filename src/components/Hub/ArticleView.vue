@@ -100,7 +100,10 @@
               <router-link
                 :to="'/search/' + author.title"
                 class="article-author"
-                >{{ author.title }}</router-link
+                >{{ author.title
+                }}<span class="sr-only">
+                  (search the site for this author)</span
+                ></router-link
               >
             </span>
 

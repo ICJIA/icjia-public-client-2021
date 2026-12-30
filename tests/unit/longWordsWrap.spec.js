@@ -11,7 +11,7 @@ const rules = [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].map((m) => ({
 }));
 
 describe("long words on an article page", () => {
-  ["#article-view .article-title", "#article-view .info-block"].forEach((selector) => {
+  ["#article-view .article-title", "#article-view .article-body h2", "#article-view .info-block"].forEach((selector) => {
     it(`wrap in ${selector}`, () => {
       const wraps = rules.filter((r) => r.selectors.includes(selector) && /overflow-wrap:\s*anywhere/.test(r.body));
       expect(wraps).to.have.lengthOf(1);
