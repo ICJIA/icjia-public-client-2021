@@ -269,8 +269,10 @@ const oneLine = (text) =>
 const withoutTags = (text) =>
   oneLine(
     String(text || "")
-      .replace(/<[^>]*>/g, "")
-      .replace(/[<>]/g, "")
+      .split("<")
+      .map((part, i) => (i ? part.slice(part.indexOf(">") + 1) : part))
+      .join("")
+      .replace(/>/g, "")
   );
 const shorten = (text, max) =>
   text.length <= max ? text : `${text.slice(0, max).replace(/\s+\S*$/, "")}…`;
