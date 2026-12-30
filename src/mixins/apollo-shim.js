@@ -24,7 +24,8 @@
 //                          usages.
 
 import Vue from "vue";
-import { runQuery } from "@/gql-client";
+import { runQuery, builtInAnswer } from "@/gql-client";
+import NProgress from "@/services/Progress";
 
 export default {
   beforeCreate() {
@@ -49,30 +50,51 @@ export default {
           ? spec.variables.call(this)
           : spec.variables;
 
-      this._gqlPending++;
-      this.$apollo.loading = true;
-
       // Per-query endpoint override (vue-apollo `context.uri`) — used
       // by the 3 Hub views (Articles/Datasets/Apps) that hit the
       // researchhub GraphQL server instead of the default agency one.
       const endpoint = spec.context && spec.context.uri;
 
+      const use = (result) => {
+        // vue-apollo assigns the component data key BEFORE calling
+        // the result() hook, so handlers that read `this[key]` work.
+        // Earlier versions of this shim skipped the assignment when
+        // a result() was present, which broke ProgramsSingle (v1.5.9):
+        // the handler read `this.programs` (undefined) and the
+        // resulting TypeError was swallowed by the error() hook,
+        // leaving the page stuck on "LOADING..." with no console error.
+        if (result.data && result.data[key] !== undefined) {
+          this[key] = result.data[key];
+        }
+        if (typeof spec.result === "function") {
+          spec.result.call(this, result);
+        }
+      };
+
+      // The build may have written this page's answer into it: draw that now,
+      // in the first render, and draw the live answer only if it differs. If
+      // the CMS cannot answer, the page stays as it is.
+      const builtIn = builtInAnswer(spec.query, variables, endpoint);
+      if (builtIn) {
+        const drawn = JSON.stringify(builtIn.data); // use() may change it
+        use(builtIn);
+        runQuery(spec.query, variables, spec.fetchPolicy, endpoint)
+          .then((result) => {
+            if (JSON.stringify(result.data) !== drawn) use(result);
+          })
+          .catch((err) => {
+            // eslint-disable-next-line no-console
+            console.error("GraphQL error:", err.message);
+          })
+          .finally(() => NProgress.done());
+        continue;
+      }
+
+      this._gqlPending++;
+      this.$apollo.loading = true;
+
       runQuery(spec.query, variables, spec.fetchPolicy, endpoint)
-        .then((result) => {
-          // vue-apollo assigns the component data key BEFORE calling
-          // the result() hook, so handlers that read `this[key]` work.
-          // Earlier versions of this shim skipped the assignment when
-          // a result() was present, which broke ProgramsSingle (v1.5.9):
-          // the handler read `this.programs` (undefined) and the
-          // resulting TypeError was swallowed by the error() hook,
-          // leaving the page stuck on "LOADING..." with no console error.
-          if (result.data && result.data[key] !== undefined) {
-            this[key] = result.data[key];
-          }
-          if (typeof spec.result === "function") {
-            spec.result.call(this, result);
-          }
-        })
+        .then(use)
         .catch((err) => {
           if (typeof spec.error === "function") {
             spec.error.call(this, err);

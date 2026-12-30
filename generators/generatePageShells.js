@@ -43,7 +43,8 @@ function replaceOnce(html, pattern, replacement, label) {
       `generatePageShells: expected one ${label} tag in index.html, found ${matches.length}`
     );
   }
-  return html.replace(new RegExp(pattern.source, "i"), replacement);
+  // As a function: a title may hold "$&", which a string would expand
+  return html.replace(new RegExp(pattern.source, "i"), () => replacement);
 }
 
 function datasetJsonLd(page, files) {

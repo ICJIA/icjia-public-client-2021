@@ -9,6 +9,10 @@ import AppNav from "./AppNav.vue";
 import AppNavContext from "./AppNavContext.vue";
 import AppNavContextBottom from "./AppNavContextBottom.vue";
 import AppSidebar from "./AppSidebar.vue";
+// These hold the heading of most pages: with the bundle, so that the first
+// render has it (v1.5.182).
+import BaseContent from "./BaseContent.vue";
+import MeetingCard from "./MeetingCard.vue";
 import SkipLink from "./SkipLink.vue";
 import Disclaimer from "./Disclaimer.vue";
 import ModalSearch from "./ModalSearch.vue";
@@ -20,6 +24,8 @@ const eager = {
   AppNavContext,
   AppNavContextBottom,
   AppSidebar,
+  BaseContent,
+  MeetingCard,
   SkipLink,
   Disclaimer,
   ModalSearch,

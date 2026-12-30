@@ -5,7 +5,14 @@
 // answers (saved.js), so re-recording updates them without editing this file.
 // =============================================================================
 const { test, expect } = require("./offline");
+const fs = require("fs");
+const path = require("path");
 const { saved, savedRestAll } = require("./saved");
+const {
+  TYPES,
+  contentPage,
+  renderContentPage,
+} = require("../../generators/generateContentPages");
 
 const heading1 = (page) => page.locator("h1").first();
 // Open a page and let its CMS requests finish (some come one after another, as
@@ -327,4 +334,64 @@ test.describe("Content that arrives late", () => {
       )
     ).toHaveCount(0);
   });
+});
+
+// The build writes each CMS record's page with its title, heading and content
+// in it (generators/generateContentPages.js, v1.5.182). A crawler that reads a
+// page the moment it has loaded must find it whole, not an empty frame.
+test.describe("A page with its content built in", () => {
+  const SHELL = path.join(__dirname, ".dist/index.html");
+  const cases = {
+    "news post": ["posts", saved("query post(").posts[0]],
+    "funding notice": ["grants", saved("query singleGrant(").grants[0]],
+  };
+
+  for (const [name, [key, record]] of Object.entries(cases)) {
+    test(`a ${name} has its title, heading and text before the CMS answers`, async ({
+      page,
+    }) => {
+      const type = TYPES.find((t) => t.key === key);
+      const address = contentPage(type, record);
+      const title = record.title.trim();
+      let answerCms;
+      const held = new Promise((resolve) => (answerCms = resolve));
+      await page.route(/icjia-api\.cloud\/graphql/, async (route) => {
+        await held;
+        await route.fallback();
+      });
+      await page.route(`**${address}`, (route) =>
+        route.fulfill({
+          contentType: "text/html",
+          body: renderContentPage(fs.readFileSync(SHELL, "utf8"), type, record),
+        })
+      );
+      // Every change to the page, from the first tag to the last
+      await page.addInitScript(() => {
+        window.withoutHeading = [];
+        const look = () => {
+          if (document.readyState === "loading") return;
+          if (!document.querySelector("h1"))
+            window.withoutHeading.push(document.title);
+        };
+        new MutationObserver(look).observe(document, {
+          childList: true,
+          subtree: true,
+        });
+      });
+
+      await page.goto(address, { waitUntil: "load" });
+      await expect(page).toHaveTitle(`ICJIA | ${title}`);
+      const headings = page.getByRole("heading", { level: 1 });
+      await expect(headings).toHaveText([title]);
+      const text = () => page.locator("#content").innerText();
+      const atFirst = await text();
+      expect(atFirst.length).toBeGreaterThan(300);
+
+      answerCms();
+      await page.waitForLoadState("networkidle");
+      await expect(headings).toHaveText([title]);
+      expect(await text()).toBe(atFirst);
+      expect(await page.evaluate(() => window.withoutHeading)).toEqual([]);
+    });
+  }
 });

@@ -92,32 +92,36 @@ export default {
       this.$vuetify.goTo(target, goToOptions({ offset: 88 }));
       moveFocusTo(target);
     },
+    // The page's sections: not the notice at its foot, nor the names in a
+    // list of people.
+    headings() {
+      return Array.from(document.querySelectorAll("h2")).filter(
+        (h2) => !h2.closest("#disclaimer, [data-not-in-contents]")
+      );
+    },
     setToc() {
       this.$nextTick(() => {
-        const sections = Array.from(document.querySelectorAll("h2")).filter(
-          (h2) => !h2.closest("#disclaimer")
-        );
-        sections.forEach((section) => {
-          let obj = {};
-          obj.text = section.innerText;
-          obj.id = section.id;
-          this.toc.push(obj);
+        this.toc = this.headings().map((h2) => ({
+          text: h2.innerText,
+          id: h2.id,
+        }));
+        this.sections = {};
+        this.headings().forEach((h2) => {
+          this.sections[h2.id] = h2.offsetTop;
         });
       });
     },
   },
   async mounted() {
+    // Parts of the page whose code arrives later (its attachments, the boxes
+    // at its foot) have headings too: read them again once all has loaded.
+    if (document.readyState !== "complete")
+      window.addEventListener("load", this.setToc, { once: true });
+    this.sections = {};
     await this.setToc();
-    var section = Array.from(document.querySelectorAll("h2")).filter(
-      (h2) => !h2.closest("#disclaimer")
-    );
-    if (section) {
-      var sections = {};
+    if (this.$refs["anchor"]) {
       var i = 0;
       this.$refs["anchor"].classList.add("visible");
-      section.forEach((e) => {
-        sections[e.id] = e.offsetTop;
-      });
 
       window.onscroll = () => {
         var scrollPosition =
@@ -134,9 +138,10 @@ export default {
           this.$refs["anchor"].classList.remove("visible");
         }
         //console.log(scrollPosition);
-        for (i in sections) {
-          if (sections[i] <= scrollPosition) {
+        for (i in this.sections) {
+          if (this.sections[i] <= scrollPosition) {
             const sectionItem = document.getElementById(`scrollTo-${i}`);
+            if (!sectionItem) continue;
 
             tocItems.forEach((toc) => {
               toc.classList.remove("visible");
@@ -148,6 +153,7 @@ export default {
     }
   },
   beforeDestroy() {
+    window.removeEventListener("load", this.setToc);
     window.onscroll = () => {};
   },
 };

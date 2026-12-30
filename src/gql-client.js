@@ -132,6 +132,28 @@ async function runOnce(query, variables, endpoint) {
   return { data: deepSanitize(body.data) };
 }
 
+// The CMS's answer to this question, if the build wrote it into the page
+// (generators/generateContentPages.js), or null. It is used once: a visitor who
+// comes back to the page later in the same visit gets the live answer, not the
+// build's.
+export function builtInAnswer(query, variables, endpoint) {
+  if (typeof document === "undefined") return null;
+  if (endpoint && endpoint !== ENDPOINT) return null;
+  const key = buildCacheKey(query, variables);
+  for (const el of document.querySelectorAll("script[data-cms-answer]")) {
+    let answer;
+    try {
+      answer = JSON.parse(el.textContent);
+    } catch (e) {
+      continue;
+    }
+    if (buildCacheKey(answer.query, answer.variables) !== key) continue;
+    el.remove();
+    return { data: deepSanitize(answer.data) };
+  }
+  return null;
+}
+
 export async function runQuery(query, variables, fetchPolicy, endpoint) {
   // Per-query endpoint override for the researchhub GraphQL server
   // (3 files, 4 queries use this). Matches vue-apollo's `context.uri`
