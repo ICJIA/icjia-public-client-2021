@@ -457,6 +457,10 @@ const fixNestedInteractive = function () {
       );
       setAttr(input, "role", "combobox");
       setAttr(input, "aria-haspopup", "listbox");
+      // Vuetify writes aria-readonly="false" beside the input's own readonly.
+      // The two contradict each other, and browsers go by readonly.
+      if (input.hasAttribute("readonly"))
+        input.removeAttribute("aria-readonly");
       if (expanded !== null) setAttr(input, "aria-expanded", expanded);
       else if (!input.hasAttribute("aria-expanded"))
         setAttr(input, "aria-expanded", "false");

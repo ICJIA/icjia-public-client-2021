@@ -282,8 +282,17 @@ describe("fixNestedInteractive()", () => {
     '<div class="v-select__slot"><label for="input-1">Show events from</label>' +
     '<div class="v-select__selections">' +
     (selection ? `<div class="v-select__selection">${selection}</div>` : "") +
-    '<input id="input-1" aria-label="Show events from time range" readonly type="text">' +
+    '<input id="input-1" aria-label="Show events from time range" readonly aria-readonly="false" type="text">' +
     '</div><input type="hidden"></div></div></div></div>';
+
+  it("takes out the aria-readonly that contradicts the input's own readonly", function () {
+    if (!hasMO) return this.skip();
+    document.body.innerHTML = vSelect("Past 12 months");
+    run();
+    const input = document.querySelector("#input-1");
+    expect(input.hasAttribute("readonly")).to.be.true;
+    expect(input.hasAttribute("aria-readonly")).to.be.false;
+  });
 
   it("removes role=button and the popup state from the v-select wrapper", function () {
     if (!hasMO) return this.skip();
