@@ -84,6 +84,12 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.184] - 2026-12-31
+
+### Fixed
+
+- **Dropdown menus no longer contradict themselves.** Vuetify writes `aria-readonly="false"` on a dropdown's input that also has `readonly` (WCAG 4.1.2, reported by IBM's Equal Access Checker on six pages: Events, News events, Meetings, IRB meetings, Required forms and Grant status). The attribute is taken out. Browsers already went by `readonly`, so nothing changes for a screen reader.
+
 ## [1.5.183] - 2026-12-31
 
 ### Fixed
