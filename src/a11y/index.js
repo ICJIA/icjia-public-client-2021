@@ -124,22 +124,6 @@ const fixCarouselArrows = function () {
   });
 };
 
-const fixTableRowKeyboard = function () {
-  const rows = document.querySelectorAll(".v-data-table tbody tr");
-  rows.forEach((row) => {
-    if (row.querySelector("td") && !row.getAttribute("tabindex")) {
-      row.setAttribute("tabindex", "0");
-      row.setAttribute("role", "button");
-      row.addEventListener("keydown", function (e) {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          row.click();
-        }
-      });
-    }
-  });
-};
-
 // Fix grey v-chip contrast — Vuetify "grey" chips with white text fail AA
 const fixChipContrast = function () {
   const chips = document.querySelectorAll(".v-chip");
@@ -1103,7 +1087,6 @@ export {
   expandButtonLabel,
   fixExpandButtons,
   fixCarouselArrows,
-  fixTableRowKeyboard,
   fixChipContrast,
   fixHeadingOrder,
   fixEmptyTableHeaders,

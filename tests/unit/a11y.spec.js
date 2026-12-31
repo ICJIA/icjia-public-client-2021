@@ -23,6 +23,7 @@ import {
   fixVuetifyEmptyContainers,
   watchLateContent,
 } from "@/a11y/index";
+import * as repairs from "@/a11y/index";
 import { fixCmsTables } from "@/utils/contentSanitizer";
 
 // Helper: reset document body between tests
@@ -848,5 +849,23 @@ describe("watchLateContent()", () => {
     await wait(600);
     seen.disconnect();
     expect(changes).to.equal(0);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Table rows
+// ---------------------------------------------------------------------------
+describe("the repairs, on a table of links", () => {
+  it("leave its rows as rows: none becomes a button or a tab stop", () => {
+    document.body.innerHTML = `<div class="v-data-table"><table>
+      <thead><tr><th scope="col">Rule</th><th scope="col">Citation</th></tr></thead>
+      <tbody><tr><td><a href="/rule">A rule</a></td><td>20 Ill. Adm. Code</td></tr></tbody>
+    </table></div>`;
+    Object.keys(repairs)
+      .filter((name) => /^fix/.test(name))
+      .forEach((name) => repairs[name]());
+    const row = document.querySelector("tbody tr");
+    expect(row.hasAttribute("role")).to.equal(false);
+    expect(row.hasAttribute("tabindex")).to.equal(false);
   });
 });
