@@ -66,7 +66,6 @@ import {
   fixBlankTableHeadings,
   fixExpandButtons,
   fixCarouselArrows,
-  fixTableRowKeyboard,
   fixChipContrast,
   fixEmptyTableHeaders,
   fixLinksInTextBlocks,
@@ -200,7 +199,6 @@ export default {
         fixBlankTableHeadings();
         fixExpandButtons();
         fixCarouselArrows();
-        fixTableRowKeyboard();
         fixChipContrast();
         fixEmptyTableHeaders();
         fixLinksInTextBlocks();

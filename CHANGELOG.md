@@ -84,6 +84,12 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.183] - 2026-12-31
+
+### Fixed
+
+- **Rows of plain tables are rows again.** On Rules, Regulations, and Policies, every table row was marked as a button with links inside it, and its column headings then had no cells (WCAG 1.3.1 and 4.1.2). An old repair, `fixTableRowKeyboard()`, did this to every row that was in the page when it ran, once, as the page opened. The rows used to arrive after that. Since 1.5.182 this page is drawn with them, so the repair reached them. It is removed: the public tables whose rows open (Meetings, Publications) have a named button for that in each row.
+
 ## [1.5.182] - 2026-12-30
 
 ### Fixed
