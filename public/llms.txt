@@ -13,13 +13,25 @@ The Illinois Criminal Justice Information Authority (ICJIA) is a state agency cr
 - **Policy Development:** Develop policies to improve criminal justice administration.
 - **Information Authority:** Serve as a clearinghouse for criminal justice information.
 
-## Website
+## Pages
 
-- URL: https://icjia.illinois.gov/
-- Content: News, research publications, grant opportunities, event information, and agency resources.
-- Framework: Vue.js single-page application (SPA).
+- [Home](https://icjia.illinois.gov/): news, funding and research from ICJIA
+- [About the Authority](https://icjia.illinois.gov/about/about-the-authority/): what ICJIA is and does
+- [News](https://icjia.illinois.gov/news/): announcements and press releases
+- [Meetings](https://icjia.illinois.gov/about/meeting-schedules/): schedules of public meetings
+- [Funding opportunities](https://icjia.illinois.gov/grants/funding/): grants that are open or have closed
+- [Grant programs](https://icjia.illinois.gov/grants/programs/): the programs ICJIA administers
+- [Required forms](https://icjia.illinois.gov/grants/required-forms/): forms for grantees
+- [Research Hub](https://icjia.illinois.gov/researchhub/): articles, datasets and apps on criminal justice in Illinois
+- [Publications](https://icjia.illinois.gov/researchhub/publications/): research reports
+- [Institutional Review Board](https://icjia.illinois.gov/irb/irb-home/): review of research with human subjects
+- [Employment](https://icjia.illinois.gov/about/employment/): job openings
+- [Freedom of Information Act](https://icjia.illinois.gov/about/foia/): how to request records
+- [Accessibility](https://icjia.illinois.gov/accessibility/): the accessibility statement
+- [Adult Redeploy Illinois](https://icjia.illinois.gov/adultredeploy): a grant program for alternatives to incarceration
+- [Sitemap](https://icjia.illinois.gov/sitemap.xml): the pages of this site
 
 ## Contact
 
-- Website: https://icjia.illinois.gov/about
+- [Contact ICJIA](https://icjia.illinois.gov/about/contact/)
 - Address: 60 E. Van Buren St., Suite 600, Chicago, IL 60605
