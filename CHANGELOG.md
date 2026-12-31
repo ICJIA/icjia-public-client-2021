@@ -84,6 +84,12 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.5.185] - 2026-12-31
+
+- `llms.txt`, the file that tells AI tools what a site holds, named only two
+  addresses, and not as links. It now lists the main pages as Markdown links,
+  as llmstxt.org asks. Nothing on the site's pages changes.
+
 ## [1.5.184] - 2026-12-31
 
 ### Fixed
