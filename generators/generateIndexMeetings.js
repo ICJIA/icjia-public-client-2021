@@ -7,7 +7,7 @@ const _ = require("lodash");
 
 const query = `query {
 meetings {
-    id
+    id: documentId
     title
     slug
     start
@@ -15,10 +15,10 @@ meetings {
     isCancelled
     summary
     category
-    published_at
+    published_at: publishedAt
     tags {
       title
-      id
+      id: documentId
       slug
     }
   }

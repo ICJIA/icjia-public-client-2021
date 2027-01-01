@@ -3,27 +3,27 @@ import { gql } from "@/gql-client";
 
 const GET_ALL_REQUIRED_FORMS_QUERY = gql`
   query allRequiredForms {
-    requiredForms(sort: "published_at:desc") {
-      id
-      created_at
-      updated_at
-      published_at
+    requiredForms(sort: "publishedAt:desc") {
+      id: documentId
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       title
       slug
       summary
       body
       category
       attachments {
-        id
-        created_at
-        updated_at
+        id: documentId
+        created_at: createdAt
+        updated_at: updatedAt
         size
         name
         ext
         url
       }
       tags {
-        id
+        id: documentId
         title
         slug
       }

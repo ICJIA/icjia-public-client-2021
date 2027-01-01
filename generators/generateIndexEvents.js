@@ -7,10 +7,10 @@ const _ = require("lodash");
 
 const query = `query {
   events(sort: "start:asc") {
-      id
-      created_at
-      updated_at
-      published_at
+      id: documentId
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       title: name
       start
       end

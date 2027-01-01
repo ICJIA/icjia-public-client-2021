@@ -219,7 +219,7 @@ describe("Search index: the build fetches the names", () => {
   it("asks the CMS for every title of every collection named", () => {
     const source = read("generators/generateIndexPageLinks.js");
     expect(source).to.include("LINKED_COLLECTIONS");
-    expect(source).to.include("(limit: -1) { title }");
+    expect(source).to.include("(pagination: { limit: -1 }) { title }");
     expect(source).to.include("./public/api/pageLinks.json");
   });
 

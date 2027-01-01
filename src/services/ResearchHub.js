@@ -29,8 +29,8 @@ async function queryEndpoint(query) {
 
 const getHubArticlesQuery = (limit) => {
   return `{
-      articles (sort: "date:desc", limit: ${limit}, where: {status: "published"}) {
-        id
+      articles (sort: "date:desc", pagination: { limit: ${limit} }, filters: {status: { eq: "published" }}) {
+        id: documentId
         title
         status
        slug
@@ -49,8 +49,8 @@ const getHubArticlesQuery = (limit) => {
 
 const getHubArticlesForBannerQuery = (limit) => {
   return `{
-      articles (sort: "date:desc", limit: ${limit}, where: {status: "published", hideFromBanner_ne: true}) {
-        id
+      articles (sort: "date:desc", pagination: { limit: ${limit} }, filters: {status: { eq: "published" }, or: [{hideFromBanner: {ne: true}}, {hideFromBanner: {null: true}}]}) {
+        id: documentId
         title
         status
        slug
@@ -69,8 +69,8 @@ const getHubArticlesForBannerQuery = (limit) => {
 
 const getAllHubArticlesQuery = () => {
   return `{
-      articles (where: {status: "published"}) {
-        id
+      articles (filters: {status: { eq: "published" }}) {
+        id: documentId
         title
        slug
         abstract
@@ -82,8 +82,8 @@ const getAllHubArticlesQuery = () => {
 
 const getSingleArticleQuery = (slug) => {
   return `{
-      articles (where: {slug: ${slug}}) {
-        id
+      articles (filters: {slug: { eq: ${slug} }}) {
+        id: documentId
         title
        slug
         title
@@ -95,8 +95,8 @@ const getSingleArticleQuery = (slug) => {
 
 const getHubApplicationsQuery = (limit) => {
   return `{
-    apps (sort: "date:desc", limit: ${limit}, where: {status: "published"}) {
-      id
+    apps (sort: "date:desc", pagination: { limit: ${limit} }, filters: {status: { eq: "published" }}) {
+      id: documentId
       title
       status
       slug
@@ -124,8 +124,8 @@ const getHubApplicationsQuery = (limit) => {
 
 const getHubDatasetsQuery = (limit = 20) => {
   return `{
-    datasets (sort: "date:desc", limit: ${limit}, where: {status: "published"}) {
-      id
+    datasets (sort: "date:desc", pagination: { limit: ${limit} }, filters: {status: { eq: "published" }}) {
+      id: documentId
       title
       date
       slug

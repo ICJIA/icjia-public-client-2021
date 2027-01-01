@@ -6,12 +6,12 @@ import axios from "axios";
 import fs from "fs-extra";
 import { renderToHtml } from "./utils/Markdown.mjs";
 import {
-  allRecords,
   plainTitle,
   newestItems,
   campaignLink,
   copyrightLine,
 } from "./utils/feedItems.js";
+import { fetchAll } from "../src/utils/strapiRest.js";
 const config = JSON.parse(fs.readFileSync("./src/config/config.json"));
 
 let feed = new Feed({
@@ -40,7 +40,7 @@ let feed = new Feed({
 });
 
 const init = async () => {
-  const meetings = await axios.get(allRecords(config.api.base, "meetings"));
+  const meetings = await fetchAll(axios.get, config.api.base, "meetings");
   const generateFullContent = (item) => {
     const body = renderToHtml(item.body);
     // iterate through attachments
@@ -56,7 +56,7 @@ const init = async () => {
     return body + attachments;
   };
 
-  meetings.data.forEach((meeting) => {
+  meetings.forEach((meeting) => {
     //console.log(new Date(meeting.start));
     feed.addItem({
       title: plainTitle(`[${meeting.category.toUpperCase()}] ${meeting.title}`),

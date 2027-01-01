@@ -223,6 +223,7 @@ import {
 import DataTable from "@/components/DataTable";
 import PublicationList from "@/components/PublicationList";
 import { getPublicationType } from "@/lib/utils";
+import { fetchAll } from "@/utils/strapiRest";
 import { deepSanitize } from "@/utils/contentSanitizer";
 import { moveFocusTo } from "@/utils/focus";
 import { goToOptions } from "@/utils/motion";
@@ -361,22 +362,11 @@ export default {
         this.tableLoading = false;
         return;
       }
-      const limit = 500;
-      let pubArray = [];
-      let start = 0;
-      let count = await axios.get(
-        `https://agency.icjia-api.cloud/publications/count`
+      let pubArray = await fetchAll(
+        axios.get,
+        "https://agency.icjia-api.cloud",
+        "publications"
       );
-      count = count.data;
-      let iterations = Math.ceil(count / limit);
-
-      for (let i = 0; i < iterations; i++) {
-        let response = await axios.get(
-          `https://agency.icjia-api.cloud/publications?_limit=${limit}&_start=${start}`
-        );
-        pubArray = pubArray.concat(response.data);
-        start += limit;
-      }
       pubArray = deepSanitize(_.uniqBy(pubArray, "id"));
       let publications = pubArray.map((p) => {
         let obj = {

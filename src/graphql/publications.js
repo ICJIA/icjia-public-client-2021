@@ -2,9 +2,9 @@ import { gql } from "@/gql-client";
 
 const GET_ALL_PUBLICATIONS_QUERY = gql`
   query allPubs {
-    publications(limit: 990, sort: "published_at:desc") {
-      id
-      published_at
+    publications(pagination: { limit: 990 }, sort: "publishedAt:desc") {
+      id: documentId
+      published_at: publishedAt
       publicationDate
       title
       slug
@@ -21,9 +21,9 @@ const GET_ALL_PUBLICATIONS_QUERY = gql`
 
 const GET_SINGLE_PUBLICATION_QUERY = gql`
   query singlePub($slug: String!) {
-    publications(where: { slug: $slug }) {
-      id
-      published_at
+    publications(filters: { slug: { eq: $slug } }) {
+      id: documentId
+      published_at: publishedAt
       publicationDate
       title
       slug

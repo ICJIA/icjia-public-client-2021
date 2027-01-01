@@ -228,7 +228,9 @@ test.describe("Research Hub", () => {
     await expect(
       page.getByRole("heading", { name: "Latest Articles" })
     ).toBeVisible();
-    const { articles } = saved('articles (sort: "date:desc", limit: 3');
+    const { articles } = saved(
+      'articles (sort: "date:desc", pagination: { limit: 3 }'
+    );
     const link = page.getByRole("link", { name: articles[0].title }).first();
     await expect(link).toBeVisible();
     await link.click();
@@ -262,7 +264,7 @@ test.describe("About pages", () => {
     await open(page, "/about/publications/");
     await expect(page).toHaveTitle("ICJIA | Publications");
     // The page shows the newest first (by publicationDate), from every page of the list.
-    const newest = savedRestAll("/publications?_limit=")
+    const newest = savedRestAll("/api/publications?")
       .filter((p) => p.publicationDate)
       .sort((a, b) => b.publicationDate.localeCompare(a.publicationDate))[0];
     await expect(
@@ -342,7 +344,13 @@ test.describe("Content that arrives late", () => {
 test.describe("A page with its content built in", () => {
   const SHELL = path.join(__dirname, ".dist/index.html");
   const cases = {
-    "news post": ["posts", saved("query post(").posts[0]],
+    // A post with text enough to tell: some are one line and an attachment.
+    "news post": [
+      "posts",
+      saved("query post(", {
+        slug: "grant-opportunity-apply-now-for-victims-of-crime-act-funding",
+      }).posts[0],
+    ],
     "funding notice": ["grants", saved("query singleGrant(").grants[0]],
   };
 

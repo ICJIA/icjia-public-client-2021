@@ -1,0 +1,93 @@
+{
+ "request": "POST https://agency.icjia-api.cloud/graphql",
+ "body": "{\"query\":\"\\n  query post($slug: String!) {\\n    posts(filters: { slug: { eq: $slug } }) {\\n      id: documentId\\n      title\\n      slug\\n      summary\\n      showTOC\\n      body\\n      dateOverride\\n      created_at: createdAt\\n      updated_at: updatedAt\\n      hideSplash\\n      category\\n      published_at: publishedAt\\n      attachmentLabel\\n      attachments {\\n        updated_at: updatedAt\\n        created_at: createdAt\\n        size\\n        name\\n        ext\\n        url\\n      }\\n      meetings {\\n        title\\n        slug\\n      }\\n      grants {\\n        title\\n        slug\\n      }\\n      programs {\\n        title\\n        slug\\n      }\\n      posts {\\n        title\\n        slug\\n      }\\n      biographies {\\n        title: fullName\\n        slug\\n      }\\n      events {\\n        title: name\\n        slug\\n      }\\n      tags(sort: \\\"title:asc\\\") {\\n        title\\n        slug\\n      }\\n      splash {\\n        caption\\n        alternativeText\\n        url\\n        formats\\n      }\\n    }\\n  }\\n\",\"variables\":{\"slug\":\"icjia-fy-26-annual-report\"}}",
+ "data": {
+  "data": {
+   "posts": [
+    {
+     "id": "12xakgn1xo6s1cho4j6ij9eu",
+     "title": "ICJIA State Fiscal Year 2026 Annual Report",
+     "slug": "icjia-fy-26-annual-report",
+     "summary": "Building equity in Illinois through policy and planning, research and analysis, grant administration, and technology.\n",
+     "showTOC": false,
+     "body": "Read the ICJIA FY26 Annual Report, featuring ICJIA's work in policy and planning, research, grants administration, and information systems for the fiscal year.\n\n\n",
+     "dateOverride": "2026-12-28",
+     "created_at": "2026-12-28T20:05:19.929Z",
+     "updated_at": "2026-12-28T20:06:18.737Z",
+     "hideSplash": false,
+     "category": "news",
+     "published_at": "2026-12-28T20:05:22.922Z",
+     "attachmentLabel": "Attachments",
+     "attachments": [
+      {
+       "updated_at": "2026-12-28T20:04:58.908Z",
+       "created_at": "2026-12-28T20:04:58.880Z",
+       "size": 1598.91,
+       "name": "SFY26 ICJIA Annual Report.pdf",
+       "ext": ".pdf",
+       "url": "/uploads/SFY_26_ICJIA_Annual_Report_9a751dc145.pdf"
+      }
+     ],
+     "meetings": [],
+     "grants": [],
+     "programs": [],
+     "posts": [],
+     "biographies": [],
+     "events": [],
+     "tags": [],
+     "splash": {
+      "caption": "",
+      "alternativeText": "",
+      "url": "/uploads/i2i_grads_36adb3046f.jpg",
+      "formats": {
+       "thumbnail": {
+        "name": "thumbnail_i2i grads.jpg",
+        "hash": "thumbnail_i2i_grads_36adb3046f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 245,
+        "height": 128,
+        "size": 10.47,
+        "path": null,
+        "url": "/uploads/thumbnail_i2i_grads_36adb3046f.jpg"
+       },
+       "large": {
+        "name": "large_i2i grads.jpg",
+        "hash": "large_i2i_grads_36adb3046f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 1000,
+        "height": 524,
+        "size": 100.17,
+        "path": null,
+        "url": "/uploads/large_i2i_grads_36adb3046f.jpg"
+       },
+       "medium": {
+        "name": "medium_i2i grads.jpg",
+        "hash": "medium_i2i_grads_36adb3046f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 750,
+        "height": 393,
+        "size": 64.31,
+        "path": null,
+        "url": "/uploads/medium_i2i_grads_36adb3046f.jpg"
+       },
+       "small": {
+        "name": "small_i2i grads.jpg",
+        "hash": "small_i2i_grads_36adb3046f",
+        "ext": ".jpg",
+        "mime": "image/jpeg",
+        "width": 500,
+        "height": 262,
+        "size": 33.33,
+        "path": null,
+        "url": "/uploads/small_i2i_grads_36adb3046f.jpg"
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

@@ -9,7 +9,7 @@ const query = `query {
   biographies (
     sort: "lastName:asc"
   ) {
-     id
+     id: documentId
     firstName
     lastName
     fullName
@@ -27,8 +27,8 @@ const query = `query {
       slug
     }
     slug
-    updated_at
-    published_at
+    updated_at: updatedAt
+    published_at: publishedAt
     
     affiliation
     sortField

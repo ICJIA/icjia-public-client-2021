@@ -5,11 +5,17 @@ const fs = require("fs");
 const path = require("path");
 
 const DIR = path.join(__dirname, "responses");
-const all = () =>
-  fs
-    .readdirSync(DIR)
-    .sort()
-    .map((f) => JSON.parse(fs.readFileSync(path.join(DIR, f), "utf8")));
+// While recording (record.cjs), the answers being replaced stand in for those
+// not recorded yet: some tests need one before they can start.
+const BEFORE = path.join(__dirname, "responses.before");
+const read = (dir) =>
+  fs.existsSync(dir)
+    ? fs
+        .readdirSync(dir)
+        .sort()
+        .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")))
+    : [];
+const all = () => [...read(DIR), ...read(BEFORE)];
 
 // The data of the saved GraphQL answer whose query is named `name` (e.g.
 // "query Home", "{ articles") and whose variables include `vars`.
@@ -30,7 +36,7 @@ exports.saved = (name, vars = {}) => {
   return hit.data.data;
 };
 
-// A saved REST answer, by the end of its address (e.g. "/publications/count").
+// A saved REST answer, by the end of its address (e.g. "/api/publications").
 exports.savedRest = (urlEnd) => {
   const hit = all().find((r) => !r.body && r.request.endsWith(urlEnd));
   if (!hit)
@@ -44,4 +50,4 @@ exports.savedRest = (urlEnd) => {
 exports.savedRestAll = (part) =>
   all()
     .filter((r) => !r.body && r.request.includes(part))
-    .flatMap((r) => r.data);
+    .flatMap((r) => r.data.data);

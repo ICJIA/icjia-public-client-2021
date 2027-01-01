@@ -15,19 +15,30 @@ import fs from "fs";
 import path from "path";
 const {
   FEED_SIZE,
-  allRecords,
   plainTitle,
   newestItems,
   applyBy,
   campaignLink,
   copyrightLine,
 } = require("../../generators/utils/feedItems");
+const { fetchAll } = require("../../src/utils/strapiRest");
 
 describe("Feeds: the newest records, not the first hundred", () => {
-  it("asks the CMS for the whole collection", () => {
-    expect(allRecords("https://cms.example", "posts")).to.equal(
-      "https://cms.example/posts?_limit=-1"
-    );
+  it("asks the CMS for the whole collection, in parts", async () => {
+    const asked = [];
+    const get = async (url) => {
+      asked.push(url);
+      const start = Number(url.match(/\[start\]=(\d+)/)[1]);
+      const data = [0, 1, 2]
+        .slice(start, start + 2)
+        .map((n) => ({ id: n, documentId: `d${n}`, publishedAt: "2026-01-01" }));
+      return { data: { data, meta: { pagination: { total: 3 } } } };
+    };
+    const rows = await fetchAll(get, "https://cms.example", "posts", 2);
+    expect(rows.map((r) => r.id)).to.deep.equal(["d0", "d1", "d2"]);
+    expect(rows[0].published_at).to.equal("2026-01-01");
+    expect(asked.length).to.equal(2);
+    expect(asked[0]).to.include("https://cms.example/api/posts?");
   });
 
   it("keeps the newest fifty items, newest first", () => {
@@ -68,7 +79,7 @@ describe("Feeds: the newest records, not the first hundred", () => {
         "utf8"
       );
       expect(source, name).to.match(
-        /axios\.get\(\s*allRecords\(config\.api\.base, "/
+        /fetchAll\(axios\.get, config\.api\.base, "/
       );
       expect(source, name).to.match(/title: plainTitle\(/);
       expect(source, name).to.match(/feed\.items = newestItems\(feed\.items\)/);

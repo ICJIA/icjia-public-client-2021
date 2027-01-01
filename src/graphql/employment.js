@@ -4,13 +4,13 @@ import { gql } from "@/gql-client";
 const GET_ALL_JOBS_QUERY = gql`
   query allJobs {
     jobs(sort: "end:desc") {
-      id
-      updated_at
+      id: documentId
+      updated_at: updatedAt
       title
       slug
       summary
       category
-      published_at
+      published_at: publishedAt
       start
       end
       external {
@@ -28,8 +28,8 @@ const GET_ALL_JOBS_QUERY = gql`
       attachments {
         url
         name
-        updated_at
-        created_at
+        updated_at: updatedAt
+        created_at: createdAt
       }
     }
   }
@@ -37,15 +37,15 @@ const GET_ALL_JOBS_QUERY = gql`
 
 const GET_SINGLE_JOB_QUERY = gql`
   query singleJob($slug: String!) {
-    jobs(where: { slug: $slug }) {
-      id
-      updated_at
+    jobs(filters: { slug: { eq: $slug } }) {
+      id: documentId
+      updated_at: updatedAt
       title
       slug
       summary
       body
       category
-      published_at
+      published_at: publishedAt
       start
       end
       external {
@@ -61,8 +61,8 @@ const GET_SINGLE_JOB_QUERY = gql`
         slug
       }
       attachments {
-        updated_at
-        created_at
+        updated_at: updatedAt
+        created_at: createdAt
         size
         name
         ext

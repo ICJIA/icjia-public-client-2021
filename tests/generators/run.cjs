@@ -49,6 +49,7 @@ const runGenerators = (mode) => {
     HOME: process.env.HOME,
     TZ: "America/Chicago",
     FAKE_NOW,
+    CMS_RECORD_FROM: process.env.CMS_RECORD_FROM || "",
     [mode === "record" ? "CMS_RECORD" : "CMS_REPLAY"]: "1",
   };
   for (const file of generatorFiles()) {

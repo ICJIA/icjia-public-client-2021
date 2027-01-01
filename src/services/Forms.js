@@ -32,8 +32,8 @@ const dbInsert = async function ({ type, ...form }) {
   };
   try {
     return await api.post(
-      `https://agency.icjia-api.cloud/forms`,
-      JSON.stringify(axiosDBSubmitData),
+      `https://agency.icjia-api.cloud/api/forms`,
+      JSON.stringify({ data: axiosDBSubmitData }),
       axiosHeaders
     );
   } catch (e) {

@@ -8,15 +8,15 @@ const _ = require("lodash");
 
 const query = `query {
  posts {
-    id
+    id: documentId
     title
-    created_at
-    updated_at
+    created_at: createdAt
+    updated_at: updatedAt
     slug
     summary
     category
     searchMeta
-    published_at
+    published_at: publishedAt
     dateOverride
     tags {
       title

@@ -7,15 +7,15 @@ const _ = require("lodash");
 
 const query = `query {
   grants {
-    id
-    updated_at
+    id: documentId
+    updated_at: updatedAt
     title
     slug
     summary
     start
     category
     end
-    published_at
+    published_at: publishedAt
     searchMeta
     tags {
       title
@@ -24,14 +24,14 @@ const query = `query {
   }
 
    programs {
-    id
-    updated_at
+    id: documentId
+    updated_at: updatedAt
     title
     slug
     status
     category
     summary
-    published_at
+    published_at: publishedAt
     searchMeta
     tags {
       title

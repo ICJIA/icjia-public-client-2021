@@ -36,16 +36,18 @@ describe("eventsRange", () => {
 
   it("buildEventWheres sets end_gte on events/jobs/grants", () => {
     const w = buildEventWheres(6, "2026-06-23");
-    expect(w.eventsWhere).to.deep.equal({ end_gte: "2025-12-23" });
-    expect(w.jobsWhere).to.deep.equal({ end_gte: "2025-12-23" });
-    expect(w.grantsWhere).to.deep.equal({ end_gte: "2025-12-23" });
+    expect(w.eventsWhere).to.deep.equal({
+      end: { gte: "2025-12-23T00:00:00.000Z" },
+    });
+    expect(w.jobsWhere).to.deep.equal({ end: { gte: "2025-12-23" } });
+    expect(w.grantsWhere).to.deep.equal({ end: { gte: "2025-12-23" } });
   });
 
   it("meetingsWhere keeps addToEventCalendar AND adds end_gte", () => {
     const w = buildEventWheres(0, "2026-06-23");
     expect(w.meetingsWhere).to.deep.equal({
-      addToEventCalendar: true,
-      end_gte: "2026-06-23",
+      addToEventCalendar: { eq: true },
+      end: { gte: "2026-06-23T00:00:00.000Z" },
     });
   });
 });

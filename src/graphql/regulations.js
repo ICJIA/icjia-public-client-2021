@@ -2,11 +2,11 @@ import { gql } from "@/gql-client";
 
 const GET_ALL_REGULATIONS_QUERY = gql`
   query allRegulations {
-    regulations(sort: "published_at:desc") {
-      id
-      created_at
-      updated_at
-      published_at
+    regulations(sort: "publishedAt:desc") {
+      id: documentId
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       title
       slug
       summary

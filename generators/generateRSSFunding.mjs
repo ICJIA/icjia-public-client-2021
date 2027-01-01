@@ -6,12 +6,12 @@ import axios from "axios";
 import fs from "fs-extra";
 import { renderToHtml } from "./utils/Markdown.mjs";
 import {
-  allRecords,
   plainTitle,
   newestItems,
   campaignLink,
   copyrightLine,
 } from "./utils/feedItems.js";
+import { fetchAll } from "../src/utils/strapiRest.js";
 const config = JSON.parse(fs.readFileSync("./src/config/config.json"));
 
 let feed = new Feed({
@@ -40,7 +40,7 @@ let feed = new Feed({
 });
 
 const init = async () => {
-  const grants = await axios.get(allRecords(config.api.base, "grants"));
+  const grants = await fetchAll(axios.get, config.api.base, "grants");
   const generateFullContent = (item) => {
     const body = renderToHtml(item.body);
     let attachments = "";
@@ -55,7 +55,7 @@ const init = async () => {
     }
     return body + attachments;
   };
-  grants.data.forEach((grant) => {
+  grants.forEach((grant) => {
     feed.addItem({
       title: plainTitle(grant.title),
       id: `${config.api.baseClient}/grants/funding/${grant.slug}/`,

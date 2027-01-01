@@ -7,9 +7,9 @@ const ignoredGqlTag = gql;
 
 const GET_ARTICLE_COUNT_QUERY = ignoredGqlTag`
   query countFilterArticles {
-    articlesConnection(where: { status: "published" }) {
-      aggregate {
-        count
+    articlesConnection: articles_connection(filters: { status: { eq: "published" } }) {
+      pageInfo {
+        total
       }
     }
   }
@@ -17,9 +17,9 @@ const GET_ARTICLE_COUNT_QUERY = ignoredGqlTag`
 
 const GET_DATASET_COUNT_QUERY = ignoredGqlTag`
   query countDataset{
-    datasetsConnection(where: { status: "published" }) {
-      aggregate {
-        count
+    datasetsConnection: datasets_connection(filters: { status: { eq: "published" } }) {
+      pageInfo {
+        total
       }
     }
   }
@@ -27,8 +27,8 @@ const GET_DATASET_COUNT_QUERY = ignoredGqlTag`
 
 const GET_ALL_DATASETS_QUERY = ignoredGqlTag`
   query datasets {
-   datasets (sort: "date:desc",  where: {status: "published"}) {
-      id
+   datasets (sort: "date:desc",  filters: {status: { eq: "published" }}) {
+      id: documentId
       title
       date
       slug
@@ -45,8 +45,8 @@ const GET_ALL_DATASETS_QUERY = ignoredGqlTag`
 
 const GET_ALL_ARTICLES_QUERY = ignoredGqlTag`
   query articles {
-    articles(where: { status: "published" }) {
-      id
+    articles(filters: { status: { eq: "published" } }) {
+      id: documentId
       title
       slug
       abstract
@@ -61,12 +61,11 @@ const GET_ALL_ARTICLES_QUERY = ignoredGqlTag`
 const GET_ARTICLE_GROUP_QUERY = ignoredGqlTag`
   query articleGroup ($articleLimit: Int!, $start: Int!) {
     articles(
-      limit: $articleLimit
-      start: $start
+      pagination: { limit: $articleLimit, start: $start }
       sort: "date:desc"
-      where: { status: "published" }
+      filters: { status: { eq: "published" } }
     ) {
-      id
+      id: documentId
       title
       slug
       abstract
@@ -80,8 +79,8 @@ const GET_ARTICLE_GROUP_QUERY = ignoredGqlTag`
 
 const GET_ALL_APPS_QUERY = ignoredGqlTag`
   query apps {
-    apps(sort: "date:desc", where: { status: "published" }) {
-      id
+    apps(sort: "date:desc", filters: { status: { eq: "published" } }) {
+      id: documentId
       title
       slug
       date

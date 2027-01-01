@@ -3,16 +3,16 @@ import { gql } from "@/gql-client";
 
 const GET_ALL_NEWS_QUERY = gql`
   query news {
-    posts(sort: "published_at:desc") {
-      id
+    posts(sort: "publishedAt:desc") {
+      id: documentId
       title
       slug
       summary
       dateOverride
       category
-      created_at
-      updated_at
-      published_at
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       tags {
         title
         slug
@@ -30,26 +30,26 @@ const GET_ALL_NEWS_QUERY = gql`
 const GET_ALL_PRESS_QUERY = gql`
   query press {
     posts(
-      sort: "published_at:desc"
-      where: {
-        _or: [
-          { category_contains: "pressRelease" }
-          { category_contains: "mediaAdvisory" }
+      sort: "publishedAt:desc"
+      filters: {
+        or: [
+          { category: { contains: "pressRelease" } }
+          { category: { contains: "mediaAdvisory" } }
         ]
       }
     ) {
-      id
+      id: documentId
       title
       slug
       summary
       dateOverride
       category
-      created_at
-      updated_at
-      published_at
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       attachments {
-        updated_at
-        created_at
+        updated_at: updatedAt
+        created_at: createdAt
         size
         name
         ext
@@ -71,23 +71,23 @@ const GET_ALL_PRESS_QUERY = gql`
 
 const GET_SINGLE_POST_QUERY = gql`
   query post($slug: String!) {
-    posts(where: { slug: $slug }) {
-      id
+    posts(filters: { slug: { eq: $slug } }) {
+      id: documentId
       title
       slug
       summary
       showTOC
       body
       dateOverride
-      created_at
-      updated_at
+      created_at: createdAt
+      updated_at: updatedAt
       hideSplash
       category
-      published_at
+      published_at: publishedAt
       attachmentLabel
       attachments {
-        updated_at
-        created_at
+        updated_at: updatedAt
+        created_at: createdAt
         size
         name
         ext

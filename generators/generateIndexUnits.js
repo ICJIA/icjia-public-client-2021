@@ -8,14 +8,14 @@ const _ = require("lodash");
 const query = `query {
  units {
     title
-    id
+    id: documentId
     title
     slug
     summary
     shortName
     searchMeta
     url
-    published_at
+    published_at: publishedAt
     tags {
       title
       slug
