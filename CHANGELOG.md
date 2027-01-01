@@ -84,6 +84,12 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.6.2] - 2027-01-01
+
+### Changed
+
+- The About menu leads to the FY2026 Annual Report.
+
 ## [1.6.1] - 2027-01-01
 
 ### Added
