@@ -115,7 +115,7 @@ export default {
     async fetchContent() {
       const slug = this.$route.params.slug.replace(/[^a-zA-Z0-9_-]/g, "");
       const query = `query {
-      articles (filters: { status: { eq: "published" }, slug: { eq: "${slug}" } }) {
+      articles (filters: { itemStatus: { eq: "published" }, slug: { eq: "${slug}" } }) {
       id: documentId
       mainfiletype
       mainfile {
@@ -131,7 +131,7 @@ export default {
         url
       }
       title
-      status
+      status: itemStatus
       slug
       date
       external

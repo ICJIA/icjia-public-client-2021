@@ -29,10 +29,10 @@ async function queryEndpoint(query) {
 
 const getHubArticlesQuery = (limit) => {
   return `{
-      articles (sort: "date:desc", pagination: { limit: ${limit} }, filters: {status: { eq: "published" }}) {
+      articles (sort: "date:desc", pagination: { limit: ${limit} }, filters: {itemStatus: { eq: "published" }}) {
         id: documentId
         title
-        status
+        status: itemStatus
        slug
         thumbnail
         hideFromBanner
@@ -49,10 +49,10 @@ const getHubArticlesQuery = (limit) => {
 
 const getHubArticlesForBannerQuery = (limit) => {
   return `{
-      articles (sort: "date:desc", pagination: { limit: ${limit} }, filters: {status: { eq: "published" }, or: [{hideFromBanner: {ne: true}}, {hideFromBanner: {null: true}}]}) {
+      articles (sort: "date:desc", pagination: { limit: ${limit} }, filters: {itemStatus: { eq: "published" }, or: [{hideFromBanner: {ne: true}}, {hideFromBanner: {null: true}}]}) {
         id: documentId
         title
-        status
+        status: itemStatus
        slug
         thumbnail
         hideFromBanner
@@ -69,7 +69,7 @@ const getHubArticlesForBannerQuery = (limit) => {
 
 const getAllHubArticlesQuery = () => {
   return `{
-      articles (filters: {status: { eq: "published" }}) {
+      articles (filters: {itemStatus: { eq: "published" }}) {
         id: documentId
         title
        slug
@@ -95,10 +95,10 @@ const getSingleArticleQuery = (slug) => {
 
 const getHubApplicationsQuery = (limit) => {
   return `{
-    apps (sort: "date:desc", pagination: { limit: ${limit} }, filters: {status: { eq: "published" }}) {
+    apps (sort: "date:desc", pagination: { limit: ${limit} }, filters: {itemStatus: { eq: "published" }}) {
       id: documentId
       title
-      status
+      status: itemStatus
       slug
       createdAt
       updatedAt
@@ -124,13 +124,13 @@ const getHubApplicationsQuery = (limit) => {
 
 const getHubDatasetsQuery = (limit = 20) => {
   return `{
-    datasets (sort: "date:desc", pagination: { limit: ${limit} }, filters: {status: { eq: "published" }}) {
+    datasets (sort: "date:desc", pagination: { limit: ${limit} }, filters: {itemStatus: { eq: "published" }}) {
       id: documentId
       title
       date
       slug
       description
-      status
+      status: itemStatus
       external
       categories
       tags

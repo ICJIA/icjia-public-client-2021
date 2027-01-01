@@ -1,6 +1,6 @@
 {
  "request": "POST https://researchhub.icjia-api.cloud/graphql",
- "body": "{\"query\":\"{\\n      articles (sort: \\\"date:desc\\\", pagination: { limit: 3 }, filters: {status: { eq: \\\"published\\\" }, or: [{hideFromBanner: {ne: true}}, {hideFromBanner: {null: true}}]}) {\\n        id: documentId\\n        title\\n        status\\n       slug\\n        thumbnail\\n        hideFromBanner\\n       splash\\n       createdAt\\n        abstract\\n        authors \\n        slug\\n        date\\n        createdAt\\n      }\\n    }\"}",
+ "body": "{\"query\":\"{\\n      articles (sort: \\\"date:desc\\\", pagination: { limit: 3 }, filters: {itemStatus: { eq: \\\"published\\\" }, or: [{hideFromBanner: {ne: true}}, {hideFromBanner: {null: true}}]}) {\\n        id: documentId\\n        title\\n        status: itemStatus\\n       slug\\n        thumbnail\\n        hideFromBanner\\n       splash\\n       createdAt\\n        abstract\\n        authors \\n        slug\\n        date\\n        createdAt\\n      }\\n    }\"}",
  "data": {
   "data": {
    "articles": [

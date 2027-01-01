@@ -1,6 +1,6 @@
 {
  "request": "POST https://researchhub.icjia-api.cloud/graphql",
- "body": "{\"query\":\"query {\\n      articles (filters: { status: { eq: \\\"published\\\" }, slug: { eq: \\\"lewd-sexual-display-in-a-penal-institution-state-fiscal-year-2026-report\\\" } }) {\\n      id: documentId\\n      mainfiletype\\n      mainfile {\\n        name\\n        hash\\n        ext\\n        url\\n      }\\n      extrafile {\\n        name\\n        hash\\n        ext\\n        url\\n      }\\n      title\\n      status\\n      slug\\n      date\\n      external\\n      categories\\n      tags\\n      authors\\n      images\\n      abstract\\n      markdown\\n      splash\\n      thumbnail\\n      citation\\n      funding\\n  }\\n\\n}\"}",
+ "body": "{\"query\":\"query {\\n      articles (filters: { itemStatus: { eq: \\\"published\\\" }, slug: { eq: \\\"lewd-sexual-display-in-a-penal-institution-state-fiscal-year-2026-report\\\" } }) {\\n      id: documentId\\n      mainfiletype\\n      mainfile {\\n        name\\n        hash\\n        ext\\n        url\\n      }\\n      extrafile {\\n        name\\n        hash\\n        ext\\n        url\\n      }\\n      title\\n      status: itemStatus\\n      slug\\n      date\\n      external\\n      categories\\n      tags\\n      authors\\n      images\\n      abstract\\n      markdown\\n      splash\\n      thumbnail\\n      citation\\n      funding\\n  }\\n\\n}\"}",
  "data": {
   "data": {
    "articles": [

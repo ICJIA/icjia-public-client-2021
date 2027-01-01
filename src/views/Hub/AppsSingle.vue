@@ -58,7 +58,7 @@ export default {
     async fetchContent() {
       const slug = this.$route.params.slug.replace(/[^a-zA-Z0-9_-]/g, "");
       const query = `query {
-      apps (filters: { status: { eq: "published" }, slug: { eq: "${slug}" } }) {
+      apps (filters: { itemStatus: { eq: "published" }, slug: { eq: "${slug}" } }) {
         id: documentId
         title
         slug
@@ -66,7 +66,7 @@ export default {
         description
         contributors
         image
-        status
+        status: itemStatus
         external
         categories
         tags

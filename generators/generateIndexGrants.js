@@ -28,7 +28,7 @@ const query = `query {
     updated_at: updatedAt
     title
     slug
-    status
+    status: programStatus
     category
     summary
     published_at: publishedAt

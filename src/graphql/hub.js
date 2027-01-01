@@ -7,7 +7,7 @@ const ignoredGqlTag = gql;
 
 const GET_ARTICLE_COUNT_QUERY = ignoredGqlTag`
   query countFilterArticles {
-    articlesConnection: articles_connection(filters: { status: { eq: "published" } }) {
+    articlesConnection: articles_connection(filters: { itemStatus: { eq: "published" } }) {
       pageInfo {
         total
       }
@@ -17,7 +17,7 @@ const GET_ARTICLE_COUNT_QUERY = ignoredGqlTag`
 
 const GET_DATASET_COUNT_QUERY = ignoredGqlTag`
   query countDataset{
-    datasetsConnection: datasets_connection(filters: { status: { eq: "published" } }) {
+    datasetsConnection: datasets_connection(filters: { itemStatus: { eq: "published" } }) {
       pageInfo {
         total
       }
@@ -27,13 +27,13 @@ const GET_DATASET_COUNT_QUERY = ignoredGqlTag`
 
 const GET_ALL_DATASETS_QUERY = ignoredGqlTag`
   query datasets {
-   datasets (sort: "date:desc",  filters: {status: { eq: "published" }}) {
+   datasets (sort: "date:desc",  filters: {itemStatus: { eq: "published" }}) {
       id: documentId
       title
       date
       slug
       description
-      status
+      status: itemStatus
       external
       categories
       tags
@@ -45,7 +45,7 @@ const GET_ALL_DATASETS_QUERY = ignoredGqlTag`
 
 const GET_ALL_ARTICLES_QUERY = ignoredGqlTag`
   query articles {
-    articles(filters: { status: { eq: "published" } }) {
+    articles(filters: { itemStatus: { eq: "published" } }) {
       id: documentId
       title
       slug
@@ -63,7 +63,7 @@ const GET_ARTICLE_GROUP_QUERY = ignoredGqlTag`
     articles(
       pagination: { limit: $articleLimit, start: $start }
       sort: "date:desc"
-      filters: { status: { eq: "published" } }
+      filters: { itemStatus: { eq: "published" } }
     ) {
       id: documentId
       title
@@ -79,7 +79,7 @@ const GET_ARTICLE_GROUP_QUERY = ignoredGqlTag`
 
 const GET_ALL_APPS_QUERY = ignoredGqlTag`
   query apps {
-    apps(sort: "date:desc", filters: { status: { eq: "published" } }) {
+    apps(sort: "date:desc", filters: { itemStatus: { eq: "published" } }) {
       id: documentId
       title
       slug

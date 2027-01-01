@@ -9,7 +9,7 @@ const GET_ALL_PROGRAMS_QUERY = gql`
       title
       slug
       summary
-      status
+      status: programStatus
       body
       category
       published_at: publishedAt
@@ -115,7 +115,7 @@ const GET_SINGLE_PROGRAM_QUERY = gql`
       summary
       body
       category
-      status
+      status: programStatus
       published_at: publishedAt
       attachments {
         updated_at: updatedAt
