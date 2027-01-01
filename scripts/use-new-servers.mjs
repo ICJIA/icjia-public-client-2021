@@ -9,8 +9,6 @@
 import fs from "node:fs";
 import path from "node:path";
 
-// These compare addresses found in the content, which keep the old names.
-const KEEP = ["generators/partnerLinks.js", "src/utils/brokenLinks.js"];
 const OLD = /\b(agency|researchhub)\.icjia-api\.cloud\b/g;
 
 const filesIn = (entry) =>
@@ -22,7 +20,7 @@ let changed = 0;
 for (const file of ["src", "generators", "public/index.html"].flatMap(
   filesIn
 )) {
-  if (KEEP.includes(file) || !/\.(js|mjs|cjs|vue|json|html)$/.test(file)) {
+  if (!/\.(js|mjs|cjs|vue|json|html)$/.test(file)) {
     continue;
   }
   const text = fs.readFileSync(file, "utf8");

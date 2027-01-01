@@ -140,6 +140,9 @@
                 >&#169; {{ new Date().getFullYear() }} Illinois Criminal Justice
                 Information Authority</strong
               >
+              <div class="mt-2" data-content-servers>
+                Content from {{ contentServers.join(" and ") }}
+              </div>
             </div></v-col
           >
         </v-row>
@@ -150,6 +153,7 @@
 
 <script>
 import { EventBus } from "@/event-bus";
+import appConfig from "@/config/config.json";
 export default {
   methods: {
     openTranslationModal() {
@@ -165,6 +169,10 @@ export default {
   data() {
     return {
       showFooter: false,
+      // the addresses the pages' queries go to, from the setting they use
+      contentServers: [appConfig.api.baseGraphQL, appConfig.api.hubGraphQL].map(
+        (url) => new URL(url).host
+      ),
     };
   },
 };
