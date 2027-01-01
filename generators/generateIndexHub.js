@@ -50,7 +50,7 @@ const query = `query {
   }
 }`;
 
-const api = createApiClient("https://researchhub.icjia-api.cloud");
+const api = createApiClient("https://researchhub5.icjia-api.cloud");
 api.postWithRetry("/graphql", { query })
   .then((res) => {
     let articles = res.data.data.articles;

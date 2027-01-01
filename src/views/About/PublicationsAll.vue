@@ -364,7 +364,7 @@ export default {
       }
       let pubArray = await fetchAll(
         axios.get,
-        "https://agency.icjia-api.cloud",
+        "https://agency5.icjia-api.cloud",
         "publications"
       );
       pubArray = deepSanitize(_.uniqBy(pubArray, "id"));

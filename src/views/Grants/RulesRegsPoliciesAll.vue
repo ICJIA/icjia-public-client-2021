@@ -125,7 +125,7 @@
                       <td style="font-size: 14px">
                         <a
                           :href="
-                            `https://agency.icjia-api.cloud` +
+                            `https://agency5.icjia-api.cloud` +
                             item.attachments[0].url
                           "
                           target="_blank"
@@ -198,7 +198,7 @@ export default {
   methods: {
     fileUrl(attachment) {
       return attachment && attachment.url
-        ? "https://agency.icjia-api.cloud" + attachment.url
+        ? "https://agency5.icjia-api.cloud" + attachment.url
         : "#";
     },
     trackDownload(attachment) {

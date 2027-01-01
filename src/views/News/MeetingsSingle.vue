@@ -52,7 +52,7 @@ export default {
     if (!meeting) return {};
     const slug = meeting.slug || this.$route.params.slug;
     const url = `https://icjia.illinois.gov/news/meetings/${slug}`;
-    const STRAPI_BASE = "https://agency.icjia-api.cloud";
+    const STRAPI_BASE = "https://agency5.icjia-api.cloud";
     const EXT_TO_MIME = {
       pdf: "application/pdf",
       doc: "application/msword",

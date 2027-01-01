@@ -147,7 +147,7 @@ export default {
         return {};
       },
       context: {
-        uri: "https://researchhub.icjia-api.cloud/graphql",
+        uri: "https://researchhub5.icjia-api.cloud/graphql",
       },
       error(error) {
         this.error = JSON.stringify(error.message);

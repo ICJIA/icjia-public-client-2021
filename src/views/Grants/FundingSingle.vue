@@ -83,7 +83,7 @@ export default {
     if (!funding) return {};
     const slug = funding.slug || this.$route.params.slug;
     const url = `https://icjia.illinois.gov/grants/funding/${slug}`;
-    const STRAPI_BASE = "https://agency.icjia-api.cloud";
+    const STRAPI_BASE = "https://agency5.icjia-api.cloud";
     const EXT_TO_MIME = {
       pdf: "application/pdf",
       doc: "application/msword",

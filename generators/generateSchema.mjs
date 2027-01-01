@@ -22,7 +22,7 @@ import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 
 const ENDPOINT =
-  process.env.GRAPHQL_SCHEMA_URL || "https://agency.icjia-api.cloud/graphql";
+  process.env.GRAPHQL_SCHEMA_URL || "https://agency5.icjia-api.cloud/graphql";
 const OUT = "schema.json";
 const TMP = "schema.json.tmp";
 const MAX_ATTEMPTS = 3;

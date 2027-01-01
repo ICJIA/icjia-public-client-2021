@@ -54,7 +54,7 @@ if (require.main === module) {
     });
   }
 
-  const api = createApiClient("https://researchhub.icjia-api.cloud");
+  const api = createApiClient("https://researchhub5.icjia-api.cloud");
   api
     .postWithRetry("/graphql", { query })
     .then((res) => {

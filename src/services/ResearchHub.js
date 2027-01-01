@@ -3,7 +3,7 @@ import NProgress from "@/services/Progress";
 
 const axios = require("axios");
 const api = axios.create({
-  baseURL: "https://researchhub.icjia-api.cloud/graphql",
+  baseURL: "https://researchhub5.icjia-api.cloud/graphql",
   timeout: 15000,
 });
 

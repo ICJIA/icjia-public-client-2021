@@ -161,7 +161,7 @@ export default {
   },
   methods: {
     fileUrl(url) {
-      return `https://agency.icjia-api.cloud${url}`;
+      return `https://agency5.icjia-api.cloud${url}`;
     },
     trackDownload(url) {
       // Fire-and-forget analytics; do NOT block the browser's native download

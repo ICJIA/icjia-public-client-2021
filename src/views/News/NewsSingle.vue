@@ -93,7 +93,7 @@ export default {
     if (!news) return {};
     const slug = news.slug || this.$route.params.slug;
     const url = `https://icjia.illinois.gov/news/${slug}`;
-    const STRAPI_BASE = "https://agency.icjia-api.cloud";
+    const STRAPI_BASE = "https://agency5.icjia-api.cloud";
     const normalizeUrl = (u) => {
       if (typeof u !== "string" || !u) return null;
       const t = u.trim();

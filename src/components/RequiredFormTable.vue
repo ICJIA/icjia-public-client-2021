@@ -219,7 +219,7 @@ export default {
     },
     fileUrl(attachment) {
       return attachment && attachment.url
-        ? "https://agency.icjia-api.cloud" + attachment.url
+        ? "https://agency5.icjia-api.cloud" + attachment.url
         : "#";
     },
     trackDownload(attachment) {

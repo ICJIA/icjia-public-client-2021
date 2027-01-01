@@ -25,8 +25,8 @@
           v-if="item.headshot && item.headshot.url"
         >
           <v-img
-            :src="`https://agency.icjia-api.cloud${item.headshot.formats.thumbnail.url}`"
-            :lazy-src="`https://agency.icjia-api.cloud${item.headshot.formats.thumbnail.url}`"
+            :src="`https://agency5.icjia-api.cloud${item.headshot.formats.thumbnail.url}`"
+            :lazy-src="`https://agency5.icjia-api.cloud${item.headshot.formats.thumbnail.url}`"
             :alt="item.fullName + ' headshot'"
           ></v-img>
         </v-avatar>

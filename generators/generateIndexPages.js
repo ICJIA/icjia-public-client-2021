@@ -51,7 +51,7 @@ const getUnifiedTags = function (content) {
   return content;
 };
 
-const api = createApiClient("https://agency.icjia-api.cloud");
+const api = createApiClient("https://agency5.icjia-api.cloud");
 api
   .postWithRetry("/graphql", { query })
   .then((res) => {
@@ -72,7 +72,7 @@ api
     pages = pages.map((p) => {
       let imagePath;
       if (p.splash) {
-        imagePath = `https://agency.icjia-api.cloud${p.splash.url}`;
+        imagePath = `https://agency5.icjia-api.cloud${p.splash.url}`;
       } else {
         imagePath = null;
       }

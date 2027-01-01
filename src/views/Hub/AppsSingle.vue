@@ -12,7 +12,7 @@ import { EventBus } from "@/event-bus";
 import { sanitizeResponse } from "@/utils/contentSanitizer";
 const axios = require("axios");
 const api = axios.create({
-  baseURL: "https://researchhub.icjia-api.cloud",
+  baseURL: "https://researchhub5.icjia-api.cloud",
   timeout: 15000,
 });
 
@@ -51,7 +51,7 @@ export default {
       const { hash, ext } = this.item.datafile;
 
       window.open(
-        `https://researchhub.icjia-api.cloud/uploads/${hash}${ext}`,
+        `https://researchhub5.icjia-api.cloud/uploads/${hash}${ext}`,
         "_blank"
       );
     },

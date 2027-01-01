@@ -12,8 +12,8 @@
           <v-hover v-if="item && item.splash">
             <template v-slot:default="{ hover }">
               <v-img
-                :src="`https://agency.icjia-api.cloud${item.splash.formats.small.url}`"
-                :lazy-src="`https://agency.icjia-api.cloud${item.splash.formats.thumbnail.url}`"
+                :src="`https://agency5.icjia-api.cloud${item.splash.formats.small.url}`"
+                :lazy-src="`https://agency5.icjia-api.cloud${item.splash.formats.thumbnail.url}`"
                 aspect-ratio="1.7"
                 height="450"
                 class="hover"
@@ -79,8 +79,8 @@
           <v-hover v-else>
             <template v-slot:default="{ hover }">
               <v-img
-                src="https://agency.icjia-api.cloud/uploads/medium_government_generic_07d231af16.jpg"
-                lazy-src="https://agency.icjia-api.cloud/uploads/thumbnail_government_generic_07d231af16.jpg"
+                src="https://agency5.icjia-api.cloud/uploads/medium_government_generic_07d231af16.jpg"
+                lazy-src="https://agency5.icjia-api.cloud/uploads/thumbnail_government_generic_07d231af16.jpg"
                 aspect-ratio="1.7"
                 height="450"
                 :class="{ 'right-rule': index < items.length - 1 }"

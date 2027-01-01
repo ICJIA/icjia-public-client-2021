@@ -7,12 +7,12 @@ const { fetchAll } = require("../src/utils/strapiRest");
 // const { apiBaseURL } = require("./src/config");
 const allowedHost = "https://icjia.illinois.gov/researchhub";
 
-const api = createApiClient("https://agency.icjia-api.cloud");
+const api = createApiClient("https://agency5.icjia-api.cloud");
 
 const init = async () => {
   let pubArray = await fetchAll(
     api.getWithRetry,
-    "https://agency.icjia-api.cloud",
+    "https://agency5.icjia-api.cloud",
     "publications"
   );
   pubArray = _.uniqBy(pubArray, "id");

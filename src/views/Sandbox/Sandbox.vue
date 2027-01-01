@@ -32,7 +32,7 @@
                 application’s functionality and data are available in the
 
                 <a
-                  href="https://agency.icjia-api.cloud/uploads/Online_Map_User_Guide_32a70206b8.pdf"
+                  href="https://agency5.icjia-api.cloud/uploads/Online_Map_User_Guide_32a70206b8.pdf"
                   target="_blank"
                   >downloadable user guide</a
                 >.
@@ -64,7 +64,7 @@
             </div>
             <div class="mt-8 text-center">
               <a
-                href="https://agency.icjia-api.cloud/uploads/Online_Map_User_Guide_32a70206b8.pdf"
+                href="https://agency5.icjia-api.cloud/uploads/Online_Map_User_Guide_32a70206b8.pdf"
                 target="_blank"
                 >Download Online Map User's Guide (PDF)&nbsp;&raquo;</a
               >

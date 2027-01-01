@@ -34,12 +34,12 @@
                          unless Strapi has alt text, and the loading spinner
                          stays out of the card's name (WCAG 1.1.1, 2.5.3). -->
                     <v-img
-                      :src="`https://agency.icjia-api.cloud${
+                      :src="`https://agency5.icjia-api.cloud${
                         featured.splash.formats.medium
                           ? featured.splash.formats.medium.url
                           : featured.splash.url
                       }`"
-                      :lazy-src="`https://agency.icjia-api.cloud${featured.splash.formats.thumbnail.url}`"
+                      :lazy-src="`https://agency5.icjia-api.cloud${featured.splash.formats.thumbnail.url}`"
                       height="100%"
                       min-height="250"
                       max-height="320"
@@ -178,7 +178,7 @@
                         <v-row no-gutters align="center">
                           <v-col v-if="item.splash" cols="auto">
                             <v-img
-                              :src="`https://agency.icjia-api.cloud${item.splash.formats.thumbnail.url}`"
+                              :src="`https://agency5.icjia-api.cloud${item.splash.formats.thumbnail.url}`"
                               width="90"
                               height="90"
                               contain

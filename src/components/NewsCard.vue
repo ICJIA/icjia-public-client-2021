@@ -54,8 +54,8 @@
          2.5.3). -->
     <div v-if="item.splash">
       <v-img
-        :src="`https://agency.icjia-api.cloud${item.splash.formats.small.url}`"
-        :lazy-src="`https://agency.icjia-api.cloud${item.splash.formats.thumbnail.url}`"
+        :src="`https://agency5.icjia-api.cloud${item.splash.formats.small.url}`"
+        :lazy-src="`https://agency5.icjia-api.cloud${item.splash.formats.thumbnail.url}`"
         width="100%"
         contain
         class=""

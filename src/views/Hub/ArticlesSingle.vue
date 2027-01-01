@@ -26,7 +26,7 @@ import { sanitizeResponse } from "@/utils/contentSanitizer";
 //import { EventBus } from "@/event-bus";
 const axios = require("axios");
 const api = axios.create({
-  baseURL: "https://researchhub.icjia-api.cloud",
+  baseURL: "https://researchhub5.icjia-api.cloud",
   timeout: 15000,
 });
 
@@ -185,7 +185,7 @@ export default {
     },
     async downloader(type) {
       const { hash, ext, name: articleFilename } = this.article[`${type}file`];
-      let articleFileURL = `https://researchhub.icjia-api.cloud/uploads/${hash}${ext}`;
+      let articleFileURL = `https://researchhub5.icjia-api.cloud/uploads/${hash}${ext}`;
       let articleURL = `https://icjia.illinois.gov/researchhub/articles/${this.article.slug}`;
       let articleTitle = this.article.title;
 
@@ -204,7 +204,7 @@ export default {
       console.log("title: ", articleTitle);
       console.log("---");
       window.open(
-        `https://researchhub.icjia-api.cloud/uploads/${hash}${ext}`,
+        `https://researchhub5.icjia-api.cloud/uploads/${hash}${ext}`,
         "_blank",
         "noopener,noreferrer"
       );

@@ -199,3 +199,9 @@
 [context."feat/astro-migration".environment]
   NODE_VERSION = "22"
   PNPM_VERSION = "10.33.4"
+
+# This branch only: a preview that reads from the new servers under their
+# temporary names. The unit tests know the real names, so they run on
+# feature/strapi-5, not here. Never merge this branch.
+[context.deploy-preview]
+  command = "npm run build"

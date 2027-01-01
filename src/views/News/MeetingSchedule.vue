@@ -15,7 +15,7 @@
               >
                 <a
                   target="_blank"
-                  :href="'https://agency.icjia-api.cloud' + attachment.url"
+                  :href="'https://agency5.icjia-api.cloud' + attachment.url"
                   >{{ attachment.name }}
                 </a>
               </li>

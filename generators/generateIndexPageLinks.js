@@ -18,7 +18,7 @@ const query = `query {
 ${collections.map((name) => `  ${name}(pagination: { limit: -1 }) { title }`).join("\n")}
 }`;
 
-const api = createApiClient("https://agency.icjia-api.cloud");
+const api = createApiClient("https://agency5.icjia-api.cloud");
 api
   .postWithRetry("/graphql", { query })
   .then((res) => {

@@ -247,13 +247,13 @@ export default {
       );
 
       let datasetFileURL = encodeURI(
-        `https://researchhub.icjia-api.cloud/uploads/${hash}${ext}`
+        `https://researchhub5.icjia-api.cloud/uploads/${hash}${ext}`
       );
 
       let datasetTitle = this.dataset.title;
 
       let datasetFileName = this.dataset.datafile.name;
-      // let analyticsURL = `https://researchhub.icjia-api.cloud/uploads/${hash}${ext}`;
+      // let analyticsURL = `https://researchhub5.icjia-api.cloud/uploads/${hash}${ext}`;
       // console.log(
       //   datasetTitle,
       //   datasetSourceURL,
@@ -269,7 +269,7 @@ export default {
         },
       });
       window.open(
-        `https://researchhub.icjia-api.cloud/uploads/${hash}${ext}`,
+        `https://researchhub5.icjia-api.cloud/uploads/${hash}${ext}`,
         "_blank"
       );
       this.dialog = false;

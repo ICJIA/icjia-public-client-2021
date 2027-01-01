@@ -388,7 +388,7 @@ function write(address, html) {
 
 async function writeAll() {
   const shell = fs.readFileSync("./dist/index.html", "utf8");
-  const api = createApiClient("https://agency.icjia-api.cloud");
+  const api = createApiClient("https://agency5.icjia-api.cloud");
   // Hand-built pages have theirs already (generatePageShells.js)
   const taken = new Set(
     manualPages.filter((page) => page.shell).map((page) => page.fullPath)

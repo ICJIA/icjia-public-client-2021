@@ -57,7 +57,7 @@ const WORDS = {
       "The Sentencing Policy Advisory Council (SPAC) is Illinois' non-partisan, independent sentencing commission, which analyzes the effects of sentencing policy.",
     tags: ["sentencing policy advisory council", "sentencing policy"],
   },
-  "https://researchhub.icjia-api.cloud/uploads/JAG%202024-29%20FINAL%20DRAFT%208-2024-240808T19411840.pdf":
+  "https://researchhub5.icjia-api.cloud/uploads/JAG%202024-29%20FINAL%20DRAFT%208-2024-240808T19411840.pdf":
     {
       short: "JAG",
       summary:
@@ -68,13 +68,13 @@ const WORDS = {
         "strategic plan",
       ],
     },
-  "https://agency.icjia-api.cloud/uploads/SCIP_Plan_dcfbbe3669.pdf": {
+  "https://agency5.icjia-api.cloud/uploads/SCIP_Plan_dcfbbe3669.pdf": {
     short: "SCIP",
     summary:
       "Illinois' plan for the Edward Byrne State Crisis Intervention Program (SCIP), 2023 (PDF).",
     tags: ["state crisis intervention program", "crisis intervention plan"],
   },
-  "https://agency.icjia-api.cloud/uploads/Illinois_JAG_Strategic_Plan_c5287026fe.pdf":
+  "https://agency5.icjia-api.cloud/uploads/Illinois_JAG_Strategic_Plan_c5287026fe.pdf":
     {
       short: "JAG",
       summary:
