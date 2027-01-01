@@ -84,6 +84,14 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.6.1] - 2027-01-01
+
+### Fixed
+
+- The JAG and SCIP plans are found again by those words in the site's search.
+  The step that writes the new servers' addresses had left out the file that
+  lists them.
+
 ## [1.6.0] - 2027-01-01
 
 ### Changed
