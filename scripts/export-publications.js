@@ -25,6 +25,7 @@ const axios = require("axios");
 const _ = require("lodash");
 const ExcelJS = require("exceljs");
 const { createApiClient } = require("../generators/apiClient");
+const { fetchAll } = require("../src/utils/strapiRest");
 const {
   API_BASE,
   buildPageUrl,
@@ -72,19 +73,14 @@ const COLUMNS = [
 // Fetch all publications via paginated REST.
 // ---------------------------------------------------------------------------
 async function fetchAllPublications() {
-  const countRes = await api.getWithRetry(`${API_BASE}/publications/count`);
-  const total = Number(countRes.data);
-  console.log(`Publications reported by API: ${total}`);
-
-  const iterations = Math.ceil(total / pageSize);
-  let records = [];
-  for (let i = 0; i < iterations; i++) {
-    const start = i * pageSize;
-    const url = `${API_BASE}/publications?_limit=${pageSize}&_start=${start}&_sort=published_at:desc`;
-    const res = await api.getWithRetry(url);
-    records = records.concat(res.data);
-    console.log(`  fetched ${Math.min(start + pageSize, total)}/${total} ...`);
-  }
+  let records = await fetchAll(
+    (url) => api.getWithRetry(url),
+    API_BASE,
+    "publications",
+    pageSize
+  );
+  records = _.orderBy(records, "published_at", "desc");
+  console.log(`Publications fetched: ${records.length}`);
 
   records = _.uniqBy(records, "id");
   console.log(`Unique publications after de-dupe: ${records.length}`);
