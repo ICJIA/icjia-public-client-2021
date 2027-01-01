@@ -21,17 +21,6 @@ const admin = [
       import(/* webpackChunkName: "admin" */ "@/views/Admin/Logout.vue"),
   },
   {
-    path: "/admin/publications/",
-    name: "adminPublicationEditor",
-    meta: {
-      requiresAuth: true,
-    },
-    component: () =>
-      import(
-        /* webpackChunkName: "admin" */ "@/views/Admin/PublicationEditor.vue"
-      ),
-  },
-  {
     path: "/admin/colors/",
     name: "adminColorPalette",
     meta: {
