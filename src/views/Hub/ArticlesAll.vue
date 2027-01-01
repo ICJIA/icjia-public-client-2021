@@ -250,7 +250,7 @@ export default {
       result(ApolloQueryResult) {
         NProgress.done();
         this.articleCount =
-          ApolloQueryResult.data.articlesConnection.aggregate.count;
+          ApolloQueryResult.data.articlesConnection.pageInfo.total;
       },
     },
     articles: {

@@ -5,12 +5,12 @@ const { createApiClient } = require("./apiClient");
 const dirpath = "./public/images";
 
 const query = `query {
-  apps (where: { status: "published" }) {
-    _id
+  apps (filters: { itemStatus: { eq: "published" } }) {
+    _id: documentId
     image
   }
-  articles (where: { status: "published" }) {
-    _id
+  articles (filters: { itemStatus: { eq: "published" } }) {
+    _id: documentId
     splash
   }
 }`;

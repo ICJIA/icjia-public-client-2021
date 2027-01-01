@@ -303,7 +303,7 @@ describe("The question asked at build time", () => {
       const all = listQuery(type, 250);
       expect(all, type.key).to.match(/^\s*query \{/);
       expect(all, type.key).to.include(
-        'limit: 250, start: 250, sort: "id:asc"'
+        'pagination: { limit: 250, start: 250 }, sort: "id:asc"'
       );
       expect(all, type.key).to.not.include("$slug");
     }

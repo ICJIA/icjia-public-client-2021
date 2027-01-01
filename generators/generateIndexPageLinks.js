@@ -15,7 +15,7 @@ const { LINKED_COLLECTIONS } = require("./pageKeywords");
 
 const collections = [].concat(...Object.values(LINKED_COLLECTIONS));
 const query = `query {
-${collections.map((name) => `  ${name}(limit: -1) { title }`).join("\n")}
+${collections.map((name) => `  ${name}(pagination: { limit: -1 }) { title }`).join("\n")}
 }`;
 
 const api = createApiClient("https://agency.icjia-api.cloud");

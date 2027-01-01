@@ -84,6 +84,24 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.6.0] - 2027-01-01
+
+### Changed
+
+- **The site reads from Strapi 5.** The agency's content and the Research Hub's
+  moved from Strapi 3 to Strapi 5 on a new server. Every GraphQL and REST
+  question, in the pages and in the build, is asked the new way, and answers
+  keep the shape the pages were written for. Every stored value and every
+  uploaded file was compared with the old servers': no differences.
+- Until the server names move, Netlify's build writes the new servers' own
+  addresses (`agency5` and `researchhub5`) into its copy of the code
+  (`scripts/use-new-servers.mjs`). This step is temporary.
+- Two dataset pages no longer link to archived apps, whose pages were empty.
+
+### Removed
+
+- The Publication List Checker.
+
 ## [1.5.185] - 2026-12-31
 
 ### Changed

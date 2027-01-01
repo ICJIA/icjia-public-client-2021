@@ -8,15 +8,15 @@ const { pagePath } = require("./movedPages");
 
 const query = `query {
  pages {
-    id
+    id: documentId
     title
-    created_at
-    updated_at
+    created_at: createdAt
+    updated_at: updatedAt
     slug
     summary
     category
     searchMeta
-    published_at
+    published_at: publishedAt
     hideFromSearch
     tags {
       title

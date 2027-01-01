@@ -6,13 +6,13 @@ import axios from "axios";
 import fs from "fs-extra";
 import { renderToHtml } from "./utils/Markdown.mjs";
 import {
-  allRecords,
   plainTitle,
   newestItems,
   applyBy,
   campaignLink,
   copyrightLine,
 } from "./utils/feedItems.js";
+import { fetchAll } from "../src/utils/strapiRest.js";
 const config = JSON.parse(fs.readFileSync("./src/config/config.json"));
 
 let feed = new Feed({
@@ -41,7 +41,7 @@ let feed = new Feed({
 });
 
 const init = async () => {
-  const jobs = await axios.get(allRecords(config.api.base, "jobs"));
+  const jobs = await fetchAll(axios.get, config.api.base, "jobs");
   const generateFullContent = (item) => {
     const body = renderToHtml(item.body);
     // iterate through attachments
@@ -57,7 +57,7 @@ const init = async () => {
     return body + attachments;
   };
 
-  jobs.data.forEach((job) => {
+  jobs.forEach((job) => {
     feed.addItem({
       title: plainTitle(`[${job.category.toUpperCase()}] ${job.title}`),
       id: `${config.api.baseClient}/about/employment/${job.slug}/`,

@@ -4,22 +4,22 @@ import { gql } from "@/gql-client";
 const GET_ALL_PROGRAMS_QUERY = gql`
   query allPrograms {
     programs {
-      id
-      updated_at
+      id: documentId
+      updated_at: updatedAt
       title
       slug
       summary
-      status
+      status: programStatus
       body
       category
-      published_at
+      published_at: publishedAt
       tags {
         title
         slug
       }
       attachments {
-        updated_at
-        created_at
+        updated_at: updatedAt
+        created_at: createdAt
         size
         name
         ext
@@ -31,9 +31,9 @@ const GET_ALL_PROGRAMS_QUERY = gql`
 const GET_ALL_FUNDING_QUERY = gql`
   query allGrants {
     grants {
-      id
-      created_at
-      updated_at
+      id: documentId
+      created_at: createdAt
+      updated_at: updatedAt
       title
       slug
       summary
@@ -41,10 +41,10 @@ const GET_ALL_FUNDING_QUERY = gql`
       start
       end
       category
-      published_at
+      published_at: publishedAt
       attachments {
-        updated_at
-        created_at
+        updated_at: updatedAt
+        created_at: createdAt
         size
         name
         ext
@@ -60,10 +60,10 @@ const GET_ALL_FUNDING_QUERY = gql`
 
 const GET_SINGLE_FUNDING_QUERY = gql`
   query singleGrant($slug: String!) {
-    grants(where: { slug: $slug }) {
-      id
-      created_at
-      updated_at
+    grants(filters: { slug: { eq: $slug } }) {
+      id: documentId
+      created_at: createdAt
+      updated_at: updatedAt
       title
       slug
       summary
@@ -71,14 +71,14 @@ const GET_SINGLE_FUNDING_QUERY = gql`
       start
       end
       category
-      published_at
+      published_at: publishedAt
       biographies {
         title: fullName
         slug
       }
       attachments {
-        updated_at
-        created_at
+        updated_at: updatedAt
+        created_at: createdAt
         size
         name
         ext
@@ -106,20 +106,20 @@ const GET_SINGLE_FUNDING_QUERY = gql`
 
 const GET_SINGLE_PROGRAM_QUERY = gql`
   query singleProgram($slug: String!) {
-    programs(where: { slug: $slug }) {
-      id
-      created_at
-      updated_at
+    programs(filters: { slug: { eq: $slug } }) {
+      id: documentId
+      created_at: createdAt
+      updated_at: updatedAt
       title
       slug
       summary
       body
       category
-      status
-      published_at
+      status: programStatus
+      published_at: publishedAt
       attachments {
-        updated_at
-        created_at
+        updated_at: updatedAt
+        created_at: createdAt
         size
         name
         ext

@@ -3,28 +3,18 @@ const fs = require("fs");
 const jsonfile = require("jsonfile");
 const _ = require("lodash");
 const { createApiClient } = require("./apiClient");
+const { fetchAll } = require("../src/utils/strapiRest");
 // const { apiBaseURL } = require("./src/config");
 const allowedHost = "https://icjia.illinois.gov/researchhub";
 
 const api = createApiClient("https://agency.icjia-api.cloud");
 
 const init = async () => {
-  const limit = 500;
-  let pubArray = [];
-  let start = 0;
-  let count = await api.getWithRetry(
-    "https://agency.icjia-api.cloud/publications/count"
+  let pubArray = await fetchAll(
+    api.getWithRetry,
+    "https://agency.icjia-api.cloud",
+    "publications"
   );
-  count = count.data;
-  let iterations = Math.ceil(count / limit);
-
-  for (let i = 0; i < iterations; i++) {
-    let response = await api.getWithRetry(
-      `https://agency.icjia-api.cloud/publications?_limit=${limit}&_start=${start}`
-    );
-    pubArray = pubArray.concat(response.data);
-    start += limit;
-  }
   pubArray = _.uniqBy(pubArray, "id");
   let publications = pubArray.map((p) => {
     let obj = {

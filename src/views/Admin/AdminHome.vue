@@ -5,25 +5,6 @@
         ><v-col cols="12">
           <h1>Site Information</h1>
           <div>
-            <h2>Internal Admin</h2>
-            <ul>
-              <!-- <li>
-                <router-link to="/admin/colors/">
-                  Google Material Design Colors</router-link
-                >
-              </li> -->
-              <li>
-                <router-link to="/admin/publications/">
-                  ICJIA Publication List Checker</router-link
-                >
-              </li>
-              <!-- <li>
-                <router-link to="/admin/inventory/">
-                  Site inventory</router-link
-                >
-              </li> -->
-            </ul>
-
             <h2>Icons</h2>
             <ul>
               <li>

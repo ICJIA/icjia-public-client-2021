@@ -6,8 +6,8 @@ const _ = require("lodash");
 // const { apiBaseURL } = require("./src/config");
 
 const query = `query {
-  articles (where: { status: "published" }) {
-    id
+  articles (filters: { itemStatus: { eq: "published" } }) {
+    id: documentId
     title
     slug
     summary: abstract
@@ -19,10 +19,10 @@ const query = `query {
     
    
   }
-  apps (where: { status: "published" }) {
-    id
+  apps (filters: { itemStatus: { eq: "published" } }) {
+    id: documentId
     title
-    status
+    status: itemStatus
     slug
     authors: contributors
     date
@@ -36,7 +36,7 @@ const query = `query {
     
   }
 
-   datasets (where: {status: "published"}) {
+   datasets (filters: {itemStatus: { eq: "published" }}) {
     title
     slug
     date

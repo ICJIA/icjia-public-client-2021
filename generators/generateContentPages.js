@@ -244,10 +244,10 @@ function listQuery(type, start) {
   const all = one
     .replace(/query\s+\w+\s*\(\$slug: String!\)/, "query")
     .replace(
-      "where: { slug: $slug }",
-      `limit: ${AT_ONCE}, start: ${start}, sort: "id:asc"`
+      "filters: { slug: { eq: $slug } }",
+      `pagination: { limit: ${AT_ONCE}, start: ${start} }, sort: "id:asc"`
     );
-  if (all.includes("$slug") || !all.includes("limit:"))
+  if (all.includes("$slug") || !all.includes("pagination:"))
     throw new Error(`generateContentPages: ${type.query} has a new shape`);
   return all;
 }

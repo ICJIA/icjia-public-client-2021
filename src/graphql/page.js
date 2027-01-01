@@ -4,16 +4,16 @@ import { gql } from "@/gql-client";
 const GET_ALL_PAGES_QUERY = gql`
   query allPages {
     pages {
-      id
+      id: documentId
       title
-      created_at
-      updated_at
+      created_at: createdAt
+      updated_at: updatedAt
       slug
       summary
       category
       hideTitle
       body
-      published_at
+      published_at: publishedAt
       tags {
         title
         slug
@@ -38,21 +38,21 @@ const GET_ALL_PAGES_QUERY = gql`
 
 const GET_SINGLE_PAGE_QUERY = gql`
   query page($slug: String!) {
-    pages(where: { slug: $slug }) {
-      id
+    pages(filters: { slug: { eq: $slug } }) {
+      id: documentId
       title
       hideTitle
-      created_at
-      updated_at
+      created_at: createdAt
+      updated_at: updatedAt
       slug
       summary
       category
       showTOC
       body
-      published_at
+      published_at: publishedAt
       attachments {
-        updated_at
-        created_at
+        updated_at: updatedAt
+        created_at: createdAt
         size
         name
         ext

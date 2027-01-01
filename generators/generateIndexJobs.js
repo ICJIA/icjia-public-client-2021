@@ -8,13 +8,13 @@ const _ = require("lodash");
 const query = `query {
  jobs {
     title
-    id
+    id: documentId
     start
     end
     slug
     summary
     searchMeta
-    published_at
+    published_at: publishedAt
     tags {
       title
       slug

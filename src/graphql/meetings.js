@@ -4,13 +4,13 @@ import { gql } from "@/gql-client";
 const GET_ALL_MEETINGS_QUERY = gql`
   query allMeetings {
     meetings(sort: "start:desc") {
-      id
+      id: documentId
       title
       slug
       summary
-      created_at
-      updated_at
-      published_at
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       isCancelled
       start
       end
@@ -29,14 +29,14 @@ const GET_ALL_MEETINGS_QUERY = gql`
         slug
       }
       attachments {
-        id
+        id: documentId
         formats
         size
         name
         ext
         url
-        updated_at
-        created_at
+        updated_at: updatedAt
+        created_at: createdAt
 
         hash
       }
@@ -50,8 +50,8 @@ const GET_ALL_MEETINGS_QUERY = gql`
 
 const GET_SINGLE_MEETING_QUERY = gql`
   query singleMeeting($slug: String!) {
-    meetings(where: { slug: $slug }) {
-      id
+    meetings(filters: { slug: { eq: $slug } }) {
+      id: documentId
       title
       slug
       summary
@@ -60,8 +60,8 @@ const GET_SINGLE_MEETING_QUERY = gql`
       start
       end
       category
-      created_at
-      updated_at
+      created_at: createdAt
+      updated_at: updatedAt
       posts {
         title
         slug
@@ -70,16 +70,16 @@ const GET_SINGLE_MEETING_QUERY = gql`
         title: name
         slug
       }
-      published_at
+      published_at: publishedAt
       attachments {
-        id
+        id: documentId
         formats
         size
         name
         ext
         url
-        updated_at
-        created_at
+        updated_at: updatedAt
+        created_at: createdAt
         hash
       }
       external {
@@ -96,8 +96,8 @@ const GET_SINGLE_MEETING_QUERY = gql`
 
 const GET_MEETINGS_BY_CATEGORY_QUERY = gql`
   query meetingsByCat($category: String!) {
-    meetings(where: { category: $category }) {
-      id
+    meetings(filters: { category: { eq: $category } }) {
+      id: documentId
       title
       slug
       summary
@@ -106,17 +106,17 @@ const GET_MEETINGS_BY_CATEGORY_QUERY = gql`
       start
       end
       category
-      created_at
-      updated_at
-      published_at
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       attachments {
-        id
+        id: documentId
         formats
         name
         ext
         url
-        updated_at
-        created_at
+        updated_at: updatedAt
+        created_at: createdAt
         hash
         size
       }

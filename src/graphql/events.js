@@ -1,12 +1,12 @@
 import { gql } from "@/gql-client";
 
 const GET_EVENTS = gql`
-  query Events($eventsWhere: JSON, $meetingsWhere: JSON, $jobsWhere: JSON, $grantsWhere: JSON) {
-    events(sort: "start:asc", where: $eventsWhere) {
-      id
-      created_at
-      updated_at
-      published_at
+  query Events($eventsWhere: EventFiltersInput, $meetingsWhere: MeetingFiltersInput, $jobsWhere: JobFiltersInput, $grantsWhere: GrantFiltersInput) {
+    events(sort: "start:asc", filters: $eventsWhere) {
+      id: documentId
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       name
       start
       end
@@ -28,8 +28,8 @@ const GET_EVENTS = gql`
         slug
       }
     }
-    meetings(sort: "start:asc", where: $meetingsWhere) {
-      id
+    meetings(sort: "start:asc", filters: $meetingsWhere) {
+      id: documentId
       name: title
       summary
       slug
@@ -37,42 +37,42 @@ const GET_EVENTS = gql`
       start
       end
       category
-      created_at
-      updated_at
-      published_at
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       tags {
         title
         slug
       }
     }
-    jobs(sort: "start:asc", where: $jobsWhere) {
-      id
+    jobs(sort: "start:asc", filters: $jobsWhere) {
+      id: documentId
       title
       summary
       slug
       start
       end
       category
-      created_at
-      updated_at
-      published_at
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       tags {
         title
         slug
       }
     }
 
-    grants(sort: "start:asc", where: $grantsWhere) {
-      id
+    grants(sort: "start:asc", filters: $grantsWhere) {
+      id: documentId
       name: title
       slug
       summary
       start
       category
       end
-      created_at
-      updated_at
-      published_at
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       tags(sort: "title:asc") {
         title
         slug
@@ -83,11 +83,11 @@ const GET_EVENTS = gql`
 
 const GET_SINGLE_EVENT_QUERY = gql`
   query singleEvent($slug: String!) {
-    events(where: { slug: $slug }) {
-      id
-      created_at
-      updated_at
-      published_at
+    events(filters: { slug: { eq: $slug } }) {
+      id: documentId
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       name
       start
       end

@@ -2,11 +2,11 @@ import { gql } from "@/gql-client";
 
 const GET_ALL_POLICIES_QUERY = gql`
   query allPolicies {
-    policies(sort: "published_at:desc") {
-      id
-      created_at
-      updated_at
-      published_at
+    policies(sort: "publishedAt:desc") {
+      id: documentId
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       title
       slug
       summary
@@ -14,16 +14,16 @@ const GET_ALL_POLICIES_QUERY = gql`
       body
       category
       attachments {
-        id
-        created_at
-        updated_at
+        id: documentId
+        created_at: createdAt
+        updated_at: updatedAt
         size
         name
         ext
         url
       }
       tags {
-        id
+        id: documentId
         title
         slug
       }
@@ -33,11 +33,11 @@ const GET_ALL_POLICIES_QUERY = gql`
 
 const GET_SINGLE_POLICY_QUERY = gql`
   query singlePolicy($slug: String!) {
-    policies(where: { slug: $slug }) {
-      id
-      created_at
-      updated_at
-      published_at
+    policies(filters: { slug: { eq: $slug } }) {
+      id: documentId
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       title
       slug
       summary
@@ -45,16 +45,16 @@ const GET_SINGLE_POLICY_QUERY = gql`
       body
       category
       attachments {
-        id
-        created_at
-        updated_at
+        id: documentId
+        created_at: createdAt
+        updated_at: updatedAt
         size
         name
         ext
         url
       }
       tags {
-        id
+        id: documentId
         title
         slug
       }

@@ -2,11 +2,11 @@ import { gql } from "@/gql-client";
 
 const GET_ALL_RULES_QUERY = gql`
   query allRules {
-    rules(sort: "published_at:desc") {
-      id
-      created_at
-      updated_at
-      published_at
+    rules(sort: "publishedAt:desc") {
+      id: documentId
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       title
       slug
       summary
@@ -18,11 +18,11 @@ const GET_ALL_RULES_QUERY = gql`
 
 const GET_SINGLE_RULE_QUERY = gql`
   query singleRules($slug: String!) {
-    rules(where: { slug: $slug }) {
-      id
-      created_at
-      updated_at
-      published_at
+    rules(filters: { slug: { eq: $slug } }) {
+      id: documentId
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       title
       slug
       summary

@@ -1,16 +1,12 @@
 // What the four feed generators share (v1.5.89). CommonJS, so the unit tests
 // can load it; the generators (ES modules) import it by name.
 //
-// Strapi v3 answers a request with no parameters with 100 records, lowest id
-// first. Asked that way, a collection with more than 100 records never puts a
+// Strapi answers a request with no parameters with its first records only,
+// lowest id first. Asked that way, a collection with more than 100 records never puts a
 // new one in its feed: the feeds were rebuilt on every deploy and said nothing
-// new for years. The whole collection is requested, and the feed carries its
+// new for years. The whole collection is requested (fetchAll, src/utils/strapiRest.js), and the feed carries its
 // newest items; a feed is for what is new, not the archive.
 const FEED_SIZE = 50;
-
-function allRecords(base, collection) {
-  return `${base}/${collection}?_limit=-1`;
-}
 
 // A feed's title element is plain text: readers show markup as text.
 function plainTitle(text) {
@@ -62,7 +58,6 @@ function copyrightLine(now = new Date()) {
 
 module.exports = {
   FEED_SIZE,
-  allRecords,
   plainTitle,
   newestItems,
   applyBy,

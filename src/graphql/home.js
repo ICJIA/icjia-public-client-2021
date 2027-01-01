@@ -100,17 +100,17 @@ const GET_HOME = gql`
     # }
 
     featured: posts(
-      sort: "published_at:desc"
-      limit: 3
-      where: { isFeatured: true }
+      sort: "publishedAt:desc"
+      pagination: { limit: 3 }
+      filters: { isFeatured: { eq: true } }
     ) {
-      id
+      id: documentId
       title
       slug
       summary
-      created_at
-      updated_at
-      published_at
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       dateOverride
       isFeatured
       splash {
@@ -119,14 +119,14 @@ const GET_HOME = gql`
       }
     }
 
-    posts(sort: "published_at:desc", limit: $postLimit) {
-      id
+    posts(sort: "publishedAt:desc", pagination: { limit: $postLimit }) {
+      id: documentId
       title
       slug
       summary
-      created_at
-      updated_at
-      published_at
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
       dateOverride
       category
       tags(sort: "title:asc") {
@@ -139,37 +139,37 @@ const GET_HOME = gql`
       }
     }
 
-    meetings(sort: "end:desc", limit: $meetingLimit) {
-      id
+    meetings(sort: "end:desc", pagination: { limit: $meetingLimit }) {
+      id: documentId
       title
       summary
       isCancelled
       slug
       start
       end
-      created_at
-      updated_at
-      published_at
+      created_at: createdAt
+      updated_at: updatedAt
+      published_at: publishedAt
     }
 
-    jobs(sort: "published_at:desc", limit: $employmentLimit) {
+    jobs(sort: "publishedAt:desc", pagination: { limit: $employmentLimit }) {
       title
       slug
       start
       end
       category
       summary
-      published_at
+      published_at: publishedAt
     }
 
-    grants(sort: "start:desc", limit: $fundingLimit) {
-      id
+    grants(sort: "start:desc", pagination: { limit: $fundingLimit }) {
+      id: documentId
       title
       slug
       summary
       start
       category
-      published_at
+      published_at: publishedAt
       end
       tags(sort: "title:asc") {
         title

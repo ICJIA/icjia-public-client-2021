@@ -24,6 +24,7 @@ const crypto = require("crypto");
 const fs = require("fs");
 const path = require("path");
 const base = require("@playwright/test");
+const { recordFrom } = require("../recordFrom.cjs");
 
 const FAKE_NOW = "2026-12-10T18:00:00Z";
 const DIR = path.join(__dirname, "responses");
@@ -102,7 +103,7 @@ async function answerCms(route, misses) {
   }
   let data;
   try {
-    data = redact(await (await route.fetch()).json());
+    data = redact(await (await route.fetch({ url: recordFrom(request.url()) })).json());
   } catch (e) {
     console.error(`[record] ${request.url()}: ${e.message}`);
     return route.abort().catch(() => {}); // e.g. the test ended first

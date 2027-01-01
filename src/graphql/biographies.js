@@ -3,8 +3,8 @@ import { gql } from "@/gql-client";
 
 const GET_SINGLE_BIOGRAPHY_QUERY = gql`
   query biographies($slug: String!) {
-    biographies(where: { slug: $slug }) {
-      id
+    biographies(filters: { slug: { eq: $slug } }) {
+      id: documentId
       title
       firstName
       lastName
@@ -18,8 +18,8 @@ const GET_SINGLE_BIOGRAPHY_QUERY = gql`
         url
       }
       slug
-      updated_at
-      published_at
+      updated_at: updatedAt
+      published_at: publishedAt
 
       affiliation
       sortField
@@ -47,8 +47,8 @@ const GET_ALL_BIOGRAPHIES_QUERY = gql`
         url
       }
       slug
-      updated_at
-      published_at
+      updated_at: updatedAt
+      published_at: publishedAt
 
       affiliation
       sortField
@@ -65,9 +65,9 @@ const GET_BIOGRAPHIES_BY_UNIT_QUERY = gql`
   query unitBiographies($shortName: String!) {
     biographies(
       sort: "lastName:asc"
-      where: { unit: { shortName: $shortName } }
+      filters: { unit: { shortName: { eq: $shortName } } }
     ) {
-      id
+      id: documentId
       title
       firstName
       lastName
@@ -80,8 +80,8 @@ const GET_BIOGRAPHIES_BY_UNIT_QUERY = gql`
         slug
       }
       slug
-      updated_at
-      published_at
+      updated_at: updatedAt
+      published_at: publishedAt
 
       affiliation
       sortField

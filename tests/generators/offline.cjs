@@ -21,6 +21,7 @@ const crypto = require("crypto");
 const fs = require("fs");
 const path = require("path");
 const axios = require("axios");
+const { recordFrom } = require("../recordFrom.cjs");
 
 const DIR = path.join(__dirname, "responses");
 const CAP = 30;
@@ -69,12 +70,18 @@ const redact = (value) => {
   return value;
 };
 
-// Lists the generators read: a REST answer is the list itself; a GraphQL
+// Lists the generators read: a REST answer is { data: [...], meta }; a GraphQL
 // answer keeps its lists under data.<collection>. Nested lists (tags, files)
-// are left whole. A bare number is a /count answer.
+// are left whole. The total is capped to match.
 const cap = (data) => {
-  if (typeof data === "number") return Math.min(data, CAP);
-  if (Array.isArray(data)) return data.slice(0, CAP);
+  if (data && Array.isArray(data.data)) {
+    const { pagination } = data.meta;
+    const total = Math.min(pagination.total, CAP);
+    return {
+      data: data.data.slice(0, CAP),
+      meta: { pagination: { ...pagination, total } },
+    };
+  }
   if (data && data.data && typeof data.data === "object") {
     const lists = {};
     for (const [k, v] of Object.entries(data.data))
@@ -117,7 +124,11 @@ if (RECORD || REPLAY) {
         request: {},
       };
     }
-    const res = await realAdapter(config);
+    const res = await realAdapter({
+      ...config,
+      baseURL: undefined,
+      url: recordFrom(full),
+    });
     const data = redact(
       cap(typeof res.data === "string" ? JSON.parse(res.data) : res.data)
     );

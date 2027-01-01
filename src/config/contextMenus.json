@@ -331,10 +331,6 @@
             {
                 "label": "Color Palette",
                 "path": "/admin/colors/"
-            },
-            {
-                "label": "Publication List Editor",
-                "path": "/admin/publications/"
             }
         ]
     },

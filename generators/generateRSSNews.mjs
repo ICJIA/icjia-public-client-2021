@@ -6,12 +6,12 @@ import axios from "axios";
 import fs from "fs-extra";
 import { renderToHtml } from "./utils/Markdown.mjs";
 import {
-  allRecords,
   plainTitle,
   newestItems,
   campaignLink,
   copyrightLine,
 } from "./utils/feedItems.js";
+import { fetchAll } from "../src/utils/strapiRest.js";
 const config = JSON.parse(fs.readFileSync("./src/config/config.json"));
 
 let feed = new Feed({
@@ -40,7 +40,7 @@ let feed = new Feed({
 });
 
 const init = async () => {
-  const posts = await axios.get(allRecords(config.api.base, "posts"));
+  const posts = await fetchAll(axios.get, config.api.base, "posts");
   const generateFullContent = (item) => {
     const body = renderToHtml(item.body);
     // iterate through attachments
@@ -55,7 +55,7 @@ const init = async () => {
     }
     return body + attachments;
   };
-  posts.data.forEach((post) => {
+  posts.forEach((post) => {
     //console.log(post.splash.url);
     let publicationDate =
       post.dateOverride && post.dateOverride.length
