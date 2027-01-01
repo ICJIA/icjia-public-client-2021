@@ -86,6 +86,10 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ## [1.6.1] - 2027-01-01
 
+### Added
+
+- The footer names the two servers that the content comes from.
+
 ### Fixed
 
 - The JAG and SCIP plans are found again by those words in the site's search.

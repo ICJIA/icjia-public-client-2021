@@ -1,9 +1,10 @@
+import appConfig from "@/config/config.json";
 import { EventBus } from "@/event-bus";
 import NProgress from "@/services/Progress";
 
 const axios = require("axios");
 const api = axios.create({
-  baseURL: "https://researchhub.icjia-api.cloud/graphql",
+  baseURL: appConfig.api.hubGraphQL,
   timeout: 15000,
 });
 
