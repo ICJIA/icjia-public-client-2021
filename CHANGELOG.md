@@ -84,6 +84,12 @@ Use **both tools together**: axe-core as the primary development-time gate (fast
 
 ---
 
+## [1.6.3] - 2027-01-02
+
+### Removed
+
+- The footer no longer names the servers that the content comes from.
+
 ## [1.6.2] - 2027-01-01
 
 ### Changed
